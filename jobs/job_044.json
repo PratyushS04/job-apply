@@ -1,0 +1,67 @@
+{
+  "id": "job_044",
+  "url": "https://in.indeed.com/viewjob?jk=68e4584ece01aa91",
+  "source": "jobspy",
+  "created_at": "2026-11-27T04:29:51.084405+00:00",
+  "updated_at": "2026-11-27T04:31:36.851892+00:00",
+  "company": "Honeywell",
+  "title": "Software Engr I",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "Will be a key contributor to the software development, and implementation of software applications for large scale distributed architecture-based software products. This position will focus on new development of software applications as well as supporting existing products. This position requires ability to work under minimal direction in coordination with a team of engineers to design and develop solutions that meet defined system requirements. Contribute to all phases of the SDLC from design to deployment.\n\n  \n\nGood to have.\n\n* MES , LiveScience domain knowledge but not mandatory\n\n  \n\nTechnologies\n\n* React\n\n* JAVA or .NET\n\nRequired skill set (MUST)\n\n* 1+ years of. strong experience in Software application development with React, C# .Net-Coding or JAVA, springboot, hibernate, Debugging, Unit testing.\n\n* Must have experience in Web technology Software application development (Coding, debugging) using C# .Net.\n\n* Must have strong practical experience in Object oriented programming concepts, Data Structures, Object oriented design, Analysis.\n\n* Able to develop software applications communicating with devices such as Meters, Sensors and read the configuration data, historize and visualization in the User interfaces.\n\n* Design using SOLID principles.\n\n* Code review and guide peers on coding and design standards.\n\n  \nHoneywell Technologies is a global, pure-play automation company with a legacy of innovating to help solve the world\u2019s most mission-critical challenges, enhancing the quality of life for people and communities around the world. We serve the building, industrial and process sectors with a broad portfolio of services, solutions and products, underpinned by our Honeywell Technologies Accelerator operating system and Honeywell Technologies Forge intelligence layer. By combining the deep domain expertise of our more than 50,000 employees with decades of data from our global installed base, we are uniquely positioned to lead the industrial sector\u2019s transition from automation to autonomy.",
+  "requirements": {
+    "required_skills": [
+      "1+ yrs React with C# .NET or Java Spring Boot/Hibernate",
+      "MUST: web app development in C# .NET",
+      "OOP, DSA, OOD",
+      "Device communication (meters, sensors), historian, UI visualization",
+      "SOLID, code review"
+    ],
+    "preferred_skills": [
+      "MES / Life Sciences domain"
+    ]
+  },
+  "match": {
+    "score": 30,
+    "reasoning": "Software Engineer I (Bangalore). Experience level fits (1+ yrs), but the listing marks C# .NET web development as a must, and React/Spring Boot/Hibernate are also absent from profile. Fits: Java, OOP, DSA. Below the 50 minimum match score.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-27 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=68e4584ece01aa91",
+    "job_url_direct": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/162850",
+    "date_posted": "2026-11-26",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "Java"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Honeywell",
+    "search_term": "Software Development Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "skip_reason": "C# .NET web development is a must and not in profile; match 30. User chose to skip 2026-11-27."
+}

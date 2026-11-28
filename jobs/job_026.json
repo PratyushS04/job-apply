@@ -1,0 +1,68 @@
+{
+  "id": "job_026",
+  "url": "https://in.indeed.com/viewjob?jk=3c09deb0c3be6fcf",
+  "source": "jobspy",
+  "created_at": "2026-11-24T04:49:59.118415+00:00",
+  "updated_at": "2026-11-24T04:53:05.323447+00:00",
+  "company": "NationsBenefits",
+  "title": "Software Development Engineer I - DevOps",
+  "location": "TS, India",
+  "job_type": "fulltime",
+  "description": "**Key Responsibilities**\n\n* Design, develop, and maintain internal tools, frameworks, and APIs that improve developer experience, reduce cognitive load, and productivity at scale.\n* Build automation for CI/CD pipelines using GitHub Actions and Azure DevOps, ensuring consistency, reliability, and security.\n* Collaborate with application development teams to understand their workflows and create solutions that simplify deployment, testing, and monitoring.\n* Write high-quality, maintainable code in .NET, Java, and TypeScript/JavaScript.\n* Contribute to the design and development of infrastructure-as-code solutions for large-scale, cloud-native platforms (Azure, Kubernetes).\n* Champion software engineering best practices: code reviews, automated testing, version control, and observability.\n* Partner with DevOps and development engineers to bridge gaps between infrastructure and application development while evangelizing best practices.\n* Mentor team members from operational backgrounds in software engineering practices. Required Skills &\n\n  \n\n**Qualifications**\n\n* Bachelor's degree in Computer Science, Information Technology, or a related field\n* Proven experience as a Platform Engineer or in a similar role, with expertise in automation, infrastructure, and CI/CD pipelines (GitHub Actions, Azure DevOps) supporting web-scale applications.\n* Strong software engineering background with experience in one or more of our core languages: .NET, Java, TypeScript/JavaScript.\n* Experience in .Net or Java ecosystems and in integrating these technologies into CI/CD workflows.\n\n\u2022 Familiarity with infrastructure-as-code (Terraform, CDK, Bicep, or similar). \u2022 Experience developing APIs, SDKs, or developer tools.\n\n* Strong problem-solving skills and ability to work cross-functionally with both developers and operations teams. Preferred Qualifications\n* Experience working in highly regulated environments.\n* Experience with containerization tools such as Docker and container orchestration with Kubernetes beyond AKS (e.g., Helm).\n* Experience with monitoring and observability tools (e.g., DataDog, Prometheus, Grafana) to monitor platform health.",
+  "requirements": {
+    "required_skills": [
+      "Proven platform engineer experience",
+      "CI/CD (GitHub Actions, Azure DevOps)",
+      ".NET/Java/TypeScript",
+      "IaC (Terraform/Bicep)",
+      "APIs/SDKs/dev tools"
+    ],
+    "preferred_skills": [
+      "Docker, Kubernetes, Helm",
+      "Datadog/Prometheus/Grafana"
+    ]
+  },
+  "match": {
+    "score": 30,
+    "reasoning": "Deal-breaker: platform/DevOps role needing proven CI/CD and infrastructure-as-code experience; none in profile. Fits: Java/JavaScript, internal tool automation (Apps Script).",
+    "deal_breaker": "stack",
+    "analyzed": "2026-11-24 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": "2026-11-24: user chose 'Best fits only' after fit review; skipped (stack).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=3c09deb0c3be6fcf",
+    "job_url_direct": "https://nationsbenefits.breezy.hr/p/f8f4e710d8d2-software-development-engineer-i-devops?source=indeed",
+    "date_posted": "2026-11-23",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "Java",
+      "JavaScript"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Nationsbenefits",
+    "search_term": "Software Development Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  }
+}

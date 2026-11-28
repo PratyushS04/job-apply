@@ -1,0 +1,152 @@
+{
+  "id": "job_020",
+  "url": "https://in.indeed.com/viewjob?jk=2ee0a91d27592aea",
+  "source": "jobspy",
+  "created_at": "2026-11-24T04:49:59.030686+00:00",
+  "updated_at": "2026-11-24T08:56:40.076908+00:00",
+  "company": "Itron",
+  "title": "Software Engineer",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "Itron is innovating new ways for utilities and cities to manage energy and water. We create a more resourceful world to protect essential resources for today and tomorrow. Join us.\n\n**Job Description**\n\nItron Resiliency Solutions is an innovative business unit within Itron focused on solving mission critical problems for utilities through software and AI. Resiliency Solutions offers unique, market leading solutions for front-line worker safety, storm response, excavation damage prevention, construction management, and many more. These software and AI solutions solve end-to-end challenges for the utilities that power our society and are used by the largest and most complex organizations in the world such as National Grid, Southern Company, and Exelon.\n\nItron Resiliency Solutions is a global, diverse team of builders and innovators who tackle previously impossible challenges for our customers. If you have a desire to challenge yourself, solve impactful problems, and work with a passionate and talented team, this is the place.\n\nThe Emergency Preparedness & Response (EP&R) team builds the systems that keep critical operations running when it matters most. When storms and severe weather threaten communities and infrastructure across the US, our platform enables customers to rapidly procure, mobilize, and manage the workforce needed to respond to and recover from storm damage \u2014 often under tight timelines and high-stakes conditions. We are looking for a Principal Engineer who is deeply hands-on, works backward from customer pain points and business needs, and measures success by impact rather than lines of code shipped. You will be the technical anchor of the team: a backend-heavy full-stack engineer who knows our systems inside and out, reasons rigorously about trade-offs, and raises the engineering bar for everyone around you while leading the team toward outcomes that genuinely matter.\n\n**About the role**\n------------------\n\nWe're hiring a Software Engineer in Bengaluru to build and run production services. You'll own features end to end \u2014 from understanding the problem to shipping, monitoring and fixing what you built \u2014 with growing independence and support from senior engineers.\n\nOur India engineering team is taking full ownership of core products and growing quickly, including a ground-up rebuild of a customer-critical service. You'll work closely with senior engineers, your Engineering Manager, Product and Customer Support.\n\n**What you'll own in your first year**\n--------------------------------------\n\n* **Own:** Own features and services end to end with speed and quality \u2014 build, test, release, monitor, fix.\n* **Well-scoped problems, then bigger ones.** Start with clearly defined work and grow into breaking down ambiguous problems yourself.\n* **Design.** Write design notes for your features and get them reviewed; contribute to larger designs led by senior engineers.\n* **Quality.** Write tests, add observability, and take part in on-call so issues are caught before customers see them.\n* **Customers.** Understand who uses what you build, and learn from support issues what to fix next.\n* **Code reviews.** Give and receive thoughtful reviews, and help onboard engineers who join after you.\n\n**What you must bring**\n-----------------------\n\nThese are the bar. We can't teach them on the job.\n\n* **Experience:** 1\u20134 years building production software. We level on demonstrated scope, not years alone.\n* **You've shipped code that runs in production.** Features or services you built, released and supported \u2014 not only coursework or prototypes.\n* **You are strong at problem solving.** You can take an unfamiliar, feature-sized problem, reason through it, and land on a simple, correct solution.\n* **You work independently toward a clear goal.** Given a clear goal, you figure out the steps, unblock yourself, and ask for help at the right moments.\n\nWe care how you engineer more than which language you did it in.\n\n**Technical background**\n------------------------\n\nYou've built production software with a modern stack, such as:\n\n* **Cloud:** hands-on with AWS \u2014 you've deployed and debugged services running on it.\n* **Languages:** strong in at least one modern language such as Python, Java or JavaScript/TypeScript.\n* **Frameworks:** modern service frameworks such as FastAPI, Node.js or equivalents.\n* **Databases:** solid data modeling and query fundamentals \u2014 you can design a schema, use indexes well, and explain why a query is slow and how you'd fix it.\n* **Fundamentals:** data structures, API design, and the basics of caching and concurrency.\n\nExact tools matter less than depth. Strong experience on an equivalent stack is welcome.\n\n**What sets great candidates apart**\n------------------------------------\n\n* **Impact you can explain.** You can say what changed because of something you built \u2014 for users, performance or reliability.\n* **One problem you went deep on.** A bug, a performance issue or a design where you dug past the surface to understand why.\n* **Ownership beyond the ticket.** You've fixed what you shipped when it broke, and improved it after release without being asked.\n* **Framework mindset:** You notice repeated code and turn it into something reusable.\n* **Learning speed.** You've picked up a new domain, codebase or technology quickly and delivered in it.\n* **Curiosity about the user.** You've asked why a requirement exists, or suggested a simpler way to solve the user's problem.\n\n**What we look for in everyone we hire**\n----------------------------------------\n\nWhatever the role, we hire for six things.\n\n* **Customer obsession.** You care who uses what you build and whether it actually helped them.\n* **Impact over activity.** You measure success by outcomes, not tickets closed or lines written.\n* **Honesty.** You're specific about your own part in team work, raise problems early, and say what didn't work.\n* **Independence.** You don't wait to be told every next step. You figure things out with little hand-holding. You will work with leaders who will partner with you in the journey.\n* **Passion.** Not the word on a resume \u2014 the evidence: a side project, a technology you went deep on, something you built because you wanted to.\n* **Depth.** At least one thing you've built or debugged that you can explain down to the internals and the tradeoffs.\n\nItron is committed to building an inclusive and diverse workforce and providing an authentic workplace experience for all employees. If you are excited about this role but your past experiences don't perfectly align with every requirement, we encourage you to apply anyway. In the end, you may be just who we are looking for!  \n  \nThe successful candidate's starting wage will be determined based on permissible, non-discriminatory factors such as skills and experience.  \n  \nItron is proud to be an Equal Opportunity Employer. If you require an accommodation to apply, please contact a recruiting representative at 1-800-635-5461 or email Accessibility@itron.com.\n\nItron is transforming how the world manages energy, water and city services. Our trusted intelligent infrastructure solutions help utilities and cities improve efficiency, build resilience and deliver safe, reliable and affordable service. With edge intelligence, we connect people, data insights and devices so communities can better manage the essential resources they rely on to live. Join us as we create a more resourceful world: www.itron.com",
+  "requirements": {
+    "required_skills": [
+      "1-4 yrs production software",
+      "AWS hands-on",
+      "Python/Java/JavaScript",
+      "FastAPI/Node.js",
+      "Data modeling, SQL",
+      "DSA, API design"
+    ],
+    "preferred_skills": []
+  },
+  "match": {
+    "score": 48,
+    "reasoning": "Fits: Python/JavaScript, Node.js/Express, SQL/DBMS, DSA. Gaps: ~11 months vs 1-4 yrs; no AWS; posting body describes a Principal Engineer, so level is unclear.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-24 (board description)"
+  },
+  "resume": {
+    "status": "APPROVED",
+    "path": "resumes/job_020/resume_v1.tex",
+    "pdf_path": "resumes/job_020/resume_v1.pdf",
+    "version": 1,
+    "review_notes": "resumes/job_020/review/review_notes.md (7/10)",
+    "approved": {
+      "date": "2026-11-24",
+      "by_user": "apply all four",
+      "version": 1
+    }
+  },
+  "application": {
+    "status": "SUBMITTED",
+    "questions": [],
+    "answers": [
+      {
+        "q": "How did you hear",
+        "a": "Indeed.com"
+      },
+      {
+        "q": "Ever employed by Itron",
+        "a": "No"
+      },
+      {
+        "q": "School (pick list)",
+        "a": "Others (RCOEM not listed; name is on the resume)"
+      },
+      {
+        "q": "Degree / field",
+        "a": "Bachelor of Technology / Computer and Information Science"
+      },
+      {
+        "q": "GPA",
+        "a": "7.57 / 10 CGPA"
+      },
+      {
+        "q": "Eligible to work",
+        "a": "Yes"
+      },
+      {
+        "q": "18+",
+        "a": "Yes"
+      },
+      {
+        "q": "Non-compete limiting Itron work",
+        "a": "No (user)"
+      },
+      {
+        "q": "Conflict of interest",
+        "a": "No (user)"
+      },
+      {
+        "q": "Background check and drug test",
+        "a": "Yes (user)"
+      },
+      {
+        "q": "Notice weeks",
+        "a": "blank (user)"
+      },
+      {
+        "q": "Gender",
+        "a": "Male (user)"
+      },
+      {
+        "q": "Terms",
+        "a": "accepted (user)"
+      }
+    ],
+    "required_fields": {},
+    "screenshots": [
+      "applications/job_020/screenshots/confirmation.jpg"
+    ],
+    "apply_url": "https://itron.wd5.myworkdayjobs.com/en-US/Itron/job/India-Bangalore/Software-Engineer_JR103126",
+    "posting_checked": "2026-11-24 live",
+    "location_confirmed": "Bangalore (hybrid)",
+    "resume_upload": "applications/job_020/Animesh_Murai_Resume.pdf",
+    "note": "User created the Itron Workday account (2026-11-24). Claude filled all steps to Review in HP Chrome; Submit not clicked.",
+    "links": [
+      "LinkedIn",
+      "GitHub"
+    ],
+    "submitted": "2026-11-24, by Claude on user's 'submit'",
+    "portal_status": "Review"
+  },
+  "user_comment": null,
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=2ee0a91d27592aea",
+    "job_url_direct": "https://itron.wd5.myworkdayjobs.com/en-US/Itron/job/India-Bangalore/Software-Engineer_JR103126",
+    "date_posted": "2026-11-23",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": 1,
+    "candidate_skills_mentioned": [
+      "Java",
+      "Python",
+      "JavaScript",
+      "Node.js"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Itron",
+    "search_term": "Software Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ],
+    "note": "Resume v1 approved for this application (2026-11-24)."
+  }
+}

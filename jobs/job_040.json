@@ -1,0 +1,73 @@
+{
+  "id": "job_040",
+  "url": "https://in.indeed.com/viewjob?jk=b952fd28e7efe5db",
+  "source": "jobspy",
+  "created_at": "2026-11-26T05:13:58.119209+00:00",
+  "updated_at": "2026-11-26T05:22:13.022523+00:00",
+  "company": "Oribah Inc.",
+  "title": "Founding Backend Engineer \u2013 Node.js / TypeScript, AWS, AI Platform",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "About Oribah Oribah Inc. is a US company (Delaware) building AI infrastructure for experiential travel. Flights and hotels went online in 1996; experiential travel is still assembled by hand. Oribah puts it online, in one place, at one price. Proven with paying customers before the platform was built. Patent pending (US patent application filed November 2026; first filed December 2025). A working platform on a private pilot server, now heading to production. What you'll build - Take a working B2B marketplace from private pilot to production on AWS, with multi-tenant access for travel advisors, suppliers and operations teams. - Integrations with live third-party data (flight status, exchange rates, travel advisories) and supplier APIs. - Multi-currency pricing, payments and commissions, with full audit trails. - AI features with a human in the loop: AI-assisted workflows where a travel expert makes the final decision. - Own quality end to end: code review, security sign-off, CI/CD, testing and monitoring. - Help hire and lead the next engineers. Stack: Node.js, TypeScript, PostgreSQL, AWS, REST APIs, CI/CD, LLM APIs. Must have - 6+ years in backend engineering, with at least 4 on Node.js / TypeScript in production. - Has designed and run multi-tenant or B2B systems on AWS with PostgreSQL. - Has owned security in production: authentication, access control, data isolation, OWASP. - Uses AI coding tools daily and reviews their output critically. Strong plus: marketplace, booking or payments platforms; large-scale third-party integrations; LLM or agent features in production; early-stage startup experience. You'll fit if you like owning problems end to end, working closely with the founder, writing decisions down, and moving fast without perfect information. What you get: founding engineer title and ESOPs; Rs 25-35 LPA; hybrid, based in Bengaluru, Chennai or Hyderabad; the chance to build the engineering team from the first hire. Process: 30-minute call with the founder, then a mutual NDA with an invention-assignment clause, then a 90-minute live technical session, then a written offer. Apply here with your CV and something you built that you're proud of (a link or a short write-up).\n\nPay: \u20b92,500,000.00 - \u20b93,500,000.00 per year\n\nAbility to commute/relocate:\n\n* Bengaluru, Karnataka: Reliably commute or planning to relocate before starting work (Preferred)\n\nApplication Question(s):\n\n* Have you owned security (authentication, access control, data isolation) for a production system? Briefly describe your role.\n\nExperience:\n\n* Node.js: 4 years (Preferred)\n\nWork Location: Hybrid remote in Bengaluru, Karnataka",
+  "requirements": {
+    "required_skills": [
+      "6+ yrs backend, 4+ on Node.js/TypeScript in production",
+      "Multi-tenant B2B systems on AWS + PostgreSQL",
+      "Owned production security (auth, access control, OWASP)",
+      "Daily AI coding tools"
+    ],
+    "preferred_skills": [
+      "Marketplace/payments",
+      "LLM features in production"
+    ]
+  },
+  "match": {
+    "score": 10,
+    "reasoning": "Deal-breaker: founding engineer role needing 6+ years backend with 4 on Node.js/TypeScript in production and ownership of production security. Candidate has ~11 months.",
+    "deal_breaker": "experience",
+    "analyzed": "2026-11-26 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=b952fd28e7efe5db",
+    "job_url_direct": null,
+    "date_posted": "2026-11-25",
+    "is_remote": false,
+    "salary": {
+      "min": 2500000.0,
+      "max": 3500000.0,
+      "currency": "INR",
+      "interval": "yearly"
+    },
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "Node.js",
+      "REST APIs"
+    ],
+    "company_url": null,
+    "search_term": "Software Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "skip_reason": "User chose 4, 7, 9, 10 after fit review (2026-11-26)"
+}

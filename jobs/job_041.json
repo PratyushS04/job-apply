@@ -1,0 +1,71 @@
+{
+  "id": "job_041",
+  "url": "https://in.indeed.com/viewjob?jk=4c69724f8c11f414",
+  "source": "jobspy",
+  "created_at": "2026-11-26T05:13:58.148151+00:00",
+  "updated_at": "2026-11-26T05:22:13.022523+00:00",
+  "company": "Bugbattlers Technologies Private Limited",
+  "title": "Flutter Developer",
+  "location": "MH, India",
+  "job_type": "fulltime, internship",
+  "description": "Hiring: Flutter Developer Intern\n\nCompany: BugBattlers Technologies Pvt. Ltd.\n\nLocation: Kothrud, Pune \u2013 411038\n\nExperience: Fresher\n\nEmployment Type: Internship\n\nInternship Duration: 3 Months\n\nStipend: Unpaid (No Stipend)\n\nJob Description\n\nWe are looking for enthusiastic and motivated Flutter Developer Interns who are interested in mobile application development. Candidates should have basic knowledge of Flutter and Dart and be passionate about building responsive, user-friendly Android and iOS applications.\n\nRoles & Responsibilities\n\nDevelop and maintain mobile applications using Flutter.\n\nWrite clean, reusable and maintainable code using Dart.\n\nBuild responsive and user-friendly mobile application interfaces.\n\nIntegrate REST APIs into mobile applications.\n\nWork with backend developers for API and database integration.\n\nDebug and resolve application errors and issues.\n\nTest applications across different screen sizes and devices.\n\nCollaborate with the development team on real-world projects.\n\nLearn and implement new mobile development technologies.\n\nRequired Skills\n\nBasic knowledge of Flutter.\n\nUnderstanding of Dart programming language.\n\nKnowledge of widgets, layouts and navigation in Flutter.\n\nBasic understanding of REST API integration.\n\nKnowledge of JSON data handling.\n\nUnderstanding of object-oriented programming (OOP).\n\nBasic knowledge of Git and GitHub.\n\nGood problem-solving skills and willingness to learn.\n\nGood to Have\n\nKnowledge of Firebase.\n\nBasic understanding of state management (Provider, GetX or Bloc).\n\nExperience developing Android or iOS applications.\n\nKnowledge of SQLite or other databases.\n\nFamiliarity with Android Studio or VS Code.\n\nCompletion of a Flutter or Mobile App Development course.\n\nEligibility\n\nFreshers and recent graduates can apply.\n\nCandidates who have completed a Flutter / Mobile Application Development course are preferred.\n\nBasic knowledge of Dart and Flutter is required.\n\nCandidates should be interested in building a career in mobile application development.\n\nInternship Details\n\nDuration: 3 Months.\n\nInternship Type: Unpaid (No Stipend).\n\nPractical exposure to real-world mobile application development projects.\n\nOpportunity to work with an experienced development team.\n\nHow to Apply?\n\nInterested candidates can share their updated resumes.\n\nContact: +91 7972812221\n\nEmail: hr@bugbattlers.com\n\nWebsite: https://bugbattlers.com/\n\nCompany: BugBattlers Technologies Pvt. Ltd.\n\nOffice Location: Kothrud, Pune \u2013 411038\n\nBenefits:\n\n* Flexible schedule\n\nWork Location: In person",
+  "requirements": {
+    "required_skills": [
+      "Flutter basics",
+      "Dart",
+      "Widgets/layouts/navigation",
+      "REST/JSON",
+      "OOP",
+      "Git/GitHub"
+    ],
+    "preferred_skills": [
+      "Firebase",
+      "State management",
+      "Android/iOS apps"
+    ]
+  },
+  "match": {
+    "score": 15,
+    "reasoning": "Deal-breaker: unpaid 3-month Flutter internship (in person, Kothrud, Pune) while candidate is employed full time at Accenture; Flutter and Dart are required and not in profile.",
+    "deal_breaker": "internship_unpaid",
+    "analyzed": "2026-11-26 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=4c69724f8c11f414",
+    "job_url_direct": null,
+    "date_posted": "2026-11-24",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "REST APIs",
+      "Git"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Bugbattlers-Technologies-Private-Limited",
+    "search_term": "Software Engineer",
+    "search_location": "Pune",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "skip_reason": "User chose 4, 7, 9, 10 after fit review (2026-11-26)"
+}

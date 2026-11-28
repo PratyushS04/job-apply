@@ -1,0 +1,76 @@
+{
+  "id": "job_022",
+  "url": "https://www.naukri.com/job-listings-java-developer-the-glove-new-delhi-bengaluru-0-to-5-years-231126020165",
+  "source": "jobspy",
+  "created_at": "2026-11-24T04:49:59.062509+00:00",
+  "updated_at": "2026-11-24T04:53:05.323447+00:00",
+  "company": "The Glove",
+  "title": "Java Developer",
+  "location": "Bengaluru, New Delhi(Nehru Place), India",
+  "job_type": "fulltime",
+  "description": "**Job Title: Java Developer**\n\n**Experience:** 2-5 Years  \n**Employment Type:** Full-Time  \n**Industry:** IT Services & Consulting\n\n  \n\n**Job Description**\n\nWe are looking for a Java Developer with hands-on experience in Java, Spring Boot and backend application development. The candidate should have a good understanding of software development principles and experience building and maintaining reliable applications.\n\n  \n\n**Key Responsibilities**\n\n* Develop and maintain applications using Java and Spring Boot.\n* Build and integrate RESTful APIs and backend services.\n* Work with relational databases such as MySQL or PostgreSQL.\n* Write clean, reusable and efficient code.\n* Identify and resolve technical issues and application bugs.\n* Collaborate with development and QA teams throughout the development lifecycle.\n\n**Required Skills**\n\n* Strong knowledge of Core Java and OOP concepts.\n* Hands-on experience with Spring Boot and Spring Framework.\n* Knowledge of Hibernate / JPA.\n* Experience with REST API development.\n* Good understanding of SQL and relational databases.\n* Familiarity with Git and Maven.\n\n**Preferred Skills**\n\n* Knowledge of Microservices architecture.\n* Exposure to AWS / Azure and Docker.\n* Understanding of Agile development practices.\n\n  \n\n**Education**\n\nBachelor's or Master's degree in Computer Science, IT, Engineering or a related field.",
+  "requirements": {
+    "required_skills": [
+      "2-5 yrs",
+      "Core Java, OOP",
+      "Spring Boot, Hibernate/JPA",
+      "REST APIs",
+      "SQL",
+      "Git, Maven"
+    ],
+    "preferred_skills": [
+      "Microservices",
+      "AWS/Azure, Docker"
+    ]
+  },
+  "match": {
+    "score": 35,
+    "reasoning": "Deal-breaker: posting body says 2-5 years (board listed 0+). Also Spring Boot/Hibernate not in profile. Fits: Java, SQL/MySQL, REST, Git.",
+    "deal_breaker": "experience",
+    "analyzed": "2026-11-24 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": "2026-11-24: user chose 'Best fits only' after fit review; skipped (experience).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "naukri",
+    "board_url": "https://www.naukri.com/job-listings-java-developer-the-glove-new-delhi-bengaluru-0-to-5-years-231126020165",
+    "job_url_direct": null,
+    "date_posted": "2026-11-23",
+    "is_remote": false,
+    "salary": {
+      "min": 50000.0,
+      "max": 300000.0,
+      "currency": "INR",
+      "interval": "yearly"
+    },
+    "job_level": null,
+    "experience_range": "0-5 Yrs",
+    "required_experience_years_estimate": 0,
+    "candidate_skills_mentioned": [
+      "Java",
+      "SQL",
+      "MySQL",
+      "Git"
+    ],
+    "company_url": "https://www.naukri.com/the-glove-jobs-careers-63622",
+    "search_term": "Software Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  }
+}

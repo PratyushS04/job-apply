@@ -1,0 +1,83 @@
+{
+  "id": "job_021",
+  "url": "https://in.indeed.com/viewjob?jk=62575170eecfb149",
+  "source": "jobspy",
+  "created_at": "2026-11-24T04:49:59.048449+00:00",
+  "updated_at": "2026-11-24T04:57:29.644956+00:00",
+  "company": "Mavenir",
+  "title": "Graduate Engineer, Software",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "Mavenir is building the future of networks and pioneering advanced technology, focusing on the vision of a single, software-based automated network that runs on any cloud. As the industry's only end-to-end, cloud-native network software provider, Mavenir is transforming the way the world connects, accelerating software network transformation for 250+ Communications Service Providers in over 120 countries, which serve more than 50% of the world\u2019s subscribers.\n\n**Role Summary**\n\nPlans, designs, develops and tests software systems or applications for software enhancements and new products including cloud-based or internet-related tools.\n\n**Key Responsibilities**\n\n* Generative AI application development\n* LLMs, SLMs, RAG, agents, tool-calling, and prompt engineering\n* AI gateway or AI platform concepts\n* LLM fine-tuning and evaluation\n* ML model training and ML pipelines\n* Python-based backend development\n* FastAPI, REST APIs, microservices, and async processing\n* Vector databases such as Milvus, FAISS, Qdrant, Weaviate, or Pinecone\n* ML frameworks such as PyTorch, TensorFlow, Hugging Face Transformers, or Scikit-learn\n* Fine-tuning frameworks such as PEFT, LoRA, QLoRA, TRL, or Unsloth\n* Workflow orchestration using Airflow, Prefect, Kubeflow, Dagster, or similar tools\n* Containerization using Docker\n* Kubernetes-based deployment experience\n* Observability using logs, metrics, traces, dashboards, and alerts\n* Strong understanding of scalable system design\n* Good software engineering fundamentals, clean coding, testing, and documentation\n\n**Job Requirements**\n\n* Design, develop, and deploy AI solutions across Generative AI, AI Platforms, Voice AI, LLM Fine-Tuning, and MLOps.\n* Build production-grade applications using LLMs, RAG, Agents, and Prompt Engineering.\n* Develop scalable APIs, backend services, and AI/ML pipelines.\n* Contribute to AI platform development, performance optimization, and production deployments.\n\nMust-Have Skills:  \n\n* Strong programming skills in C, C++ and Python.\n* Strong understanding of scalable system design.\n* Hands-on experience with GenAI, LLMs, RAG, Agents, and Prompt Engineering.\n* Experience building APIs, backend systems, and microservices.\n* Knowledge of ML training, evaluation, and MLOps workflows.\n* Experience with PyTorch, TensorFlow, Hugging Face, or similar frameworks.\n* Familiarity with Docker, Kubernetes, Vector Databases, and cloud-native environments.\n\nPreferred Qualifications:  \n\n* Bachelor's or master's degree in computer science, AI, ML, Data Science, or a related field.\n\n**Accessibility**\n\nMavenir is committed to working with and providing reasonable accommodation to individuals with physical and mental disabilities. If you require any assistance, please state in your application or contact your recruiter.\n\nMavenir is an Equal Employment Opportunity (EEO) employer and welcomes qualified applicants from around the world, regardless of their ethnicity, gender, religion, nationality, age, disability, or other legally protected status.",
+  "requirements": {
+    "required_skills": [
+      "C, C++, Python",
+      "GenAI: LLMs, RAG, agents, prompt engineering",
+      "APIs, backend, microservices",
+      "ML training/MLOps",
+      "PyTorch/TensorFlow/HF",
+      "Docker, Kubernetes, vector DBs"
+    ],
+    "preferred_skills": [
+      "CS/AI degree"
+    ]
+  },
+  "match": {
+    "score": 60,
+    "reasoning": "Graduate role. Fits: C++ and Python, B.Tech CSE (AI & ML), MediHelp (LangChain + Llama 2), scikit-learn, Node/Express APIs, Claude certifications. Gaps: RAG/vector DBs, PyTorch/HF, Docker/Kubernetes, MLOps not in profile.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-24 (board description)"
+  },
+  "resume": {
+    "status": "REVIEWED",
+    "path": "resumes/job_021/resume_v1.tex",
+    "pdf_path": "resumes/job_021/resume_v1.pdf",
+    "version": 1,
+    "review_notes": "resumes/job_021/review/review_notes.md (7/10)"
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": "2026-11-24: posting closed (Workday link says the page doesn't exist; Mavenir careers search shows 0 matching jobs). Resume v1 kept.",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=62575170eecfb149",
+    "job_url_direct": "https://mavenir.wd1.myworkdayjobs.com/en-US/Mavenir_Careers/job/Bangalore-India/Graduate-Engineer--Software_R0016605-1",
+    "date_posted": "2026-11-23",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "C++",
+      "Python",
+      "REST APIs",
+      "scikit-learn"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Mavenir",
+    "search_term": "Software Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ],
+    "note": "Resume v1 drafted 2026-11-24; waiting for application approval of pending lines 001-003, 005-007."
+  }
+}

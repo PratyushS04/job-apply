@@ -1,0 +1,64 @@
+{
+  "id": "job_034",
+  "url": "https://in.indeed.com/viewjob?jk=6e48cbca07e09bb6",
+  "source": "jobspy",
+  "created_at": "2026-11-25T03:52:30.509562+00:00",
+  "updated_at": "2026-11-25T03:54:26.951662+00:00",
+  "company": "Lenskart.com",
+  "title": "C# Sharp",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "Bangalore Full-Time Mid-level\n\n**Walk-ins & hiring events**\n----------------------------\n\n**About this role**\n-------------------\n\nWe are seeking a talented C# Sharp Developer to join our dynamic team. As a C# Sharp Developer, you will be responsible for developing high-quality software applications and solutions. You will collaborate with a team of developers and engineers to design and implement innovative software solutions using C# Sharp programming language.\n\nIf you are passionate about software development and have a strong background in C# Sharp programming, we would love to hear from you.\n\n**Responsibilities:**\n\nDeveloping high-quality software design and architecture\n\nWriting clean, scalable code using C# Sharp programming language\n\nTesting and debugging applications\n\nCollaborating with cross-functional teams to define, design, and ship new features\n\nParticipating in code reviews and providing feedback to other developers\n\nMaintaining and improving existing software\n\n**Qualifications:**\n\nProven experience as a C# Sharp Developer or similar role\n\nStrong proficiency in C# Sharp programming language\n\nExperience with .NET framework\n\nKnowledge of SQL Server and database design\n\nGood understanding of object-oriented programming principles\n\nExcellent troubleshooting and communication skills\n\nBachelor's degree in Computer Science or related field\n\nIf you are looking to take your career to the next level and work on exciting projects in a collaborative environment, apply now to join our team as a C# Sharp Developer.\n\n**Details**\n-----------\n\nJob Type\n\nFull-Time\n\nExperience\n\nMid-level\n\nCategory\n\nTechnology\n\nDeadline\n\nPosted today",
+  "requirements": {
+    "required_skills": [
+      "Proven C# developer experience",
+      "C#, .NET framework",
+      "SQL Server, database design",
+      "OOP"
+    ],
+    "preferred_skills": []
+  },
+  "match": {
+    "score": 20,
+    "reasoning": "Deal-breaker: mid-level role requiring proven C#/.NET experience; no C# or .NET in profile.",
+    "deal_breaker": "stack",
+    "analyzed": "2026-11-25 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=6e48cbca07e09bb6",
+    "job_url_direct": "https://ainterviews.com/job_board/lenskart_ho/job/460/",
+    "date_posted": "2026-11-24",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "SQL"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Lenskart.com",
+    "search_term": "Software Development Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "skip_reason": "User chose 3, 8, 15 only after fit review (2026-11-25)"
+}

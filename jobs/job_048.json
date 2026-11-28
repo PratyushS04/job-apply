@@ -1,0 +1,119 @@
+{
+  "id": "job_048",
+  "url": "https://in.indeed.com/viewjob?jk=b0ef632e8f93ca75",
+  "source": "jobspy",
+  "created_at": "2026-11-28T04:08:57.039480+00:00",
+  "updated_at": "2026-11-28T09:29:39.333609+00:00",
+  "company": "NTT DATA",
+  "title": "Associate Software Development Engineer",
+  "location": "TS, India",
+  "job_type": "fulltime",
+  "description": "Make an impact with NTT DATA\n  \nJoin a company that is pushing the boundaries of what is possible. We are renowned for our technical excellence and leading innovations, and for making a difference to our clients and society. Our workplace embraces diversity and inclusion \u2013 it\u2019s a place where you can grow, belong and thrive.\n  \n  \nYour day at NTT DATA\n  \nThe Associate Software Development Engineer is an entry level subject matter expert, tasked with assisting with designing, developing, and testing software systems, modules, or applications for software enhancements and new products including cloud-based or internet-related tools.\n  \n  \nThis role is accountable for assisting with for detailed design for certain modules/sub-systems, doing prototype for multi-vendor infrastructure, and showcasing it internally or externally to clients.\n  \n  \nThis role designs and develops functionality in a micro-services environment working with APIs, telemetry data, and running ML/AI algorithms on it, working with both structured and unstructured data.\n  \n  \n**Key responsibilities:**  \n\n* Receives detailed instructions to design and develop solutions and functionality that drives the growth of business.\n* Assists with writing and testing code.\n* Assists with the execution of automated testing.\n* Takes directions from various stakeholders to participate in software deployment.\n* Assists with delivering software components while working in collaboration with the product team.\n* Supports the integration and building of solutions through automation and coding, using 3rd party software.\n* Receives detailed instructions to craft, build, and debug large scale distributed systems.\n* Assists with writing, updating and maintaining the technical program, end-user documentation, and operational procedures.\n* Assists with refactoring code.\n* Assists with the reviewing of code written by other developers.\n* Performs any other related task as required.\n\n**To thrive in this role, you need to have:**  \n\n* Basic understanding of cloud architecture and services in multiple public clouds like AWS, GCP, Microsoft Azure, and Microsoft Office 365.\n* Developing subject matter expert in programming languages such as C/C++, C#, Java, JavaScript, Python, Node.js, libraries and frameworks.\n* Some expertise of data structures, algorithms, and software design with strong analytical and debugging skills.\n* Knowledge of micro services-based software architecture and experience with API product development.\n* Some expertise in SQL and no-SQL data stores including Elasticsearch, MongoDB, Cassandra.\n* Basic understanding of container run time (Kubernetes, Docker, LXC/LXD).\n* Some proficiency with agile, lean practices and believes in test-driven development.\n* Possess a can-do attitude and one that takes initiative.\n* Ability to work well in a diverse team with different backgrounds and experience levels.\n* Ability to thrive in a dynamic, fast-paced environment.\n* Some proficiency with CI/CD concepts and tools.\n* Some proficiency with cloud-based infrastructure and deployments.\n* Excellent attention to detail.\n\n**Academic qualifications and certifications:**  \n\n* Bachelor's degree or equivalent in Computer Science, Engineering or a related field.\n* Microsoft Certified Azure Fundamentals preferred.\n* Relevant agile certifications preferred.\n\n**Required experience:**  \n\n* Entry level experience working with geo-distributed teams through innovation, bootstrapping, pilot, and production phases with multiple stakeholders to the highest levels of quality and performance\n* Entry level experience with tools across full software delivery lifecycle, for example. IDE, source control, CI, test, mocking, work tracking, defect management.\n* Entry level experience in Agile and Lean methodologies, Continuous Delivery / DevOps, Analytics / data-driven processes.\n* Familiarity with working with large data sets and ability to apply proper ML/AI algorithms.\n* Entry level experience in developing micro-services and RESTful APIs.\n* Entry level experience in software development.\n\n**Workplace type:** Hybrid Working\n  \n  \nAbout NTT DATA\n  \nNTT DATA is a $30 billion business and technology services leader, serving 75% of the Fortune\n  \n  \nGlobal 100. We are committed to accelerating client success and positively impacting society through\n  \n  \nresponsible innovation. We are one of the world\u2019s leading AI and digital infrastructure providers, with\n  \n  \nunmatched capabilities in enterprise-scale AI, cloud, security, connectivity, data centers and\n  \n  \napplication services. Our consulting and industry solutions help organizations and society move\n  \n  \nconfidently and sustainably into the digital future. As a Global Top Employer, we have experts in more\n  \n  \nthan 70 countries. We also offer clients access to a robust ecosystem of innovation centers as well as\n  \n  \nestablished and start-up partners. NTT DATA is part of NTT Group, which invests over $3 billion each\n  \n  \nyear in RD.\n  \n  \nEqual Opportunity Employer\n  \nNTT DATA is proud to be an Equal Opportunity Employer with a global culture that embraces diversity. We are committed to providing an environment free of unfair discrimination and harassment. We do not discriminate based on age, race, colour, gender, sexual orientation, religion, nationality, disability, pregnancy, marital status, veteran status, or any other protected category. Join our growing global team and accelerate your career with us. Apply today.\n  \n  \nThird parties fraudulently posing as NTT DATA recruiters\n  \n  \nNTT DATA recruiters will never ask job seekers or candidates for payment or banking information during the recruitment process, for any reason. Please remain vigilant of third parties who may attempt to impersonate NTT DATA recruiters whether in writing or by phone in order to deceptively obtain personal data or money from you. All email communications from an NTT DATA recruiter will come from an nttdata.com email address. If you suspect any fraudulent activity, please contact us.",
+  "requirements": {
+    "required_skills": [
+      "Entry-level software development",
+      "C/C++/C#/Java/JavaScript/Python/Node.js",
+      "DSA, software design, debugging",
+      "Microservices and REST API development",
+      "SQL and NoSQL",
+      "Basic cloud (AWS/GCP/Azure)"
+    ],
+    "preferred_skills": [
+      "Docker/Kubernetes basics",
+      "CI/CD",
+      "Agile/TDD",
+      "Azure Fundamentals certification",
+      "ML/AI on large data sets"
+    ]
+  },
+  "match": {
+    "score": 58,
+    "reasoning": "Entry-level Associate SDE (Telangana, hybrid). Fits: languages (Java, Python, JavaScript, C++, Node.js), DSA, REST backend prototype in Node/Express, Google Cloud Pub/Sub, SQL, team ML project (MediHelp: PaddleOCR + Llama 2). Gaps: no Docker/Kubernetes, NoSQL, CI/CD or Azure evidence.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-28 (board description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_048/resume_v1.tex",
+    "pdf": "resumes/job_048/resume_v1.pdf",
+    "upload_copy": "applications/job_048/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_048/review/review_notes.md",
+    "generated": "2026-11-28",
+    "approved": {
+      "date": "2026-11-28",
+      "decision": "proceed"
+    }
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "NTT DATA Phenom careers site, guest apply",
+    "resume_uploaded": "applications/job_048/Animesh_Murai_Resume.pdf",
+    "filling_log": [
+      "2026-11-28: Cookies declined. Resume upload shows a native 'You have Uploaded CV Successfully' alert that froze the tab twice; third attempt captured it. Step 1 filled: name, address, city, postal code, email, device Mobile, phone +91 8308082999. Source fields preset by the site (social_media / Glassdoor, locked). Optional WhatsApp / transactional / marketing boxes left unticked. Waiting for user yes on the required privacy-notice acknowledgement before continuing.",
+      "2026-11-28: Privacy acknowledgement ticked per user; optional WhatsApp/transactional/marketing boxes left unticked. Step 2: experience parsed from resume (location fixed to Hyderabad, India); education Bachelors, Computer Science Engineering, GPA 7.57 from education.json; skills parsed from resume (all on resume). Step 3 voluntary disclosures: none for India. Stopped on Review page before Submit.",
+      "2026-11-28: Submitted after user approval."
+    ],
+    "consents": [
+      {
+        "date": "2026-11-28",
+        "item": "Required privacy-notice acknowledgement (agreementCheck)",
+        "decision": "Yes, as proposed"
+      }
+    ],
+    "submission_approval": {
+      "date": "2026-11-28",
+      "decision": "Submit both",
+      "note": "User approved submitting NTT DATA and Google."
+    },
+    "submitted": {
+      "date": "2026-11-28",
+      "by": "Claude (Claude in Chrome, NTT DATA careers site)",
+      "confirmation_screenshot": "applications/job_048/screenshots/confirmation.jpg",
+      "confirmation_text": "Well done! You have successfully applied for a role at NTT DATA (status=offline-success). Site suggests creating a Workday Candidate Home account to track it; not created."
+    }
+  },
+  "user_comment": null,
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=b0ef632e8f93ca75",
+    "job_url_direct": "https://careers.nttdata.com/global/en/job/R-147641",
+    "date_posted": "2026-11-27",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "C++",
+      "Java",
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Node.js"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Ntt-Data",
+    "search_term": "Software Development Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for this application only, 2026-11-28.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}

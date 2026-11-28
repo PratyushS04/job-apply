@@ -1,0 +1,73 @@
+{
+  "id": "job_045",
+  "url": "https://in.indeed.com/viewjob?jk=c0418846d1f7d5bf",
+  "source": "jobspy",
+  "created_at": "2026-11-27T04:29:51.106607+00:00",
+  "updated_at": "2026-11-27T04:31:36.851892+00:00",
+  "company": "FirstHive",
+  "title": "Java Full Stack Developer",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "**Job Designation:** Senior Java Developer - Full Stack\n\n**Job Location:** Bangalore\n\n**About the Role:**\n\nBuild core platform services and client-facing applications for the CDP. Full stack \u2014 backend data processing and platform APIs through to frontend features that enterprise clients use daily. Hands-on development with senior-level ownership of design decisions, code quality, and mentoring.\n\n**What You Will Do**\n\n***Backend***\n\n* Build and maintain core services \u2014 data ingestion, identity resolution, customer profile unification, event processing\n\n* Design and implement platform APIs consumed by applications and external integrations\n\n* Optimize for high-throughput, low-latency data processing\n\n* Work with Kafka, MongoDB, Datawarehouse , File Storage\n\n***Frontend***\n\n* Build client-facing features \u2014 campaign management, audience segmentation, analytics dashboards\n\n* Develop configuration and administration interfaces\n\n* Implement channel integrations \u2014 email, SMS, push, ad platforms\n\n***Engineering***\n\n* Write clean, tested, production-ready code\n\n* Participate in code reviews, contribute to engineering standards\n\n* Mentor junior developers\n\n**Must-Have**\n\n* 5+ years Java development (Java 11+ / Spring Boot / Spring Framework)\n\n* RESTful APIs and microservices architecture\n\n* Experience with at least two of: Kafka, MongoDB, Datawarehouse\n\n* Frontend \u2014 React\n\n* Database design \u2014 query optimization, indexing, schema design (relational and NoSQL)\n\n* CI/CD, Docker, K8 deployments\n\n* Testing practices \u2014 unit tests, integration tests, E2E Testing\n\n* Comfortable moving between backend and frontend as needed\n\nPay: \u20b92,200,000.00 - \u20b93,000,000.00 per year\n\nWork Location: In person",
+  "requirements": {
+    "required_skills": [
+      "5+ yrs Java 11+/Spring Boot",
+      "REST + microservices",
+      "Two of Kafka/MongoDB/data warehouse",
+      "React",
+      "Docker, K8s, CI/CD",
+      "Unit/integration/E2E tests"
+    ],
+    "preferred_skills": [
+      "Mentoring juniors"
+    ]
+  },
+  "match": {
+    "score": 12,
+    "reasoning": "Deal-breaker: Senior Java Developer, 5+ years required (limit is 2), with mentoring duties. Spring Boot, Kafka, MongoDB, React and Kubernetes not in profile.",
+    "deal_breaker": "experience",
+    "analyzed": "2026-11-27 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=c0418846d1f7d5bf",
+    "job_url_direct": null,
+    "date_posted": "2026-11-26",
+    "is_remote": false,
+    "salary": {
+      "min": 2200000.0,
+      "max": 3000000.0,
+      "currency": "INR",
+      "interval": "yearly"
+    },
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "Java"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Firsthive",
+    "search_term": "Software Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "skip_reason": "Over experience limit: senior role, 5+ years required. User chose to skip 2026-11-27."
+}

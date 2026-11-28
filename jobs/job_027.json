@@ -1,0 +1,62 @@
+{
+  "id": "job_027",
+  "url": "https://in.indeed.com/viewjob?jk=a6e0c56fb9fc7fc2",
+  "source": "jobspy",
+  "created_at": "2026-11-24T04:49:59.135019+00:00",
+  "updated_at": "2026-11-24T04:53:05.323447+00:00",
+  "company": "Cognizant",
+  "title": "Java Full Stack Developer with React",
+  "location": "TS, India",
+  "job_type": "fulltime",
+  "description": "**Job Summary**\n\nThis hybrid day shift role is for an experienced software engineer with seven to ten years of hands on expertise in Java fullstack development using React Springboot microservices Kafka and SQL to build scalable enterprise solutions. The engineer designs robust distributed applications that support asset and wealth management platforms and creates secure reliable services that advance business and client outcomes within a global organization.\n\n**Responsibilities**\n\n* Design comprehensive Java fullstack solutions using React Springboot microservices Kafka and SQL that deliver resilient business capabilities for enterprise asset and wealth management platforms.\n* Develop secure scalable and maintainable backend microservices that support complex data flows event driven processing and transactional workloads aligned with global engineering standards.\n* Implement responsive React based user interfaces that present complex financial and operational information clearly while optimizing performance accessibility and user experience.\n* Configure and optimize Kafka based messaging pipelines to enable reliable event streaming data integration and service decoupling across distributed systems.\n* Craft efficient SQL queries and data models that improve application performance ensure data integrity and support analytical and reporting needs for business stakeholders.\n* Integrate Java Springboot services with internal and external systems ensuring robust APIs consistent error handling secure authentication and clear observability across environments.\n* Conduct thorough unit integration and end to end testing of fullstack components to ensure stability quality and compliance with organizational practices and regulatory expectations.\n* Collaborate with product teams and business partners to translate functional and nonfunctional requirements into technical designs that directly support asset and wealth management use cases.\n* Monitor and troubleshoot production applications proactively using logs metrics and dashboards to minimize downtime and ensure consistent service availability for clients and internal users.\n* Document technical designs APIs data flows and deployment processes comprehensively enabling effective knowledge sharing support readiness and long term maintainability.\n* Participate in agile ceremonies and deliver well scoped increments of functionality that align with sprint goals and contribute to continuous improvement of engineering practices.\n* Optimize hybrid work by using collaboration tools effectively coordinating with global colleagues and ensuring timely communication of progress risks and dependencies.\n* Contribute to innovation initiatives by evaluating emerging technologies and patterns in event driven architecture cloud readiness and fullstack frameworks that can improve organizational solutions.\n\n**Qualifications**\n\n* Possess seven to ten years of professional experience in software engineering with strong proficiency in Java fullstack development using React Springboot and modern tooling.\n* Demonstrate deep hands on experience in designing building and operating Springboot based microservices including RESTful APIs transaction management and dependency injection.\n* Show expertise with Kafka in configuring topics producers consumers and stream processing to support reliable event driven communication between distributed services.\n* Apply advanced SQL skills to design schemas write complex queries tune performance and ensure secure access to structured data across multiple environments.\n* Utilize strong frontend development practices with React including component based architecture state management routing and integration with backend APIs.\n* Bring solid understanding of microservices design principles such as service boundaries data ownership resilience patterns and observability concepts.\n* Employ sound software engineering practices including version control code reviews continuous integration and continuous delivery within an agile or iterative framework.\n* Leverage experience working in hybrid work models using remote collaboration communication and documentation tools to maintain productivity and team alignment.\n* Preferably have exposure to asset and wealth management or broader financial services domains with familiarity in client portfolios transactions and regulatory considerations.\n* Exhibit clear problem solving communication and collaboration skills that support effective engagement with cross functional product operations and infrastructure teams.\n* Adapt quickly to new tools frameworks and industry trends in fullstack development event processing and cloud native applications to keep solutions modern and competitive.\n* Maintain high standards of code quality security and compliance ensuring that applications meet organizational guidelines and contribute positively to client trust and societal confidence in digital services.",
+  "requirements": {
+    "required_skills": [
+      "7-10 yrs Java full stack",
+      "React, Spring Boot, microservices, Kafka, SQL"
+    ],
+    "preferred_skills": []
+  },
+  "match": {
+    "score": 15,
+    "reasoning": "Deal-breaker: 7-10 years required.",
+    "deal_breaker": "experience",
+    "analyzed": "2026-11-24 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": "2026-11-24: user chose 'Best fits only' after fit review; skipped (experience).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=a6e0c56fb9fc7fc2",
+    "job_url_direct": "https://careers.cognizant.com/global-en/jobs/00070751501/java-full-stack-developer-with-react/",
+    "date_posted": "2026-11-23",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "Java",
+      "SQL"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Cognizant-f7abe767",
+    "search_term": "Software Development Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  }
+}

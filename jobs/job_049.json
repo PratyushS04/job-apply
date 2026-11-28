@@ -1,0 +1,74 @@
+{
+  "id": "job_049",
+  "url": "https://in.indeed.com/viewjob?jk=aca68e7ae8754151",
+  "source": "jobspy",
+  "created_at": "2026-11-28T04:08:57.058498+00:00",
+  "updated_at": "2026-11-28T04:32:49.446846+00:00",
+  "company": "The Cigna Group",
+  "title": "Software Engineering Analyst-HIH - Evernorth",
+  "location": "TS, India",
+  "job_type": "fulltime",
+  "description": "Software Engineering Analyst - Full Stack (Python)\n\nPosition Overview\n\nAs a Software Engineering Analyst - Full Stack (Python), you will develop and maintain full-stack applications using Python and modern frontend technologies. You will build backend services, develop UI components, and collaborate with cross-functional teams to deliver quality healthcare technology solutions for Evernorth.\n\nResponsibilities\n\n* Develop and maintain full-stack applications using Python backend and modern frontend technologies, primarily Python and React.js\n* Build backend services using Flask, FastAPI, or Django frameworks.\n* Must have good working knowledge on OOPS and software methodologies.\n* Develop UI components using React.js or Angular following design specifications.\n* Write and maintain database queries and ORM models for data operations.\n* Implement and consume RESTful APIs for service integration.\n* Write unit and integration tests for backend and frontend code.\n* Participate in code reviews and follow established architecture patterns.\n* Debug and troubleshoot application issues across the full stack.\n* Collaborate with team members, product owners, and stakeholders on feature delivery.\n* Maintain technical documentation for code and APIs.\n* Follow Agile development practices and participate in scrum ceremonies.\n\nQualifications:\n\n* 1-3 years of experience in full-stack development.\n* College degree (Bachelor) in Computer Science or related field.\n* Proficiency in Python (Flask, FastAPI, or Django).\n* Front-end experience with JavaScript/TypeScript and React.js or Angular.\n* SQL database experience (PostgreSQL, MySQL).\n* Basic Docker and containerization knowledge.\n* Git version control proficiency.\n* REST API development and integration experience.\n* Agile development methodology familiarity.\n* Strong problem-solving skills.\n\nPreferred Qualifications:\n\n* Experience with cloud platforms (AWS).\n* Familiarity with CI/CD pipelines.\n* Exposure to production environments.\n\nIndustry / Domain Experience Needed:\n\n* Demonstrated experience in full-stack application development.\n* Ability to navigate a geographically diverse team and communicate effectively.\n* Familiarity with Agile practices and collaborative development.\n* Passion for learning new technologies and growing professionally.\n\nLocation & Hours of Work\n\nFull-time position, working 40 hours per week. Primarily based in the Innovation Hub in Hyderabad, India, with flexibility to work remotely as required (3 days WFO and 2 days WAH).\n\n**About Evernorth Health Services**\n\nEvernorth Health Services, a division of The Cigna Group, creates pharmacy, care and benefit solutions to improve health and increase vitality. We relentlessly innovate to make the prediction, prevention and treatment of illness and disease more accessible to millions of people. Join us in driving growth and improving lives.",
+  "requirements": {
+    "required_skills": [
+      "1-3 yrs full-stack development",
+      "Python with Flask, FastAPI or Django",
+      "JavaScript/TypeScript with React or Angular",
+      "SQL (PostgreSQL/MySQL), ORM",
+      "Basic Docker",
+      "Git, REST APIs, Agile"
+    ],
+    "preferred_skills": [
+      "AWS",
+      "CI/CD",
+      "Production exposure"
+    ]
+  },
+  "match": {
+    "score": 35,
+    "reasoning": "Python full-stack analyst (Hyderabad, 3 days in office). Fits: Python, JavaScript, SQL/MySQL, Git, REST APIs. Gaps that are core to the role: no Flask/FastAPI/Django, no React/Angular, no Docker in profile; 1-3 yrs full-stack and candidate has ~11 months (not full-stack). Below the 50 minimum.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-28 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=aca68e7ae8754151",
+    "job_url_direct": "https://jobs.thecignagroup.com/us/en/job/CIGNUS26014523EXTERNALENUS/Software-Engineering-Analyst-HIH-Evernorth?utm_source=indeed&utm_medium=phenom-feeds",
+    "date_posted": "2026-11-27",
+    "is_remote": true,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": 1,
+    "candidate_skills_mentioned": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "MySQL",
+      "Git"
+    ],
+    "company_url": "https://in.indeed.com/cmp/The-Cigna-Group",
+    "search_term": "Software Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "skip_reason": "Core frameworks missing: Flask/FastAPI/Django, React/Angular, Docker (score 35). User chose to skip 2026-11-28."
+}

@@ -1,0 +1,130 @@
+{
+  "id": "job_047",
+  "url": "https://in.indeed.com/viewjob?jk=c552f1efd24b6cf9",
+  "source": "jobspy",
+  "created_at": "2026-11-28T04:08:57.018770+00:00",
+  "updated_at": "2026-11-28T12:10:43.681737+00:00",
+  "company": "Google",
+  "title": "Software Engineer II, Full Stack",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "In most instances, this position requires in-person interviews as part of the hiring process.\n\n### **Minimum qualifications:**\n\n* Bachelor\u2019s degree or equivalent practical experience.\n* 1 year of experience with software development in one or more programming languages (e.g., Python, C, C++, Java, JavaScript).\n* 1 year of experience with data structures and algorithms.\n* 1 year of experience with full stack development, across back-end such as Java, Python, GO, or C++ codebases, and front-end experience including JavaScript or TypeScript, HTML, CSS or equivalent.\n\n  \n\n### **Preferred qualifications:**\n\n* Master's degree or PhD in Computer Science or related technical field.\n* Experience developing accessible technologies.\n* Experience in backend coding languages such as GOLang, Rust, or Java.\n* Experience in ML model coding languages (e.g., Python).\n\n**About the job**\n-----------------\n\nGoogle's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google\u2019s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward.\n\nThe Geo team is focused on building the most accurate, comprehensive, and useful maps for our users, through products like Maps, Earth, Street View, Google Maps Platform, and more. Every month, more than a billion people rely on Maps services to explore the world and navigate their daily lives.  \n  \nThe Geo team also enables developers to use the power of Google Maps platforms to enhance their apps and websites. As they plot a course for the future of mapping, they are solving complex computer science problems, designing beautiful and intuitive product experiences, and improving our understanding of the real world.\n\n**Responsibilities**\n--------------------\n\n* Write product or system development code.\n* Review code developed by other developers and provide feedback to ensure best practices (e.g., style guidelines, checking code in, accuracy, testability, and efficiency).\n* Contribute to existing documentation or educational content and adapt content based on product/program updates and user feedback.\n* Triage product or system issues and debug/track/resolve by analyzing the sources of issues and the impact on hardware, network, or service operations and quality.\n\nGoogle is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form.",
+  "requirements": {
+    "required_skills": [
+      "Bachelor's or equivalent",
+      "1 yr software development (Python/C/C++/Java/JavaScript)",
+      "1 yr data structures and algorithms",
+      "1 yr full stack: back end (Java/Python/Go/C++) and front end (JavaScript/TypeScript, HTML, CSS)"
+    ],
+    "preferred_skills": [
+      "MS/PhD",
+      "Accessible technologies",
+      "Go, Rust or Java backend",
+      "Python for ML"
+    ]
+  },
+  "match": {
+    "score": 50,
+    "reasoning": "Google Geo SWE II, Full Stack (Bangalore). Fits: B.Tech CSE (AI & ML); Java, Python, C++, JavaScript; DSA (300 LeetCode); JavaScript tools at work; Node.js/Express prototype backend; HTML/CSS. Gaps: ~11 months in tech, and the 1-year full-stack minimum is borderline (front end is JavaScript tooling plus native mobile, no React/TypeScript). This would be the 3rd Google application in 30 days (job_007 on 2026-11-24, job_030 on 2026-11-25). Google vendor history through Accenture must be disclosed.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-28 (board description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_047/resume_v1.tex",
+    "pdf": "resumes/job_047/resume_v1.pdf",
+    "upload_copy": "applications/job_047/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_047/review/review_notes.md",
+    "generated": "2026-11-28",
+    "approved": {
+      "date": "2026-11-28",
+      "decision": "proceed"
+    }
+  },
+  "application": {
+    "status": "SUBMITTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [
+      "applications/job_047/screenshots/confirmation.jpg"
+    ],
+    "portal": "Google Careers (signed in as the user)",
+    "resume_uploaded": "applications/job_047/Animesh_Murai_Resume.pdf",
+    "filling_log": [
+      "2026-11-28: Role info answered: location Bengaluru; bachelor's Yes, 1 yr software development Yes, 1 yr DSA Yes (same as job_007/job_030); eligible to work Yes; sponsorship No. '1 yr full stack' left blank for the user. Careers profile: old resume removed, job_047 resume uploaded with 'fill out from resume' unticked; other profile fields unchanged. Accuracy certification not ticked, profile not saved yet: waiting for user.",
+      "2026-11-28: Accuracy certification ticked per user; profile saved with job_047 resume. Full-stack qualification answered Not sure (user, Yes as proposed). VSI filled from stored answers (Male / Asian / No disability / Never served); VSI processing consent NOT ticked, waiting for user.",
+      "2026-11-28: VSI consent ticked per user; Review page checked (tailored resume, education unchanged, Alphabet vendor Yes, answers as agreed). Apply is disabled until the Google applicant-privacy consent box is ticked; not ticked, waiting for user.",
+      "2026-11-28: Applicant-privacy consent ticked per user ('Tick it and apply'); Apply clicked. Dashboard shows the Full Stack application as Submitted. Google banner: 3-applications-per-30-days limit now reached on this account."
+    ],
+    "consents": [
+      {
+        "date": "2026-11-28",
+        "item": "Careers profile accuracy certification",
+        "decision": "Yes, as proposed"
+      },
+      {
+        "date": "2026-11-28",
+        "item": "VSI processing consent",
+        "decision": "Submit both"
+      },
+      {
+        "date": "2026-11-28",
+        "item": "Google applicant and candidate privacy policy consent (Review page)",
+        "decision": "Tick it and apply"
+      }
+    ],
+    "submission_approval": {
+      "date": "2026-11-28",
+      "decision": "Submit both",
+      "note": "User approved submitting Google ('Submit both'); applicant-privacy consent confirmed separately ('Tick it and apply')."
+    },
+    "submitted": {
+      "date": "2026-11-28",
+      "by": "Claude (Claude in Chrome, Google Careers)",
+      "confirmation_screenshot": "applications/job_047/screenshots/confirmation.jpg",
+      "confirmation_text": "Dashboard: 'Software Engineer II, Full Stack - Bengaluru, Updated 3 seconds ago, Submitted'. Banner: 'You can't submit an application at this time. You've reached the limit of 3 applications in a 30 day window.'"
+    }
+  },
+  "user_comment": null,
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=c552f1efd24b6cf9",
+    "job_url_direct": "https://careers.google.com/jobs/results/101733892083327686-software-engineer-ii/",
+    "date_posted": "2026-11-27",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": 1,
+    "candidate_skills_mentioned": [
+      "C++",
+      "Java",
+      "Python",
+      "JavaScript",
+      "Data structures and algorithms",
+      "HTML",
+      "CSS"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Google",
+    "search_term": "Software Development Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for this application only, 2026-11-28.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}

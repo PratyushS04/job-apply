@@ -1,0 +1,149 @@
+{
+  "id": "job_017",
+  "url": "https://in.indeed.com/viewjob?jk=7e1ad4ae0753156c",
+  "source": "jobspy",
+  "created_at": "2026-11-24T04:49:58.985232+00:00",
+  "updated_at": "2026-11-24T07:31:07.030008+00:00",
+  "company": "Verisk",
+  "title": "Software Engineer I",
+  "location": "TS, India",
+  "job_type": "fulltime",
+  "description": "We have an exciting opportunity for a Software Engineer I to join our Web Application team as a full-stack engineer. You will work on a mix of new projects and the maintenance and support of existing web applications, as we deliver SaaS applications in the cloud. As part of a small agile team, you will contribute to new features, learn how our products and architecture are built, and grow into owning features alongside experienced engineers. We want to talk to you if you care about quality, learn quickly, and want to delight customers.\n\n  \n\nPrincipal responsibilities\n  \n\n* Write quality code and help design performant, efficient, and reusable solutions that meet our business goals.\n* Develop, maintain, and support applications, components, and services, using current and new technologies.\n* Understand existing code, maintain existing applications, and enhance them with new features.\n* Take on well-defined tasks, and ask for help early when you're stuck.\n* Keep quality high and the applications responsive.\n* Work as part of an agile team to design and launch new features, and take part in team ceremonies (refinements, stand-ups, demos, retrospectives).\n* Partner with Architecture, DevOps, DBA, QA, Support, Product, and peer platform teams.\n* Take part in code reviews: review teammates' work and respond to feedback on your own.\n* Document code, technical specifications, and implementation, and share knowledge within the team.\n* Collaborate with onshore (US) teams across time zones.\n* Be available for occasional off-hours or weekend support, particularly for severe or critical issues.\n\n  \n\nRequired experience\n  \n\n* Hands-on experience with C# and .NET (Framework or Core).\n* ASP.NET MVC or ASP.NET Web API (REST).\n* SQL, with Microsoft SQL Server preferred.\n* HTML, CSS, and JavaScript.\n* API integrations using JSON and REST.\n* A unit testing framework (for example NUnit).\n* Source control with Git, and Microsoft Visual Studio.\n* A good understanding of object-oriented design and software development processes.\n* Strong analytical and troubleshooting skills.\n* Clear communication, one-on-one and in small groups.\n* The ability to learn quickly, teach yourself, and adapt to new technologies.\n\nNice to have\n  \n\n* A modern front-end framework such as React or Angular (TypeScript a plus).\n* ASP.NET Web Forms, Entity Framework or EF Core, ADO.NET, LINQ, and IIS.\n* jQuery, AJAX, and Kendo UI or a similar component library.\n* AWS, especially Lambda, S3, SQS, and Batch.\n* Asynchronous and parallel programming (async/await, the TPL).\n* SOAP services and SSO (single sign-on) concepts.\n* Exposure to microservices, distributed systems, and CI/CD.\n* Containerization, Windows Services, and cron jobs.\n* Building deployable artifacts and promoting changes through environments.\n* Interest in AI-assisted development (for example GitHub Copilot or Claude), including reviewing and verifying AI-generated code.\n\nQualifications\n  \n\n* 1+ years of experience working on web-based applications.\n* Bachelor's degree (B.E./B.Tech or equivalent) in Computer Science, Software Engineering, or a related field.\n\n  \n\n**Our People, Our Culture**\n\nFor more than 50 years, Verisk has helped property and casualty insurers make smarter decisions about risk through AI-powered risk modeling, advanced analytics, and technology solutions spanning the entire policy lifecycle. We are a leading strategic data, analytics, and technology partner to the global insurance industry, guided by core values of learning, caring, and results while maintaining the highest ethical standards as stewards of the industry's most comprehensive datasets. Learn more about Verisk and what we are doing within the insurance industry.\n\nFor the eighth consecutive year, Verisk is proudly recognized as a Great Place to Work\u00ae for outstanding workplace culture in the US, the fourth consecutive year in the UK, Spain, and India, and the second consecutive year in Poland. In addition, we\u2019ve been recognized by The Wall Street Journal as one of the Best-Managed Companies and by Forbes as a World\u2019s Best Employer, testaments to the value we place on workplace culture.\n\n**Our Culture** : Explore our inclusive, people-first culture that fosters innovation, collaboration, and belonging.\n\n**Awards & Recognition** : See why Verisk is consistently recognized as a Great Place to Work\u2122 around the world.\n\n**Our Businesses** : Learn about the diverse industries we serve \u2014 from insurance and energy to financial services and beyond.\n\n**Life at Verisk** : Discover what it\u2019s like to work at Verisk through employee stories, team highlights, and culture moments.\n\n**Careers at Verisk** : Join a global team of problem-solvers and innovators doing meaningful work that\u2019s shaping the future of industries. Whether you're just starting out or looking to take your career to the next level, Verisk offers growth, purpose, and a people-first culture\n\nLet\u2019s build something meaningful together!\n\nVerisk Analytics is an equal opportunity employer.\n\nAll members of the Verisk Analytics family of companies are equal opportunity employers. We consider all qualified applicants for employment without regard to race, religion, color, national origin, citizenship, sex, gender identity and/or expression, sexual orientation, veteran's status, age or disability or any other characteristics protected by applicable law. Verisk\u2019s minimum hiring age is 18 except in countries with a higher age limit subject to applicable law.\n\nhttps://www.verisk.com/company/careers/\n\nUnsolicited resumes sent to Verisk, including unsolicited resumes sent to a Verisk business mailing address, fax machine, or email address, or directly to Verisk employees, will be considered Verisk property. Verisk will NOT pay a fee for any placement resulting from the receipt of an unsolicited resume.",
+  "requirements": {
+    "required_skills": [
+      "C# and .NET",
+      "ASP.NET MVC / Web API",
+      "SQL (SQL Server)",
+      "HTML, CSS, JavaScript",
+      "REST/JSON",
+      "NUnit",
+      "Git, Visual Studio",
+      "1+ yrs web apps"
+    ],
+    "preferred_skills": [
+      "React/Angular",
+      "AWS",
+      "AI-assisted development (Copilot/Claude)"
+    ]
+  },
+  "match": {
+    "score": 50,
+    "reasoning": "Fits: HTML/CSS/JavaScript, SQL, REST/JSON (Node/Express backend), Git, AI-assisted development (Claude Code). Gaps: C#/.NET and ASP.NET are required and not in profile; ~11 months experience vs 1+ yrs on web apps.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-24 (board description)"
+  },
+  "resume": {
+    "status": "APPROVED",
+    "path": "resumes/job_017/resume_v1.tex",
+    "pdf_path": "resumes/job_017/resume_v1.pdf",
+    "version": 1,
+    "review_notes": "resumes/job_017/review/review_notes.md (7/10)",
+    "approved": {
+      "date": "2026-11-24",
+      "by_user": "apply all four",
+      "version": 1
+    }
+  },
+  "application": {
+    "status": "SUBMITTED",
+    "questions": [],
+    "answers": [
+      {
+        "q": "Reviewed privacy policy",
+        "a": "ticked (user: 'Tick it for me')"
+      },
+      {
+        "q": "18 or older",
+        "a": "ticked"
+      },
+      {
+        "q": "Employment visa now or future",
+        "a": "No"
+      },
+      {
+        "q": "Right to work in location",
+        "a": "Yes"
+      },
+      {
+        "q": "Willing to relocate",
+        "a": "Yes"
+      },
+      {
+        "q": "Relatives at Verisk",
+        "a": "No (user)"
+      },
+      {
+        "q": "Ever employed by Verisk",
+        "a": "No"
+      },
+      {
+        "q": "Non-compete or employment agreement with another employer",
+        "a": "Yes (current Accenture employment agreement; user unsure about a non-compete)"
+      },
+      {
+        "q": "Deloitte employee",
+        "a": "No"
+      },
+      {
+        "q": "Contractor for Verisk",
+        "a": "No"
+      }
+    ],
+    "required_fields": {},
+    "screenshots": [
+      "applications/job_017/screenshots/confirmation.jpg"
+    ],
+    "apply_url": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/5191",
+    "posting_checked": "2026-11-24 live",
+    "location_confirmed": "Hyderabad (hybrid); apply before 26 Nov 2026 05:30",
+    "resume_upload": "applications/job_017/Animesh_Murai_Resume.pdf",
+    "screening_source": "candidate/screening_answers.json + application_answers.json",
+    "links": [
+      "LinkedIn",
+      "GitHub"
+    ],
+    "pending_at_submit": "E-signature: Full Name",
+    "note": "User said 'submit both' (2026-11-24). The Oracle session timed out; on reopening, Verisk sent a verification code to asmurai27@gmail.com. Waiting for the user to enter the code in the HP Chrome tab, then Claude submits (answers saved in profile).",
+    "submitted": "2026-11-24, by Claude on user's 'submit both' (user entered the email verification code; e-signature 'Animesh Murai')",
+    "portal_status": "Under Consideration"
+  },
+  "user_comment": null,
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=7e1ad4ae0753156c",
+    "job_url_direct": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/5191",
+    "date_posted": "2026-11-23",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": 1,
+    "candidate_skills_mentioned": [
+      "JavaScript",
+      "SQL",
+      "HTML",
+      "CSS",
+      "Git"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Verisk",
+    "search_term": "Software Development Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ],
+    "note": "Resume v1 approved for this application (2026-11-24)."
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "job_028",
+  "url": "https://in.indeed.com/viewjob?jk=1a345bd6a74fb462",
+  "source": "jobspy",
+  "created_at": "2026-11-24T04:49:59.151608+00:00",
+  "updated_at": "2026-11-24T04:53:05.339366+00:00",
+  "company": "Meesho",
+  "title": "Software Development Engineer II",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "About the Team\n==============\n\nWant to build a platform that lets businesses talk to their customers at scale? Meesho AI Services builds Voice AI that handles thousands of live customer conversations every day, from Meesho's own customer experience operations to enterprise BFSI clients with demanding call-quality needs.\n\n  \n\nWe operate with a strong ownership mindset. Our team moves fast, communicates clearly, and holds a high bar for engineering quality. We work closely with Product, Infra, and Biz. As an SDE-II, you'll work alongside a sharp team solving hard real-time problems at the intersection of telephony, speech, and LLMs.\n\nAbout the Role\n==============\n\nAs an SDE-II on Meesho AI Services, you'll build and scale the core Voice AI platform behind our voicebot products. You'll own services end-to-end, from design and development to production reliability, and work on real-time problems across telephony, speech recognition, speech synthesis, and LLM orchestration. You'll also build the agent flows for customer use cases yourself, so you see first-hand how the platform performs in real deployments. If you enjoy owning systems that run in production at scale, this role is built for you.\n\n### **What You Will Do**\n\n* Design, build, and own backend services for the voicebot platform, including conversation orchestration, telephony integration, and ASR/TTS/LLM pipelines\n* Build agent flows for customer use cases, including conversation design, tool and API integrations\n* Optimise real-time performance: end-to-end latency, concurrency, and call quality at scale\n* Build reusable, configurable frameworks (flow builder, integration connectors, APIs) so new clients can onboard with minimal custom code\n* Ensure reliability through monitoring, alerting, on-call participation, and root-cause analysis of production issues\n* Write clean, well-tested code and take part in design and code reviews\n* Partner with Product, Infra, and Biz to turn learnings from customer deployments into platform capabilities\n* Evaluate and integrate new speech and LLM technologies as the space evolves.\n\n### **What You Will Need**\n\nMust have\n---------\n\n* Bachelor's degree in Computer Science, Engineering, or a related field, or equivalent practical experience\n* 1-3 years of experience in backend software development\n* Strong proficiency in Python and/or Go\n* Solid fundamentals in data structures, algorithms, and system design\n* Experience building and operating production services, including APIs, databases (MySQL, PostgreSQL, MongoDB), caching, and messaging (Kafka, Redis)\n* Familiarity with cloud platforms (GCP/AWS) and containerization (Docker, Kubernetes)\n\nGood to have\n------------\n\n* Experience with real-time or low-latency systems (WebSockets, gRPC, streaming)\n* Exposure to Voice AI (ASR, TTS, LLMs) or telephony infrastructure (SIP, VoIP, CPaaS providers)\n* Experience with observability tooling (Prometheus, Grafana)\n* Experience building LLM-based conversational agents (prompt design, tool calling, evaluation)",
+  "requirements": {
+    "required_skills": [
+      "1-3 yrs backend",
+      "Python and/or Go",
+      "DSA, system design",
+      "Production APIs, DBs, Kafka/Redis",
+      "GCP/AWS, Docker/Kubernetes"
+    ],
+    "preferred_skills": [
+      "Voice AI, LLM agents"
+    ]
+  },
+  "match": {
+    "score": 35,
+    "reasoning": "Deal-breaker leaning: SDE-II needing 1-3 yrs backend and production services with Kafka/Redis/Docker; candidate has ~11 months and no production backend. Fits: Python, DSA, LLM project.",
+    "deal_breaker": "experience",
+    "analyzed": "2026-11-24 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": "2026-11-24: user chose 'Best fits only' after fit review; skipped (experience).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=1a345bd6a74fb462",
+    "job_url_direct": "https://jobs.lever.co/meesho/b5ae6036-5129-439e-b133-9aefa609eedd",
+    "date_posted": "2026-11-23",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": 1,
+    "candidate_skills_mentioned": [
+      "Python",
+      "MySQL"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Meesho",
+    "search_term": "Software Development Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  }
+}

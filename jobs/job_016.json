@@ -1,0 +1,138 @@
+{
+  "id": "job_016",
+  "url": "https://www.linkedin.com/jobs/view/4493634735",
+  "source": "jobspy",
+  "created_at": "2026-11-24T04:49:58.974819+00:00",
+  "updated_at": "2026-11-24T08:03:20.194654+00:00",
+  "company": "Marsh",
+  "title": "Java Full Stack Developer (Java & Angular)",
+  "location": "Pune Division, Maharashtra, India",
+  "job_type": "fulltime",
+  "description": "We are seeking a talented individual to join our Applications Development team, part of our Marsh Risk Tech business at Marsh. This role will be based in Pune. This is a hybrid role that has a requirement of working at least three days a week in the office.\n  \n  \n**Java Full Stack Developer - Applications Development**\nAs a Java Full Stack Developer, you will be responsible for designing, developing, and maintaining web applications using Java technologies. You will work closely with cross-functional teams to deliver high-quality software solutions that meet our clients' needs. This is an excellent opportunity to showcase your expertise in Java development and contribute to the success of our organization.\n  \n  \n**We will count on you to:**\n\n* Design, develop, and maintain web applications using Java technologies, frameworks, and libraries.\n* Collaborate with cross-functional teams to gather and analyze requirements and translate them into technical specifications.\n* Develop and implement software solutions that are scalable, efficient, and maintainable.\n* Write clean, well-designed, and testable code following best practices and coding standards.\n* Conduct code reviews to ensure code quality and adherence to coding standards.\n* Troubleshoot and debug issues and provide timely resolutions.\n* Collaborate with front-end developers to integrate user-facing elements with server-side logic.\n* Optimize application performance and ensure scalability.\n* Stay up to date with the latest trends and technologies in Java development and apply them to enhance our software solutions.\n* Participate in Agile development processes, including sprint planning, daily stand-ups, and retrospectives.\n\n**What you need to have**\n:\n  \n  \n\n* Bachelor\u2019s degree in Computer Science, Engineering, or a related field.\n* Proven experience as a Java Full Stack Developer or similar role.\n* Strong proficiency in Java programming language and related frameworks (e.g., Spring, Hibernate).\n* Experience with front-end technologies such as HTML, CSS, JavaScript, and JavaScript frameworks and Angular.\n* Familiarity with database systems (e.g., MySQL, Oracle, MongoDB) and SQL.\n* Knowledge of web services (RESTful APIs) and microservices architecture.\n* Experience with version control systems (e.g., Git) and build tools (e.g., Maven, Gradle).\n* Familiarity with Agile development methodologies.\n* Strong problem-solving and analytical skills.\n* Excellent communication and collaboration abilities.\n* Ability to work independently and as part of a team in a fast-paced environment.\n\n**What makes you stand out:**\n\n* Master's degree in Computer Science, Engineering, or a related field.\n* Certification in Java development or related technologies.\n* Experience with cloud platforms (e.g., AWS, Azure) and containerization technologies (e.g., Docker, Kubernetes).\n* Knowledge of DevOps practices and tools.\n* Experience with test-driven development (TDD) and automated testing frameworks.\n* Familiarity with front-end design principles and user experience (UX) concepts.\n\n**Why join our team:**\n\n* We help you be your best through professional development opportunities, interesting work and supportive leaders.\n* We foster a vibrant and inclusive culture where you can work with talented colleagues to create new solutions and have impact on colleagues, clients and communities.\n* Our scale enables us to provide a range of career opportunities, as well as benefits and rewards to enhance your well-being.\n\nMarsh (NYSE: MRSH) is a global leader in risk, reinsurance and capital, people and investments, and management consulting, advising clients in 130 countries. With annual revenue of over $27 billion and more than 95,000 colleagues, Marsh helps build the confidence to thrive through the power of perspective. For more information, visit marsh.com, or follow us on LinkedIn and X.\n  \n  \nMarsh is committed to providing an inclusive work environment. We aim to attract and retain the best, most qualified people and value colleagues of all backgrounds, without regard to age, background, caste, disability, ethnic origin, family duties, gender orientation or expression, gender reassignment, marital status, nationality, parental status, personal or social status, political affiliation, race, religion and beliefs, sex/gender, sexual orientation or expression, skin color, or any other characteristic protected by applicable law.\n  \n  \nMarsh is committed to hybrid work, which includes the flexibility of working remotely and the collaboration, connections and professional development benefits of working together in the office. All Marsh colleagues are expected to be in their local office or working onsite with clients at least three days per week. Office-based teams will identify at least one \u201canchor day\u201d per week on which their full team will be together in person.\n  \n  \n**R\\_368221**",
+  "requirements": {
+    "required_skills": [
+      "Java",
+      "Spring/Hibernate",
+      "Angular, HTML, CSS, JavaScript",
+      "SQL (MySQL/Oracle)",
+      "REST APIs, microservices",
+      "Git, Maven/Gradle"
+    ],
+    "preferred_skills": [
+      "AWS/Azure, Docker",
+      "TDD"
+    ]
+  },
+  "match": {
+    "score": 52,
+    "reasoning": "Experience not stated. Fits: Java (language), JavaScript/HTML/CSS, SQL/MySQL, REST APIs (Node/Express), Git. Gaps: Spring/Hibernate and Angular not in profile; 'proven experience as Java full stack developer' not met. Pune hybrid (3 days office); candidate is in Hyderabad and confirmed relocation only for Hyderabad.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-24 (board description)"
+  },
+  "resume": {
+    "status": "APPROVED",
+    "path": "resumes/job_016/resume_v1.tex",
+    "pdf_path": "resumes/job_016/resume_v1.pdf",
+    "version": 1,
+    "review_notes": "resumes/job_016/review/review_notes.md (7/10)",
+    "approved": {
+      "date": "2026-11-24",
+      "by_user": "apply all four",
+      "version": 1
+    }
+  },
+  "application": {
+    "status": "SUBMITTED",
+    "questions": [],
+    "answers": [
+      {
+        "q": "How did you hear",
+        "a": "LinkedIn"
+      },
+      {
+        "q": "Device type",
+        "a": "Mobile"
+      },
+      {
+        "q": "Degree / field (pick lists)",
+        "a": "Bachelor of Technology / Computer and Information Science (closest option; no 'Computer Science Engineering')"
+      },
+      {
+        "q": "Aware of Marsh-Accenture procurements",
+        "a": "No (user)"
+      },
+      {
+        "q": "Government employment in last 12 months",
+        "a": "No"
+      },
+      {
+        "q": "Close family in government/state-owned",
+        "a": "No (user)"
+      },
+      {
+        "q": "Referred by government employee",
+        "a": "No"
+      },
+      {
+        "q": "Salary expectation",
+        "a": "INR 9,00,000 per year"
+      },
+      {
+        "q": "Terms and conditions consent",
+        "a": "ticked (user)"
+      }
+    ],
+    "required_fields": {},
+    "screenshots": [
+      "applications/job_016/screenshots/confirmation.jpg"
+    ],
+    "apply_url": "https://careers.marsh.com/global/en/job/R_368221/Java-Full-Stack-Developer-Java-Angular",
+    "posting_checked": "2026-11-24 live",
+    "location_confirmed": "Pune (hybrid, 3 days/week)",
+    "resume_upload": "applications/job_016/Animesh_Murai_Resume.pdf",
+    "note": "Freeze cause: Marsh shows a native alert 'You have Uploaded Resume Successfully' after upload; neutralised window.alert in the tab before uploading. Form filled to the Review page in HP Chrome; Submit not clicked.",
+    "submitted": "2026-11-24, by Claude on user's 'sure' (to 'submit Marsh?')",
+    "post_submit": "Marsh offers optional account creation to track the application; not created."
+  },
+  "user_comment": null,
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "linkedin",
+    "board_url": "https://www.linkedin.com/jobs/view/4493634735",
+    "job_url_direct": null,
+    "date_posted": "2026-11-23",
+    "is_remote": false,
+    "salary": null,
+    "job_level": "not applicable",
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "Java",
+      "JavaScript",
+      "SQL",
+      "MySQL",
+      "HTML",
+      "CSS",
+      "Git"
+    ],
+    "company_url": "https://www.linkedin.com/company/marshglobal",
+    "search_term": "Software Development Engineer",
+    "search_location": "Pune",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ],
+    "note": "Resume v1 approved for this application (2026-11-24)."
+  }
+}

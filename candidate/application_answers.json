@@ -1,6 +1,68 @@
 {
   "purpose": "Candidate-confirmed answers for preparing future job applications. These are reference facts, not blanket approval to submit an application.",
-  "recorded_on": null,
-  "reusable_answers": {},
+  "recorded_on": "2026-11-24",
+  "reusable_answers": {
+    "home_address": {
+      "line1": "262B, Marthanda Nagar, New Hafeezpet",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pin": "500049",
+      "country": "India",
+      "confirmed": "2026-11-24 (user chat, Verisk form)"
+    },
+    "willing_to_relocate": {
+      "answer": "Yes: Pune and Bangalore (and Hyderabad)",
+      "confirmed": "2026-11-24 (user chat)"
+    },
+    "citizenship": {
+      "answer": "Citizen (India)",
+      "confirmed": "2026-11-24 (user chat, NielsenIQ form)"
+    },
+    "gender_eeo": {
+      "answer": "Male",
+      "confirmed": "2026-11-24 (user chat; consented for Apple and NielsenIQ)"
+    },
+    "relatives_at_employer": {
+      "answer": "No (Verisk)",
+      "confirmed": "2026-11-24"
+    },
+    "non_compete": {
+      "answer": "No (for Amazon 2026-11-26 user kept 'No'); earlier Verisk form answered Yes to 'non-compete or employment agreement' because of the Accenture employment agreement",
+      "confirmed": "2026-11-26"
+    },
+    "family_in_government": {
+      "answer": "No",
+      "confirmed": "2026-11-24 (user chat, Marsh form)"
+    },
+    "race_ethnicity_eeo": {
+      "answer": "Asian",
+      "source": "User, 2026-11-25 (Google VSI)",
+      "scope": "Voluntary self-identification forms"
+    },
+    "disability_eeo": {
+      "answer": "No disability",
+      "source": "User, 2026-11-25 (Google VSI)",
+      "scope": "Voluntary self-identification forms"
+    },
+    "military_service": {
+      "answer": "Never served",
+      "source": "User, 2026-11-25 (Google VSI)",
+      "scope": "Voluntary self-identification forms"
+    },
+    "date_of_birth": {
+      "answer": "2004-02-27",
+      "source": "User, 2026-11-26 (NatWest form)",
+      "scope": "Application forms that require date of birth"
+    },
+    "mahindra_group_prior_application": {
+      "answer": "No, never applied",
+      "confirmed": "2026-11-26 (Bristlecone)"
+    },
+    "shift_preference": {
+      "answer": "Any shift is fine; night shift preferred (better pay)",
+      "source": "User, 2026-11-27 (Genpact form)",
+      "scope": "Application forms that ask about shift preference"
+    }
+  },
   "reuse_rule": "Empty: created 2026-11-23 when this branch was converted to a single-candidate workspace. Ask the candidate for each answer and record it here with its confirmation date."
 }

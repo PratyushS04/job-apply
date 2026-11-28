@@ -1,0 +1,73 @@
+{
+  "id": "job_031",
+  "url": "https://in.indeed.com/viewjob?jk=19e3c76183234963",
+  "source": "jobspy",
+  "created_at": "2026-11-25T03:52:30.456612+00:00",
+  "updated_at": "2026-11-25T03:54:26.951662+00:00",
+  "company": "Light & Wonder",
+  "title": "Associate Software Engineer (Java)",
+  "location": "MH, India",
+  "job_type": "fulltime",
+  "description": "**iGaming:**  \nIf it\u2019s iGaming, we know a thing or two. At Light & Wonder, It\u2019s all about the games, and our digital team leads the global iGaming market, providing jaw-dropping content and innovative software that powers the world's most successful online gaming providers.\n\n**Position Summary**\n\n**About Company**\n\nLight & Wonder is a global leader in game experiences. We create content, hardware and systems that connect iconic titles across any place or channel. By turning games into expansive entertainment, we keep thrilling players with characters and stories they can\u2019t get enough of.\n\nLight & Wonder, Inc. is the leading cross-platform global games company. Through our three unique, yet highly complementary business segments, we deliver unforgettable experiences by combining the exceptional talents of our 7,500+ member team, with a deep understanding of our customers and players. We create immersive content that forges lasting connections with players, wherever they choose to engage. At Light & Wonder, it\u2019s all about the games. The Company is committed to the highest standards of integrity, from promoting player responsibility to implementing sustainable practices. To learn more visit www.lnw.com .\n\nWe are committed to offering very competitive benefits that are aligned with our values and inspire employees to drive innovation and contribute to the organization\u2019s performance. Employees are the most valued resource, and we always look to improve their well-being with a wide range of benefits befitting every individual. Not limited to monetary benefits, we have robust learning and development opportunities that help them to grow professionally.\n\nOur Values\n\n* Dare to be bold: We combine diverse talent to look at the familiar in unfamiliar ways.\n* Celebrate perspectives - We combine diverse talent to look at the familiar in unfamiliar ways\n* Never settle: We relentlessly push forward to create the extraordinary in every detail.\n* Uphold integrity: We promote accountability and respect to raise the bar for ourselves and the industry.\nWin as a team: We bring out the best in each other to share collective success.  \n\n  \n\n**Associate/Senior Associate Java Engineer**\n\n* **Job Location:** Commerzone IT Park, Yerwada, Pune\n\n* **Required Experience:** 1-3 years\n\n* **Work Mode \u2013** Full Time - 4 Days at Office (Mandatory)\n\n  \n\n**Job Description**\n\nWe are seeking a talented **Associate Backend Software Engineer** to design and build scalable backend services and APIs. You will work on core platform components, optimize performance, and collaborate with cross\u2011functional teams to deliver high\u2011quality software solutions.\n\n  \n\n**Key Responsibilities**\n\n* Develop, test, and maintain backend services and APIs using **Java** and **Spring Boot** .\n* Build scalable, reliable, and secure microservices.\n* Write clean, maintainable, and testable code following best practices.\n* Collaborate closely with Product, QA, and DevOps teams to deliver features end\u2011to\u2011end.\n* Participate in design discussions, code reviews, and technical brainstorming.\n* Troubleshoot production issues and contribute to continuous improvements.\nImplement CI/CD pipelines, automation, and observability best practices.  \n\n  \n\n**Required Qualifications**\n\n* **1-3 years** of experience in backend development.\n* Strong hands\u2011on experience with **Java 8+** , Spring Framework, Spring Boot.\n* Solid understanding of **REST APIs** , microservices architecture, and multithreading.\n* Experience with relational and NoSQL databases (e.g., PostgreSQL, MySQL, MongoDB).\n* Familiarity with Docker, Kubernetes, Git, and CI/CD tools.\n* Strong understanding of data structures, algorithms, and object\u2011oriented principles.\nGood problem\u2011solving, debugging, and analytical skills.  \n\n  \n\n**Preferred Skills**\n\n* Experience with message queues like Kafka, RabbitMQ.\n* Knowledge of cloud platforms (AWS/Azure/GCP).\n* Familiarity with API gateways and service discovery.\n* Understanding of caching technologies (Redis, Hazelcast).\nExposure to performance and load testing.  \n\n  \n\n**Soft Skills**\n\n* Strong communication and teamwork skills.\n* Attention to detail, ownership, and a willingness to learn.\nAbility to work in an agile development environment  \n\n  \n\n**Mode Of Interview: (Participation in at least 1 face-to-face discussion is mandatory)**\n\n  \n\n* Screening Round\n* In Person Technical Interview\n* Director Interview\n* HR Discussion\n\n**Qualifications**\n\nWhy would you enjoy working with us at **Light & Wonder** ?\n\n* Competitive benefits, an open and supportive environment as well as a modern and exciting workplace.\n\n* The opportunity to interact with global teams on a regular basis and the possibility to switch teams and projects as you and our business continues to develop and grow.\n\nExciting projects with opportunities for creating positive change to our game engineering ecosystem.  \n\n\n\nAnd if that is not enough; you will get to enjoy a **stunning work location** and **flexible hybrid working** whilst we provide you with the guidance and **development skills** you need to progress quickly and **enhance your career** .",
+  "requirements": {
+    "required_skills": [
+      "1-3 yrs backend development",
+      "Java 8+, Spring, Spring Boot",
+      "REST APIs, microservices, multithreading",
+      "PostgreSQL/MySQL/MongoDB",
+      "Docker, Kubernetes, Git, CI/CD",
+      "DSA, OOP"
+    ],
+    "preferred_skills": [
+      "Kafka/RabbitMQ",
+      "AWS/Azure/GCP",
+      "Redis"
+    ]
+  },
+  "match": {
+    "score": 40,
+    "reasoning": "Pune, 4 days office, at least one in-person interview. Requires 1-3 yrs backend development with hands-on Spring Boot; candidate has ~11 months, none in backend services, and no Spring Boot. Fits: Java (language), REST APIs (Node/Express), MySQL, Git, DSA.",
+    "deal_breaker": "experience",
+    "analyzed": "2026-11-25 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=19e3c76183234963",
+    "job_url_direct": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Software-Engineer--Java-_R323123",
+    "date_posted": "2026-11-24",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": 1,
+    "candidate_skills_mentioned": [
+      "Java",
+      "REST APIs",
+      "MySQL",
+      "Git"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Light-&-Wonder",
+    "search_term": "Software Development Engineer",
+    "search_location": "Pune",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "skip_reason": "User chose 3, 8, 15 only after fit review (2026-11-25)"
+}

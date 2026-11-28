@@ -3,7 +3,7 @@
   "url": "https://in.indeed.com/viewjob?jk=335ec0b11f768423",
   "source": "jobspy",
   "created_at": "2026-11-23T16:01:21.346476+00:00",
-  "updated_at": "2026-11-23T18:48:29.129904+00:00",
+  "updated_at": "2026-11-28T06:21:16.559546+00:00",
   "company": "Google",
   "title": "Software Engineer II, Google Cloud",
   "location": "TS, India",
@@ -129,6 +129,10 @@
       "date": "2026-11-24",
       "by": "user",
       "note": "User completed the voluntary self-identification and submitted on Google Careers themselves ('ive completed google's application'). Not independently verified by Claude."
+    },
+    "employer_status": {
+      "status": "Not proceeding",
+      "seen": "2026-11-28 (Google Careers dashboard)"
     }
   },
   "user_comment": null,

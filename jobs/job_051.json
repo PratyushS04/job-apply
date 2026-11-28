@@ -1,0 +1,70 @@
+{
+  "id": "job_051",
+  "url": "https://www.linkedin.com/jobs/view/4440190381",
+  "source": "jobspy",
+  "created_at": "2026-11-28T04:08:57.101669+00:00",
+  "updated_at": "2026-11-28T04:32:49.446846+00:00",
+  "company": "Mastercard",
+  "title": "Software Engineer II",
+  "location": "Pune Division, Maharashtra, India",
+  "job_type": "fulltime",
+  "description": "**Our Purpose**\n*Mastercard powers economies and empowers people in 200+ countries and territories worldwide. Together with our customers, we\u2019re helping build a sustainable economy where everyone can prosper. We support a wide range of digital payments choices, making transactions secure, simple, smart and accessible. Our technology and innovation, partnerships and networks combine to deliver a unique set of products and services that help people, businesses and governments realize their greatest potential.*\n****Title And Summary****\nSoftware Engineer II\n  \n  \nWho is Mastercard?\n  \n  \nMastercard is a global technology company in the payments industry. Our mission is to connect and power an inclusive, digital economy that benefits everyone, everywhere by making transactions safe, simple, smart, and accessible. Using secure data and networks, partnerships and passion, our innovations and solutions help individuals, financial institutions, governments, and businesses realize their greatest potential.\n  \n  \nOur decency quotient, or DQ, drives our culture and everything we do inside and outside of our company. With connections across more than 210 countries and territories, we are building a sustainable world that unlocks priceless possibilities for all.\n  \n  \n**Overview**\nThe Mastercard Payment Networks team is looking for a talented Developer to drive our customer experience strategy forward by consistently innovating and problem-solving. Our solutions are built on the Digital Network Architecture, around Cloud Native principles and in a Scaled Agile Framework. The ideal candidate is passionate about the customer experience journey, highly motivated, intellectually curious, analytical, and possesses an entrepreneurial mindset.\n  \n  \nThe Role\n  \n  \n\n* A talented software developer with adequate skills in delivering Object Oriented code of high quality.\n* Drive development in Java 8 and above using Object Oriented SOLID principles and patterns towards creating reusable and scalable microservices leveraging technologies such as Spring Boot Framework, Event Driven Architecture etc.\n* Develop in a CICD environment leveraging a Cloud Environment\n* Leverage the appropriate persistence mechanisms such as RDBMS, No SQL etc based on needs\n* Implement Coding Best Practices. Implement Code Quality gates as per the program norms.\n* Perform various Proofs-of-concept depending on the business needs\n* Coordinate with various groups in MasterCard to ensure success of the projects\n* Exhibit teamwork aligned completely with the Agile environment\n\n**All About You**\n\n* Passionate about technology, with strong Object-Oriented Programming Skills\n* Good knowledge of product development\n* Strong expertise in Java and Spring Boot. Experience working on Event Driven Architecture would be an added advantage.\n* Experience in Online / Real Time Systems development\n* Experience in CI and CD. Experience in Cloud based development is desirable\n* Strong Communicator\n* Quick grasping and learning abilities\n\nCorporate Security Responsibility\n  \n  \nEvery Person Working For, Or On Behalf Of, Mastercard Is Responsible For Information Security. All Activities Involving Access To Mastercard Assets, Information, And Networks Comes With An Inherent Risk To The Organization And Therefore, It Is Expected That The Successful Candidate For This Position Must:\n  \n  \n\n* Abide by Mastercard\u2019s security policies and practices.\n* Ensure the confidentiality and integrity of the information being accessed\n* Report any suspected information security violation or breach, and\n* Complete all periodic mandatory security trainings in accordance with Mastercard\u2019s guidelines.\n\n**Corporate Security Responsibility**\nAll Activities Involving Access To Mastercard Assets, Information, And Networks Comes With An Inherent Risk To The Organization And, Therefore, It Is Expected That Every Person Working For, Or On Behalf Of, Mastercard Is Responsible For Information Security And Must:\n  \n  \n\n* Abide by Mastercard\u2019s security policies and practices;\n* Ensure the confidentiality and integrity of the information being accessed;\n* Report any suspected information security violation or breach, and\n* Complete all periodic mandatory security trainings in accordance with Mastercard\u2019s guidelines.",
+  "requirements": {
+    "required_skills": [
+      "Strong Java (8+) and Spring Boot",
+      "OOP, SOLID, design patterns",
+      "Microservices, event-driven architecture",
+      "CI/CD, cloud development",
+      "RDBMS / NoSQL",
+      "Online / real-time systems"
+    ],
+    "preferred_skills": [
+      "Event-driven experience",
+      "Cloud-based development"
+    ]
+  },
+  "match": {
+    "score": 30,
+    "reasoning": "Mastercard Payment Networks SE II (Pune). Years not stated. Fits: Java, OOP, SQL. Gaps that are core: 'strong expertise in Java and Spring Boot' (no Spring Boot; Java not used at work), microservices, real-time systems, CI/CD. Below the 50 minimum.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-28 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "linkedin",
+    "board_url": "https://www.linkedin.com/jobs/view/4440190381",
+    "job_url_direct": null,
+    "date_posted": "2026-11-26",
+    "is_remote": false,
+    "salary": null,
+    "job_level": "entry level",
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "Java",
+      "SQL"
+    ],
+    "company_url": "https://www.linkedin.com/company/mastercard",
+    "search_term": "Software Development Engineer",
+    "search_location": "Pune",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "skip_reason": "Core skill missing: strong Java + Spring Boot, microservices (score 30). User chose to skip 2026-11-28."
+}

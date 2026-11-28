@@ -1,0 +1,62 @@
+{
+  "id": "job_024",
+  "url": "https://www.linkedin.com/jobs/view/4493678131",
+  "source": "jobspy",
+  "created_at": "2026-11-24T04:49:59.085264+00:00",
+  "updated_at": "2026-11-24T04:53:05.323447+00:00",
+  "company": "LPL Financial Global Capability Center",
+  "title": "Software Engineer - .NET Developer",
+  "location": "Greater Hyderabad Area",
+  "job_type": "fulltime",
+  "description": "**Where Ambition Meets Innovation**\nAt LPL\u2019s Global Capability Center, you'll find a collaborative culture where your voice matters, integrity guides every decision, and technology fuels progress. Your skills, talents, and ideas will redefine what's possible. LPL's success reflects its exceptional employees, who together pursue one noble purpose: empowering financial advisors to deliver personalized advice for all who need it. We\u2019re proud to be expanding and reaching new heights in Hyderabad.\n  \n  \nJoin us as we create something extraordinary together.\n  \n  \n\n* NET Developer\n\n**Description**\nWe are seeking an experienced\n**.NET Developer**\nto design, develop, test, deploy, and support enterprise applications and services in a financial services environment.\n  \n  \nThis is a\n**hands-on software engineering role**\nfocused on building secure, scalable, and highly available applications using\n**C#/.NET, REST APIs, event-driven architecture, AWS, EKS/Kubernetes, SQL Server, and modern DevOps practices**\n.\n  \n  \nThe developer will work within an Enterprise Content Management (ECM) and document-processing ecosystem, developing services and integrations supporting\n**document ingestion, processing, workflow, metadata management, search, and content repositories**\n.\n  \n  \nThe ideal candidate is a strong software engineer who can translate technical designs into production-quality code, independently troubleshoot complex problems, and take ownership of components throughout the complete software development lifecycle.\n  \n  \n**Key Responsibilities**\n\n* Design, develop, test, deploy, and support applications and services using C# and .NET.\n* Develop REST APIs, microservices, background services, batch processes, and integration components.\n* Build event-driven and asynchronous processing solutions using messaging, queues, events, and worker services.\n* Develop integrations between business applications, document-processing platforms, ECM repositories, databases, and external services.\n* Build solutions supporting high-volume document ingestion, processing, metadata management, routing, and retrieval.\n* Translate architecture and technical requirements into detailed component-level designs and maintainable implementations.\n* Write clean, secure, testable, and maintainable code following established software engineering standards.\n* Develop automated unit, integration, regression, and end-to-end tests.\n* Participate actively in design reviews, code reviews, pull requests, and technical discussions.\n* Troubleshoot complex application and production issues across application, API, messaging, database, network, container, and integration layers.\n* Analyze and optimize application performance, resource utilization, database access, and processing throughput.\n* Implement appropriate error handling, retry, resiliency, idempotency, reconciliation, logging, and recovery mechanisms.\n* Develop and maintain CI/CD pipelines and automated application deployment processes.\n* Deploy and support applications running in AWS and EKS/Kubernetes environments.\n* Implement application logging, monitoring, metrics, tracing, and alerting to improve production observability.\n* Maintain technical documentation covering designs, APIs, interfaces, dependencies, configurations, and operational procedures.\n* Collaborate with ECM, Captiva, Documentum, infrastructure, database, DevOps, architecture, and production-support teams.\n\n**Technical Requirements**\n\n* Strong hands-on development experience with C# and modern .NET.\n* Strong understanding of:\n\n+ Object-oriented design and programming\n+ SOLID principles\n+ Dependency injection\n+ Design patterns\n+ Asynchronous programming\n+ Multithreading and concurrency\n+ Exception handling\n+ Resource and memory management\n\n* Experience building applications using ASP.NET Core and Web API.\n* Experience developing RESTful APIs, microservices, worker services, background processing, and batch applications.\n* Experience with modern .NET dependency injection, configuration, logging, and application lifecycle patterns.\n\n* Strong understanding of and solution design for\n\n+ API contracts\n+ JSON/XML\n+ Authentication and authorization\n+ API versioning\n+ Error handling\n+ Retry and resiliency patterns\n+ Idempotent API and transaction design\n\n* Experience with Amazon SQS, SNS, EventBridge, Kafka, RabbitMQ, or comparable messaging technologies is preferred.\n* Hands-on experience developing and supporting applications in AWSDevOps & Engineering Practices\n* Strong experience with Git and pull-request-based development.\n* Experience with CI/CD pipelines and automated build, test, deployment, and release processes.\n* Container tech stack\n* Cloud tech stack\n\nLPL Global Business Services, LLP - PRIVACY POLICY",
+  "requirements": {
+    "required_skills": [],
+    "preferred_skills": [],
+    "experience_years": null,
+    "education": null
+  },
+  "match": {
+    "score": 30,
+    "reasoning": "Duplicate of job_023 (same LPL Financial posting on LinkedIn).",
+    "deal_breaker": "duplicate",
+    "analyzed": "2026-11-24 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": "2026-11-24: user chose 'Best fits only' after fit review; skipped (duplicate).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "linkedin",
+    "board_url": "https://www.linkedin.com/jobs/view/4493678131",
+    "job_url_direct": null,
+    "date_posted": "2026-11-23",
+    "is_remote": false,
+    "salary": null,
+    "job_level": "entry level",
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "SQL",
+      "REST APIs",
+      "Git"
+    ],
+    "company_url": "https://in.linkedin.com/company/lpl-global-capability-center",
+    "search_term": "Software Development Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  }
+}

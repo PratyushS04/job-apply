@@ -42,6 +42,102 @@
           "date": "2026-11-24",
           "artifact": "resumes/job_013/resume_v1.pdf",
           "decision": "User reviewed the resumes (told approval covers these pending lines) and replied 'apply to all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_016",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_016/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_017",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_017/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_018",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_018/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_020",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_020/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_030",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_030/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_032",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_032/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_035",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_035/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_039",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_039/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_036",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_036/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_037",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_037/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_038",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_038/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_043",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_043/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_046",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_046/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_047",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_047/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_048",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_048/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_050",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_050/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
         }
       ]
     },
@@ -90,6 +186,102 @@
           "date": "2026-11-24",
           "artifact": "resumes/job_013/resume_v1.pdf",
           "decision": "User reviewed the resumes (told approval covers these pending lines) and replied 'apply to all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_016",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_016/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_017",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_017/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_018",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_018/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_020",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_020/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_030",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_030/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_032",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_032/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_035",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_035/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_039",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_039/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_036",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_036/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_037",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_037/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_038",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_038/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_043",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_043/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_046",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_046/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_047",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_047/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_048",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_048/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_050",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_050/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
         }
       ]
     },
@@ -142,6 +334,102 @@
           "date": "2026-11-24",
           "artifact": "resumes/job_013/resume_v1.pdf",
           "decision": "User reviewed the resumes (told approval covers these pending lines) and replied 'apply to all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_016",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_016/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_017",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_017/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_018",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_018/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_020",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_020/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_030",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_030/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_032",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_032/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_035",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_035/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_039",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_039/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_036",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_036/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_037",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_037/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_038",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_038/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_043",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_043/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_046",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_046/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_047",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_047/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_048",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_048/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_050",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_050/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
         }
       ]
     },
@@ -222,6 +510,102 @@
           "date": "2026-11-24",
           "artifact": "resumes/job_013/resume_v1.pdf",
           "decision": "User reviewed the resumes (told approval covers these pending lines) and replied 'apply to all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_016",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_016/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_017",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_017/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_018",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_018/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_020",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_020/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_030",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_030/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_032",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_032/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_035",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_035/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_039",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_039/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_036",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_036/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_037",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_037/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_038",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_038/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_043",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_043/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_046",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_046/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_047",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_047/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_048",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_048/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_050",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_050/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
         }
       ]
     },
@@ -270,6 +654,102 @@
           "date": "2026-11-24",
           "artifact": "resumes/job_013/resume_v1.pdf",
           "decision": "User reviewed the resumes (told approval covers these pending lines) and replied 'apply to all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_016",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_016/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_017",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_017/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_018",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_018/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_020",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_020/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_030",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_030/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_032",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_032/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_035",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_035/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_039",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_039/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_036",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_036/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_037",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_037/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_038",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_038/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_043",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_043/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_046",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_046/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_047",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_047/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_048",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_048/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_050",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_050/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
         }
       ]
     },
@@ -318,6 +798,102 @@
           "date": "2026-11-24",
           "artifact": "resumes/job_013/resume_v1.pdf",
           "decision": "User reviewed the resumes (told approval covers these pending lines) and replied 'apply to all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_016",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_016/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_017",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_017/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_018",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_018/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_020",
+          "date": "2026-11-24",
+          "artifact": "resumes/job_020/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_030",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_030/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_032",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_032/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_035",
+          "date": "2026-11-25",
+          "artifact": "resumes/job_035/resume_v1.pdf",
+          "decision": "User reviewed the three resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all three'. Application-only approval."
+        },
+        {
+          "job_id": "job_039",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_039/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_036",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_036/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_037",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_037/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_038",
+          "date": "2026-11-26",
+          "artifact": "resumes/job_038/resume_v1.pdf",
+          "decision": "User reviewed the four resumes (told approval covers these pending lines for these applications only) and replied 'sure' to 'apply all four'. Application-only approval."
+        },
+        {
+          "job_id": "job_043",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_043/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_046",
+          "date": "2026-11-27",
+          "artifact": "resumes/job_046/resume_v1.pdf",
+          "decision": "User reviewed the IndiFrame and Genpact resumes (told approval covers these pending lines for these two applications only) and replied 'both'. Application-only approval."
+        },
+        {
+          "job_id": "job_047",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_047/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_048",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_048/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_050",
+          "date": "2026-11-28",
+          "artifact": "resumes/job_050/resume_v1.pdf",
+          "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
         }
       ]
     },

@@ -1,0 +1,106 @@
+{
+  "id": "job_050",
+  "url": "https://in.indeed.com/viewjob?jk=b415ef911d758ee0",
+  "source": "jobspy",
+  "created_at": "2026-11-28T04:08:57.079243+00:00",
+  "updated_at": "2026-11-28T09:18:00.327654+00:00",
+  "company": "Meesho",
+  "title": "Software Engineer I - Backend (Kirana Club)",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "### **About the Team**\n\nWe're a small engineering team, so scope is wide and ownership is real. You'll ship to production in your first week, and every  \nweek after that.  \nEvery engineering role here is back-end-leaning fullstack. Most of your time goes into services, data models and APIs, but you  \nown your work all the way to the screen \u2014 and the screen should look like someone cared. If frontend hasn't been your main  \nthing, that gap is far smaller than it used to be. What we can't teach is taste: the sense of what a good interface feels like, and  \nthe instinct to notice when something is confusing, slow or ugly before a user has to tell you.  \nEveryone here writes code with LLMs \u2014 Claude Code, Codex, Cursor, whatever works, on the paid tier, and we don't count  \ntokens. Producing code is cheap now, so what we hire for is judgment, verification, specification and taste. One hard rule: you  \nown every line you ship, whether you typed it or not. \"The model wrote it\" is not an explanation in code review, in a  \npostmortem, or in a design discussion.\n\n### **About the role**\n\nThis is a backend-leaning fullstack role, and a high-volume learning one. You'll build and ship features end to end \u2014 from the  \ndata model through the API to the screen someone actually uses \u2014 writing a lot of code and getting a lot of reviews. You'll be  \ntrusted with production early and work on real problems from your first week. The goal for your first year is simple: to become  \nsomeone the team can hand an ambiguous problem to.\n\n### **What You'll Do**\n\n* Build and ship well-scoped features end to end, including the data model, the API, and the interface that consumes it.\n* Deploy to production several times a week, starting with small changes and growing into larger ones.\n* Debug production issues by reading logs, traces and stack traces, and get to the root cause rather than to a workaround.\n* Build the frontend for the features you own \u2014 clean, usable, with the loading, empty and error states actually handled\n\nrather than left for later.  \n\n* Write tests that would genuinely catch the bug you're worried about.\n* Participate in code review on both sides: have your work critiqued, and learn to critique others'.\n* Ask questions early and often. Being stuck quietly for a day is the only real mistake here.\n\n### **What We're Looking For**\n\n* At least 1 year of full-time experience.\n* Strong fundamentals in at least one programming language. We don't mind which.\n* Working knowledge of SQL and relational data modelling.\n* Comfort building a working, decent-looking interface for what you build. You don't need to have been a frontend engineer,\n\nbut you should be able to tell good UI from bad and care about the difference.  \n\n* Evidence that you've built something real and finished it \u2014 a project with actual users, a substantial internship\n\ncontribution, or an open-source PR that survived review.  \n\n* Debugging instinct: when something breaks, you form a hypothesis instead of changing things at random.\n* Comfort using AI coding tools, and equal comfort being asked to explain any line of the output.\n\n**Our Stack**  \nGo, Python and Node/TypeScript on the backend. React, Next.js and React Native on the client.  \nWe pick the language that fits the problem rather than standardising for its own sake, so expect to work in more than one of  \nthese and to learn at least one of them here. Framework experience is not a filter \u2014 we hire for the ability to pick things up,  \nand most people are productive in an unfamiliar part of this stack within a few weeks.",
+  "requirements": {
+    "required_skills": [
+      "At least 1 yr full-time experience",
+      "Strong fundamentals in one language",
+      "SQL and relational data modelling",
+      "Can build a decent UI for what you build",
+      "Built and finished something real",
+      "Debugging instinct",
+      "Comfort with AI coding tools and explaining output"
+    ],
+    "preferred_skills": [
+      "Go, Python, Node/TypeScript",
+      "React, Next.js, React Native"
+    ]
+  },
+  "match": {
+    "score": 55,
+    "reasoning": "Backend-leaning full stack SE I (Bangalore). Fits: Claude Code as daily AI coding tool; SQL/DBMS; SpendWise is a finished, in-daily-use native app with its own UI plus a Node.js prototype backend; Python and Node.js. Gaps: ~11 months full-time vs 'at least 1 year' (reaches 1 year in Jan 2027); no React/Next.js; SpendWise users are the candidate himself, not external users.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-28 (board description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_050/resume_v1.tex",
+    "pdf": "resumes/job_050/resume_v1.pdf",
+    "upload_copy": "applications/job_050/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_050/review/review_notes.md",
+    "generated": "2026-11-28",
+    "approved": {
+      "date": "2026-11-28",
+      "decision": "proceed"
+    }
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Lever (jobs.lever.co/meesho), guest apply",
+    "resume_uploaded": "applications/job_050/Animesh_Murai_Resume.pdf",
+    "filling_log": [
+      "2026-11-28: Resume uploaded; Lever parsed name, email, phone (+918308082999), location Hyderabad, company Accenture, GitHub; LinkedIn added. No screening questions, no consent boxes. Stopped before Submit application.",
+      "2026-11-28: Submitted after user approval; Lever thanks page shown."
+    ],
+    "submission_approval": {
+      "date": "2026-11-28",
+      "decision": "Yes, as proposed",
+      "note": "User approved submitting Meesho as filled."
+    },
+    "submitted": {
+      "date": "2026-11-28",
+      "by": "Claude (Claude in Chrome, Lever)",
+      "confirmation_screenshot": "applications/job_050/screenshots/confirmation.jpg",
+      "confirmation_text": "Application submitted!"
+    }
+  },
+  "user_comment": null,
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=b415ef911d758ee0",
+    "job_url_direct": "https://jobs.lever.co/meesho/73db1822-f3de-4f9f-a2b3-944ea0b03702",
+    "date_posted": "2026-11-27",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": 1,
+    "candidate_skills_mentioned": [
+      "Python",
+      "SQL",
+      "Claude Code"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Meesho",
+    "search_term": "Software Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for this application only, 2026-11-28.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}

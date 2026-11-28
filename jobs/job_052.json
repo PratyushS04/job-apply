@@ -1,0 +1,69 @@
+{
+  "id": "job_052",
+  "url": "https://in.indeed.com/viewjob?jk=5764375d4fbffd0b",
+  "source": "jobspy",
+  "created_at": "2026-11-28T04:08:57.121741+00:00",
+  "updated_at": "2026-11-28T04:32:49.446846+00:00",
+  "company": "Convatec",
+  "title": "Talkdesk Software Engineer",
+  "location": "TS, India",
+  "job_type": "fulltime",
+  "description": "About Role  \n  \nWe are looking for a Talkdesk Software Engineer to join our global CRM technology team in Hyderabad.  \n  \nIn this role, you will be responsible for designing, developing, configuring and supporting Talkdesk solutions that enable effective customer interactions across our business.  \n  \nYou will work with international teams to develop intelligent call flows, automate telephony processes and integrate Talkdesk with CRM and other enterprise applications.  \n  \nThe role requires strong hands-on experience with Talkdesk development, Studio flows, IVR configuration and API integrations.  \n  \nWhile our Talkdesk environment integrates with Microsoft Dynamics 365, previous Dynamics 365 experience is not essential. We welcome engineers who have developed Talkdesk solutions and integrated the platform with other CRM systems.\n\n**Key duties and responsibilities**\n\n* Design, develop, configure and maintain Talkdesk Studio flows, IVR solutions, automated call routing and telephony queues to support business requirements.\n* Develop and support integrations between Talkdesk, CRM platforms and other enterprise applications using Talkdesk APIs, REST APIs and middleware technologies.\n* Investigate and resolve issues involving call flows, routing configurations, integrations, data synchronisation and platform performance.\n* Translate business requirements into effective Talkdesk configurations and technical solutions, ensuring scalability, reliability and maintainability.\n* Identify and implement improvements to Talkdesk functionality, automation and agent experience, including supporting new features and system enhancements.\n* Work closely with CRM developers, solution architects and cross-functional teams, participating in Agile development, testing, deployment and production support activities.\n\n**About You**\n-------------\n\n* **Hands-on experience developing and configuring Talkdesk solutions**, including Talkdesk Studio flows, IVR and automated call-routing workflows.\n* Practical experience building, configuring and maintaining **telephony queues and routing logic** within Talkdesk.\n* Experience integrating **Talkdesk with CRM platforms or other enterprise applications**.\n* Working knowledge of **Talkdesk APIs, REST APIs and integration technologies**, including troubleshooting connectivity and data synchronisation issues.\n* Experience investigating and resolving technical issues within Talkdesk and its connected applications.\n* Understanding of software development methodologies, testing, deployment and application support.\n* Strong analytical and problem-solving skills, with the ability to translate business requirements into practical technical solutions.\n* Good communication and collaboration skills, with the ability to work effectively across international and cross-functional teams.\n\n**Nice to have**\n\n* Experience developing, configuring or integrating **Microsoft Dynamics 365 CRM**.\n* Familiarity with Microsoft Power Platform, JavaScript or C#/.NET.\n* Knowledge of Talkdesk Guardian, Talkdesk Connections, Talkdesk Workspace or Talkdesk reporting and analytics.\n* Experience with Azure DevOps, Jira or similar Agile development tools.\n* Previous experience supporting enterprise contact centre platforms in a global organisation.\n\n**Language**\n\n* Good written and spoken English, with the ability to communicate effectively with technical and non-technical stakeholders.\n\n**Education/Qualifications**\n\n* Bachelor's degree in Computer Science, Information Technology, Telecommunications or a related discipline, or equivalent relevant professional experience.\n* Relevant Talkdesk or Microsoft certifications would be advantageous but are not mandatory.\n\nAt Convatec, we\u2019re pioneering trusted medical solutions to improve the lives we touch. If you\u2019re ready to make a real impact, apply today and help us bring our Forever Caring promise to life.\n\n#LI-SA1\n\n#LI-Hybrid\n\n**Beware of scams online or from individuals claiming to represent Convatec**\n\nA formal recruitment process is required for all our opportunities prior to any offer of employment. This will include an interview confirmed by an official Convatec email address.\n\nIf you receive a suspicious approach over social media, text message, email or phone call about recruitment at Convatec, do not disclose any personal information or pay any fees whatsoever. If you\u2019re unsure, please contact us at careers@Convatec.com.\n\n**Equal opportunities**\n\nConvatec provides equal employment opportunities for all current employees and applicants for employment. This policy means that no one will be discriminated against because of race, religion, creed, color, national origin, nationality, citizenship, ancestry, sex, age, marital status, physical or mental disability, affectional or sexual orientation, gender identity, military or veteran status, genetic predisposing characteristics or any other basis prohibited by law.\n\n**Notice to Agency and Search Firm Representatives**\n\nConvatec is not accepting unsolicited resumes from agencies and/or search firms for this job posting. Resumes submitted to any Convatec employee by a third party agency and/or search firm without a valid written and signed search agreement, will become the sole property of Convatec. No fee will be paid if a candidate is hired for this position as a result of an unsolicited agency or search firm referral. Thank you.\n\n**Already a Convatec employee?**\n\n**If you are an active employee at Convatec, please do not apply here. Go to the Career Worklet on your Workday home page and View \"Convatec Internal Career Site - Find Jobs\". Thank you!**\n\n**About Convatec**\n\n  \n\n**Pioneering trusted medical solutions to improve the lives we touch:**\n\n  \n\nConvatec is a global medical products and technologies company, focused on solutions for the management of chronic conditions, with leading positions in Advanced Wound Care, Ostomy Care, Continence Care, and Infusion Care. With over 10,000 colleagues, we provide products and services in around 90 countries, united by a promise to be forever caring. Our solutions provide a range of benefits, from infection prevention, treatment for hard to heal wounds, at-risk skin and ulcerated tissue to supporting debilitating conditions, improved patient outcomes and reduced care costs. Convatec's revenues in 2025 were over $2 billion. The company is a constituent of the FTSE 100 Index (LSE:CTEC). To learn more please visit: http://www.convatecgroup.com.",
+  "requirements": {
+    "required_skills": [
+      "Hands-on Talkdesk development (Studio flows, IVR, call routing)",
+      "Telephony queues and routing",
+      "Talkdesk-CRM integration",
+      "Talkdesk APIs, REST APIs"
+    ],
+    "preferred_skills": [
+      "Microsoft Dynamics 365",
+      "Power Platform, JavaScript, C#/.NET",
+      "Azure DevOps/Jira"
+    ]
+  },
+  "match": {
+    "score": 8,
+    "reasoning": "Deal-breaker: the role requires hands-on Talkdesk contact-centre development (Studio flows, IVR, routing); none in profile. Only REST API integration and JavaScript overlap.",
+    "deal_breaker": "required_platform",
+    "analyzed": "2026-11-28 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=5764375d4fbffd0b",
+    "job_url_direct": "https://careers.convatec.com/global/gb/job/CONVGLOBALJR00022044EXTERNALGBGLOBAL/Talkdesk-Software-Engineer?utm_source=indeed&utm_medium=phenom-feeds",
+    "date_posted": "2026-11-25",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "JavaScript",
+      "REST APIs"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Convatec",
+    "search_term": "Software Development Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "skip_reason": "Deal-breaker: hands-on Talkdesk development required (score 8). User chose to skip 2026-11-28."
+}

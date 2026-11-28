@@ -1,0 +1,74 @@
+{
+  "id": "job_029",
+  "url": "https://in.indeed.com/viewjob?jk=289b144747714cda",
+  "source": "jobspy",
+  "created_at": "2026-11-25T03:52:30.426351+00:00",
+  "updated_at": "2026-11-25T03:54:26.951662+00:00",
+  "company": "State Street",
+  "title": "Software Engineering & Development, Officer",
+  "location": "TS, India",
+  "job_type": "fulltime",
+  "description": "**Job Description**\n\n**Role Summary**  \nWe are seeking a Full Stack Engineer to design, develop, and support scalable applications that power the Alternatives investment business. The role involves building modern web applications using ReactJS and Java-based backend services, integrating with enterprise data platforms, and deploying solutions on Azure cloud infrastructure. The engineer will work closely with business stakeholders, data teams, and architects to deliver innovative solutions that enable investment operations, analytics, and reporting.\n\n**Key Responsibilities**\n\n* Develop and maintain responsive web applications using **ReactJS** .\n* Design, build, and support **Java/Spring Boot** microservices and APIs.\n* Integrate applications with internal and external investment data sources.\n* Develop secure, scalable, and cloud-native solutions on **Microsoft Azure** .\n* Collaborate with product owners, business analysts, and data engineers to translate business requirements into technical solutions.\n* Ensure application reliability through automated testing, monitoring, logging, and performance optimization.\n* Participate in code reviews, technical design discussions, and architectural decisions.\n* Support CI/CD processes and DevOps best practices.\n\n**Required Skills**\n\n* Strong experience in **ReactJS** , JavaScript/TypeScript, HTML, and CSS.\n* Strong experience in **Java** , Spring Boot, REST APIs, and microservices architecture.\n* Experience with SQL and relational databases.\n* Understanding of cloud platforms, preferably **Azure** .\n* Experience with Git, CI/CD pipelines, Docker, and Kubernetes.\n* Strong problem-solving, debugging, and communication skills.\n\n**Preferred Skills**\n\n* Experience in financial services, asset management, or Alternatives investments.\n* Experience working with data-intensive applications and reporting platforms.\n\n**What Success Looks Like**\n\n* Delivering high-quality, secure, and scalable applications.\n* Demonstrating ownership from design through production support.\n* Collaborating effectively across business and technology teams.\nContinuously improving engineering standards, automation, and operational excellence.  \n\n  \n\n**About State Street**\n======================\n\n  \n\nAcross the globe, institutional investors rely on us to help them manage risk, respond to challenges, and drive performance and profitability. We keep our clients at the heart of everything we do, and smart, engaged employees are essential to our continued success.\n\n  \n  \n\nWe are committed to fostering an environment where every employee feels valued and empowered to reach their full potential. As an essential partner in our shared success, you\u2019ll benefit from inclusive development opportunities, flexible work-life support, paid volunteer days, and vibrant employee networks that keep you connected to what matters most. Join us in shaping the future.\n\n  \n  \n\nAs an Equal Opportunity Employer, we consider all qualified applicants for all positions without regard to race, creed, color, religion, national origin, ancestry, ethnicity, age, disability, genetic information, sex, sexual orientation, gender identity or expression, citizenship, marital status, domestic partnership or civil union status, familial status, military and veteran status, and other characteristics protected by applicable law.\n\n  \n  \n\nDiscover more information on jobs at StateStreet.com/careers\n\n  \n\nRead our CEO Statement",
+  "requirements": {
+    "required_skills": [
+      "ReactJS, JavaScript/TypeScript, HTML, CSS",
+      "Java, Spring Boot, REST APIs, microservices",
+      "SQL, relational databases",
+      "Azure",
+      "Git, CI/CD, Docker, Kubernetes"
+    ],
+    "preferred_skills": [
+      "Financial services / asset management",
+      "Data-intensive reporting apps"
+    ]
+  },
+  "match": {
+    "score": 40,
+    "reasoning": "Experience not stated, but 'strong experience' required in ReactJS and Java/Spring Boot plus Azure, Docker, Kubernetes; Officer title is usually mid-level. Fits: JavaScript, HTML/CSS, Java (language), REST APIs (Node/Express), SQL/MySQL, Git. Gaps: React, Spring Boot, microservices, Azure, Docker/Kubernetes, CI/CD not in profile.",
+    "deal_breaker": "stack",
+    "analyzed": "2026-11-25 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=289b144747714cda",
+    "job_url_direct": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Hyderabad-India/Software-Engineering---Development--Officer_R-801428",
+    "date_posted": "2026-11-24",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "Java",
+      "JavaScript",
+      "SQL",
+      "REST APIs",
+      "HTML",
+      "CSS",
+      "Git"
+    ],
+    "company_url": "https://in.indeed.com/cmp/State-Street-1",
+    "search_term": "Software Development Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "skip_reason": "User chose 3, 8, 15 only after fit review (2026-11-25)"
+}

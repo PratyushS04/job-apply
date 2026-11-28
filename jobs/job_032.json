@@ -1,0 +1,84 @@
+{
+  "id": "job_032",
+  "url": "https://in.indeed.com/viewjob?jk=08c96db1f4a39912",
+  "source": "jobspy",
+  "created_at": "2026-11-25T03:52:30.476646+00:00",
+  "updated_at": "2026-11-25T04:08:27.324711+00:00",
+  "company": "Accelya Group",
+  "title": "Engineer I - Software Development",
+  "location": "MH, India",
+  "job_type": "fulltime",
+  "description": "For more than 40 years, Accelya has been the industry\u2019s partner for change, simplifying airline financial and commercial processes and empowering the air transport community to take better control of the future. Whether partnering with IATA on industry-wide initiatives or enabling digital transformation to simplify airline processes, Accelya drives the airline industry forward and proudly puts control back in the hands of airlines so they can move further, faster.\n\nRole Purpose As Engineer I - Software Development at Accelya, you will design, build and maintain software features and services, working collaboratively with senior engineers and contributing to the reliability and quality of our airline software platform. Duties & Responsibilities \u2022 Design, develop and test software features and services components following established standards and architectural patterns \u2022 Participate in code and design reviews, incorporating feedback to improve technical quality \u2022 Use GitHub Copilot, AWS CodeWhisperer, Cursor AI and Claude for AI-assisted code generation, review and documentation to accelerate development velocity, improve code quality and automate routine engineering tasks \u2022 Collaborate with cross-functional teams including product, QA and architecture to deliver features accurately \u2022 Write clear technical documentation, unit tests and handover notes \u2022 Contribute to Agile ceremonies including sprint planning, standups and retrospectives \u2022 Use generative AI (Claude, ChatGPT) for technical documentation drafting and learning new frameworks Required Experience & Skills \u2022 0\u20133 years of experience in Software Development or a closely related software engineering role \u2022 Good foundational knowledge of Java, Python, Go, TypeScript, REST APIs, microservices and cloud-native development on AWS \u2022 Understanding of software engineering principles, version control and Agile practices \u2022 Strong problem-solving skills and commitment to code quality \u2022 Bachelor's degree in Computer Science, Engineering or a related field Preferred Experience & Skills \u2022 Experience using GitHub Copilot, AWS CodeWhisperer, Cursor AI and Claude for AI-assisted code generation, review and documentation for AI-assisted development, code completion and quality improvement \u2022 Familiarity with AWS cloud services and cloud-native development patterns relevant to Accelya's AWS partnership \u2022 Use of generative AI (Claude, ChatGPT) for technical documentation and learning new technologies \u2022 Interest in airline technology and how leading software platforms power global airline operations What do we offer? \u2022 An open culture with a creative and challenging opportunity to satisfy your intellectual needs \u2022 Flexible working hours \u2022 Smart working: a hybrid remote/office working environment \u2022 Work-life balance \u2022 An excellent, dynamic and multicultural environment to work in About Accelya Accelya is a leading global software provider to the airline industry, powering over 200 airlines with an open, modular software platform. Owned by Vista Equity Partners, we bring together 2,000+ employees across 10 global offices. We are proud partners of AWS and pioneers in NDC expertise. Find out more at www.accelya.com\n\nWhat does the future of the air transport industry look like to you? Whether you\u2019re an industry veteran or someone with experience from other industries, we want to make your ambitions a reality!",
+  "requirements": {
+    "required_skills": [
+      "0-3 yrs software development",
+      "Java, Python, Go, TypeScript",
+      "REST APIs, microservices",
+      "Cloud-native on AWS",
+      "Version control, Agile"
+    ],
+    "preferred_skills": [
+      "AI-assisted development (Copilot, Cursor, Claude)",
+      "AWS services",
+      "Generative AI for docs/learning"
+    ]
+  },
+  "match": {
+    "score": 65,
+    "reasoning": "Entry role (0-3 yrs), Pune hybrid. Fits: Java, Python, REST APIs (Node/Express backend), Git, AI-assisted development with Claude Code, Claude certifications. Gaps: Go, TypeScript, AWS, microservices not in profile.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-25 (board description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_032/resume_v1.tex",
+    "pdf": "resumes/job_032/resume_v1.pdf",
+    "upload_copy": "applications/job_032/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_032/review/review_notes.md"
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=08c96db1f4a39912",
+    "job_url_direct": "https://accelya.wd103.myworkdayjobs.com/en-US/Careers/job/India-Pune-COE/Engineer-I----Software-Development_JR102648",
+    "date_posted": "2026-11-24",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": 0,
+    "candidate_skills_mentioned": [
+      "Java",
+      "Python",
+      "REST APIs"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Accelya-Group",
+    "search_term": "Software Development Engineer",
+    "search_location": "Pune",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ],
+    "note": "Resume v1 approved for this application (2026-11-25)."
+  },
+  "skip_reason": "Posting closed (2026-11-25): Indeed says expired, LinkedIn says not accepting applications, not listed on accelya.wd103.myworkdayjobs.com/Careers. Resume v1 kept."
+}

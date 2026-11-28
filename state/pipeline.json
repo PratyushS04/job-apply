@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-11-23T19:24:15.913634+00:00",
-  "total_jobs": 14,
+  "last_updated": "2026-11-28T12:10:43.701813+00:00",
+  "total_jobs": 51,
   "status_counts": {
     "NEW": 0,
     "ANALYZING": 0,
@@ -15,8 +15,8 @@
     "FILLING": 0,
     "READY_TO_SUBMIT": 0,
     "AWAITING_APPROVAL": 0,
-    "SUBMITTED": 4,
-    "SKIPPED": 7,
+    "SUBMITTED": 18,
+    "SKIPPED": 30,
     "ERROR": 0
   },
   "active_jobs": [

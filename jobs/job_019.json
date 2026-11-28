@@ -1,0 +1,65 @@
+{
+  "id": "job_019",
+  "url": "https://in.indeed.com/viewjob?jk=a14adac057d3e208",
+  "source": "jobspy",
+  "created_at": "2026-11-24T04:49:59.018648+00:00",
+  "updated_at": "2026-11-24T04:53:05.323447+00:00",
+  "company": "Crowe Capability Center - India",
+  "title": ".Net Developer Apprentice",
+  "location": "TS, India",
+  "job_type": "fulltime",
+  "description": "**Your Journey at Crowe Starts Here:**\n\nAt Crowe, you can build a meaningful and rewarding career. With real flexibility to balance work with life moments, you\u2019re trusted to deliver results and make an impact. We embrace you for who you are, care for your well-being, and nurture your career. Everyone has equitable access to opportunities for career growth and leadership. Over our 80-year history, delivering excellent service through innovation has been a core part of our DNA across our audit, tax, and consulting groups. That\u2019s why we continuously invest in innovative ideas, such as AI-enabled insights and technology-powered solutions, to enhance our services. Join us at Crowe and embark on a career where you can help shape the future of our industry.\n\n**Job Description:**\n\nRole overview: .NET Developer Apprentice learns to build, test, document & support web/enterprise applications using Microsoft .NET under guidance.\n\nApprenticeship Duration: 12 Months\n\nLearning: C#, OOP, web, APIs, databases, secure coding, testing, debugging, source control, CI/CD & Agile.\n\nResponsibilities: Assist with C#, ASP.NET Core, Web APIs, HTML, CSS, JavaScript & SQL; debug issues; support testing, documentation and low-risk fixes under supervision.\n\nDeliverables: Code modules, test evidence and technical notes.\n\nEligibility: Must meet NATS registration & organization-specific apprenticeship eligibility requirements.\n\nGuardrails: Supervised developmental role; production-critical ownership only after competency and mentor approval. Conversion depend on business need,policy & performance\n\nWe expect the candidate to uphold Crowe\u2019s values of Care, Trust, Courage, and Stewardship. These values define who we are. We expect all of our people to act ethically and with integrity at all times.\n\n**Our Benefits:**  \nAt Crowe, we know that great people are what makes a great firm. We value our people and offer employees a comprehensive benefits package. Learn more about what working at Crowe can mean for you!  \n  \n**How You Can Grow:**  \nWe will nurture your talent in an inclusive culture that values diversity. You will have the chance to meet on a consistent basis with your Career Coach that will guide you in your career goals and aspirations. Learn more about where talent can prosper!  \n  \n**More about Crowe:**\n\nCrowe Capability Center \u2013 India, operating under the legal entity C3 India Delivery Centre LLP (formerly known as Crowe Horwath IT Services LLP) is a wholly owned subsidiary of Crowe LLP (U.S.A.), a public accounting, consulting and technology firm with offices around the world. Crowe LLP is an independent member firm of Crowe Global, one of the largest global accounting networks in the world. The network consists of more than 200 independent accounting and advisory firms in more than 130 countries around the world.\n\nCrowe does not accept unsolicited candidates, referrals or resumes from any staffing agency, recruiting service, sourcing entity or any other third-party paid service at any time. Any referrals, resumes or candidates submitted to Crowe, or any employee or owner of Crowe without a pre-existing agreement signed by both parties covering the submission will be considered the property of Crowe, and free of charge.\n\nWe are committed to a merit-based hiring process, evaluating all candidates consistently using objective, job-related criteria such as relevant experience, demonstrated skills, measurable impact, and alignment with the role\u2019s responsibilities, and making employment decisions in a fair and inclusive manner free from discrimination.",
+  "requirements": {
+    "required_skills": [
+      "NATS apprenticeship eligibility",
+      "C#, ASP.NET Core, Web APIs (to learn)",
+      "HTML, CSS, JavaScript, SQL"
+    ],
+    "preferred_skills": []
+  },
+  "match": {
+    "score": 45,
+    "reasoning": "12-month supervised .NET apprenticeship (NATS). Skills fit an entry learning role (HTML/CSS/JS/SQL). Concerns: NATS eligibility rules may exclude candidates already employed or with prior experience; apprenticeship stipend is likely below the current 4.5 LPA.",
+    "deal_breaker": "apprenticeship",
+    "analyzed": "2026-11-24 (board description)"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": null,
+    "review_notes": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": "2026-11-24: user chose 'Best fits only' after fit review; skipped (apprenticeship).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=a14adac057d3e208",
+    "job_url_direct": "https://crowe.wd12.myworkdayjobs.com/External_Careers/job/Hyderabad-Telangana-India/XMLNAME-Net-Developer-Apprentice_R-52637",
+    "date_posted": "2026-11-23",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "JavaScript",
+      "SQL",
+      "HTML",
+      "CSS"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Crowe-Capability-Center---India",
+    "search_term": "Software Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  }
+}

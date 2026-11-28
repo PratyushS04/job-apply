@@ -1,0 +1,81 @@
+{
+  "id": "job_035",
+  "url": "https://in.indeed.com/viewjob?jk=6538cbfb856a217a",
+  "source": "jobspy",
+  "created_at": "2026-11-25T03:52:30.516969+00:00",
+  "updated_at": "2026-11-25T20:52:31.627842+00:00",
+  "company": "Stryker",
+  "title": "Software Engineer-Computer Vision",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "### **Why join Stryker?**\n\nLooking for a place that values your unique talents? Discover Stryker's award-winning culture.  \nWe are proud to offer you our total rewards package which includes bonuses, healthcare, insurance benefits, retirement programs, wellness programs, as well as service and performance awards \u2013 not to mention various social and recreational activities, all of which are location specific.\n\n### **Job description**\n\nWe are excited to be named one of the World\u2019s Best Workplaces by Fortune Magazine!\n  \nWe are proud to offer you our total rewards package which includes bonuses, healthcare, insurance benefits, retirement programs, wellness programs, as well as service and performance awards \u2013 not to mention various social and recreational activities, all of which are location specific.\n\nWe are seeking a motivated entry-level Computer Vision Engineer to join our AI engineering team. In this role, you will assist in developing, training, and deploying deep learning models with a specific focus on medical imaging applications. This role offers hands-on experience working alongside senior engineers and researchers to solve real-world healthcare challenges through computer vision.\n\n**What You will do:**\n\nKey Responsibilities\n\n**AI Modeling & Development**\n\n* Assist in the training, evaluation, and optimization of deep learning models for medical imaging and computer vision tasks.\n* Preprocess, clean, and manage 2D/3D medical imaging datasets across modalities such as MRI, CT, X-ray, and Ultrasound.\n* Implement and experiment with computer vision architectures for tasks including segmentation, detection, classification, registration, and reconstruction.\n* Work with architectures such as CNNs, Vision Transformers, U-Net variants, nnU-Net, and foundation/self-supervised models for imaging.\n\n**Engineering & Deployment Support**\n\n* Write clean, modular, and well-documented Python code using deep learning frameworks (such as PyTorch or TensorFlow).\n* Support the team in building data pipelines and assisting with model testing, validation, and deployment workflows.\n* Assist in optimizing models for inference speed and hardware constraints across cloud and edge environments.\n* Adhere to medical software quality standards, data privacy guidelines, and security protocols when handling clinical datasets.\n* Gain exposure to clinical data standards and formats (such as DICOM) and how AI solutions integrate into healthcare workflows.\n\n**What You need:**\n\nQualifications & Skills\n\n* **Education:** Bachelor\u2019s or Master\u2019s degree in Computer Science, Artificial Intelligence, Data Science, Biomedical Engineering, or a related quantitative field.\n* **Experience:** 0\u20131 years (Recent Graduates / Entry-Level) **Location:** Bangalore **Department:** AIA\n* **Core Technical Skills:** Strong foundation in Python, linear algebra, image processing (e.g., OpenCV, SimpleITK,MONAI), and deep learning frameworks (PyTorch/TensorFlow).\n* **Project Experience:** Academic projects, internships, hackathons, or research publications demonstrating hands-on experience in computer vision or medical image analysis.\n* **Mindset:** Strong analytical and problem-solving skills, eagerness to learn, and the ability to collaborate effectively in a cross-functional team.\n\n  \nStryker is a global leader in medical technologies and, together with its customers, is driven to make healthcare better. The company offers innovative products and services in MedSurg, Neurotechnology, Orthopaedics and Spine that help improve patient and healthcare outcomes. Alongside its customers around the world, Stryker impacts more than 150 million patients annually.",
+  "requirements": {
+    "required_skills": [
+      "Python",
+      "Deep learning (PyTorch/TensorFlow)",
+      "Image processing (OpenCV, SimpleITK, MONAI)",
+      "Linear algebra",
+      "CV / medical imaging project experience"
+    ],
+    "preferred_skills": []
+  },
+  "match": {
+    "score": 50,
+    "reasoning": "Entry level (0-1 yrs), Bangalore. Fits: Python, B.Tech CSE (AI & ML), MediHelp (PaddleOCR text recognition from medicine photos), scikit-learn/Pandas/NumPy. Gaps: PyTorch/TensorFlow, OpenCV, CNN/segmentation work, medical imaging not in profile.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-25 (board description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_035/resume_v1.tex",
+    "pdf": "resumes/job_035/resume_v1.pdf",
+    "upload_copy": "applications/job_035/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_035/review/review_notes.md"
+  },
+  "application": {
+    "status": "SKIPPED",
+    "apply_url": "https://stryker.wd1.myworkdayjobs.com/en-US/StrykerCareers/job/Bengaluru-India/Software-Engineer-Computer-Vision_R578634",
+    "resume_upload": "applications/job_035/Animesh_Murai_Resume.pdf",
+    "note": "Stryker has two identical postings today (R578634, R578631); applying to R578634 only.",
+    "filling_log": [
+      "2026-11-25: Workday sign-in page reached (Apply Manually). Waiting for the user to sign in or create a Stryker account.",
+      "2026-11-26: User reported a sign-in error. Checked: R578634 and duplicate R578631 return 'page doesn't exist' on Stryker Workday and are absent from its job search; Indeed says the job expired. Nothing was submitted."
+    ]
+  },
+  "user_comment": null,
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=6538cbfb856a217a",
+    "job_url_direct": "https://careers.stryker.com/software-engineer-computer-vision/job/6FE0591CFA3B7AF18587CC8F469E0FF8",
+    "date_posted": "2026-11-24",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": 0,
+    "candidate_skills_mentioned": [
+      "Python"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Stryker-3",
+    "search_term": "Software Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ],
+    "note": "Resume v1 approved for this application (2026-11-25)."
+  },
+  "skip_reason": "Posting closed (2026-11-26): Stryker Workday shows R578634 and R578631 as not existing; Indeed says expired. Resume v1 kept."
+}

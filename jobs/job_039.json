@@ -1,0 +1,111 @@
+{
+  "id": "job_039",
+  "url": "https://in.indeed.com/viewjob?jk=3fdccadfdd47f7aa",
+  "source": "jobspy",
+  "created_at": "2026-11-26T05:13:58.108573+00:00",
+  "updated_at": "2026-11-26T08:57:41.519063+00:00",
+  "company": "NatWest Group",
+  "title": "Software Engineer",
+  "location": "KA, India",
+  "job_type": "fulltime",
+  "description": "Closing date for applications: 26/11/2026\n\nLocation Bangalore, India\n\nJob typePermanent | Contract typeFull Time\n\n#R-00288353\n\n  \n\n**Join our digital revolution in NatWest Digital X**\n----------------------------------------------------\n\nIn everything we do, we work to one aim. To make digital experiences which are effortless and secure.\n\nSo we organise ourselves around three principles: engineer, protect, and operate. We engineer simple solutions, we protect our customers, and we operate smarter.\n\n**Job description**\n-------------------\n\nThis role is based in India and as such all normal working days must be carried out in India.\n\nJoin us as a Software Engineer\n\n  \n  \n\n* This is an opportunity for a driven Software Engineer to take on an exciting new career challenge\n* Day-to-day, you'll build a wide network of stakeholders of varying levels of seniority\n* It\u2019s a chance to hone your existing technical skills and advance your career\n* We're offering this role at associate level\n  \n\n  \n\n**What you'll do**\n------------------\n\n  \n  \n\nIn your new role, you\u2019ll engineer and maintain innovative, customer centric, high performance, secure and robust solutions.\n\n  \n  \n\nYou\u2019ll be working within a feature team and using your extensive experience to engineer software, scripts and tools that are often complex, as well as liaising with other engineers, architects and business analysts across the platform.\n\n  \n  \n\nYou\u2019ll also be:\n\n  \n  \n\n* Producing complex and critical software rapidly and of high quality which adds value to the business\n* Working in permanent teams with responsibility for the full life cycle, from initial development, through enhancement and maintenance to replacement or decommissioning\n* Collaborating to optimise our software engineering capability\n* Designing, producing, testing and implementing our working code\n* Working across the life cycle, from requirements analysis and design, through coding to testing, deployment and operations\n  \n\n  \n\n**The skills you'll need**\n--------------------------\n\n  \n  \n\nTo take on this role, you\u2019ll need a background in software engineering, software design, architecture, and an understanding of how your area of expertise supports our customers.\n\n  \n  \n\nYou\u2019ll also need:\n\n  \n  \n\n* Experience of working with development and testing tools, bug tracking tools and wikis\n* Experience in multiple programming languages or low dode toolsets\n* Experience of DevOps, Testing and Agile methodology and associated toolsets\n* A background in solving highly complex, analytical and numerical problems\n* Experience of implementing programming best practice, especially around scalability, automation, virtualisation, optimisation, availability and performance\n\n**Welcome to our Bangalore hub**\n--------------------------------\n\nLocated at Taurus 4, Bagmane Constellation Business Park, our new office stands as a state-of-the-art hub for innovation and collaboration.\n\n### **Key facts:**\n\n* A 30 acre campus\n* Space for 6,000 colleagues\n* Opened in 2025\n\n### **Our tech stack**\n\nHere\u2019s just some of the technologies we use.\n\n### **Front end**\n\n* JavaScript\n* ReactJS\n* AngularJS\n\n### **Back end**\n\n* Python\n* Java\n* Microsoft Dynamics\n\n### **DevOps**\n\n* AWS\n* GitLab\n* Google Cloud Platform\n\n### **Data**\n\n* Kafka\n* Hadoop\n* PostgreSQL\n* Snowflake",
+  "requirements": {
+    "required_skills": [
+      "Software engineering background",
+      "Development/testing/bug-tracking tools",
+      "Multiple programming languages",
+      "DevOps, testing, Agile",
+      "Complex analytical problems"
+    ],
+    "preferred_skills": [
+      "JavaScript/React, Python/Java",
+      "AWS/GCP, GitLab",
+      "Kafka, PostgreSQL, Snowflake"
+    ]
+  },
+  "match": {
+    "score": 48,
+    "reasoning": "Associate-level Software Engineer (Bangalore); closing date 26/11/2026. Fits: Python, Java, JavaScript, Git, testing/debugging at Accenture. Gaps: wording asks for 'extensive experience' and DevOps/Agile toolsets; no years stated. Borderline for ~11 months experience.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-26 (board description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_039/resume_v1.tex",
+    "pdf": "resumes/job_039/resume_v1.pdf",
+    "upload_copy": "applications/job_039/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_039/review/review_notes.md"
+  },
+  "application": {
+    "status": "SUBMITTED",
+    "apply_url": "https://rbs.wd3.myworkdayjobs.com/en-US/RBS/job/Bengaluru/Software-Engineer_R-00288353/apply/applyManually",
+    "resume_upload": "applications/job_039/Animesh_Murai_Resume.pdf",
+    "filling_log": [
+      "2026-11-26: Found via jobs.natwestgroup.com (R-00288353, Bangalore; same req also lists Chennai and Gurugram). Closing date 26/11/2026. Declined cookies. Workday Create Account page reached; waiting for user to create account or sign in.",
+      "2026-11-26: User signed in. Filled My Information, uploaded resume (My Experience), Application Questions, and Voluntary Disclosures except DOB and consent. Paused on Voluntary Disclosures.",
+      "2026-11-26: Entered DOB, ticked special-category consent after user's 'i agree'. Review page reached; all answers verified on page. Stopped before Submit.",
+      "2026-11-26: Clicked Submit on Review. Workday redirected to Sign In with redirect=/jobTasks/completed/application (session had timed out). Submission not yet confirmed; waiting for user to sign in so the candidate home can be checked.",
+      "2026-11-26: After user signed in, Candidate Home shows Software Engineer R-00288353 'Application Received', submitted November 26, 2026."
+    ],
+    "answers": {
+      "how_heard": "Indeed",
+      "worked_for_natwest_before": "No",
+      "address": "saved home_address (Hyderabad 500049)",
+      "phone": "+91 8308082999",
+      "indian_nationality": "Yes",
+      "made_redundant_by_natwest": "No",
+      "terminated_for_misconduct_by_natwest": "No",
+      "reasonable_adjustments": "No",
+      "sex": "Male",
+      "primary_nationality": "India",
+      "gender": "Man",
+      "disability": "No (India)",
+      "date_of_birth": "02/27/2004"
+    },
+    "consents": {
+      "background_check_acknowledgement": "User agreed 2026-11-26 ('i agree')",
+      "special_category_data_consent": "User agreed 2026-11-26 ('i agree')",
+      "account_creation_privacy_notice": "User created account themselves"
+    },
+    "submission_approval": "User said 'submit all' (2026-11-26)",
+    "submitted_at": "2026-11-26",
+    "confirmation_screenshot": "applications/job_039/screenshots/confirmation.jpg"
+  },
+  "user_comment": null,
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=3fdccadfdd47f7aa",
+    "job_url_direct": "https://jobs.natwestgroup.com/jobs/18507591-software-engineer",
+    "date_posted": "2026-11-25",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "Java",
+      "Python",
+      "JavaScript"
+    ],
+    "company_url": "https://in.indeed.com/cmp/Natwest-Group",
+    "search_term": "Software Development Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resume v1 and pending proposals approved for this application only (user 'sure', 2026-11-26)",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}

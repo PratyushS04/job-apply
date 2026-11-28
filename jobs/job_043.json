@@ -1,0 +1,116 @@
+{
+  "id": "job_043",
+  "url": "https://in.indeed.com/viewjob?jk=056e54db9b5bb04e",
+  "source": "jobspy",
+  "created_at": "2026-11-27T04:29:51.059384+00:00",
+  "updated_at": "2026-11-27T19:56:27.390159+00:00",
+  "company": "IndiFrame",
+  "title": "Full Stack Engineer",
+  "location": "TS, India",
+  "job_type": "fulltime",
+  "description": "***About IndiFrame***\n\nIndiFrame is a technology-driven company transforming how windows and doors are\n\ndesigned, manufactured, and delivered across India. We build and operate software\n\nplatforms that power our business, enabling better customer experiences, streamlined\n\noperations, and data-driven decision-making.\n\nOur engineering team works across internal products, ERP systems, integrations, and\n\nautomation initiatives, building solutions that have a direct impact on the company's\n\ngrowth and efficiency.\n\nWe're currently pre-Series A. IndiFrame is backed by $5.55 million from a marquee group\n\nof global and Indian investors, including Foundamental, Titan Capital (Kunal Bahl & Rohit\n\nBansal), Incubate Fund India, Partners Fund, Superb Capital, and Varun Alagh. IndiFrame\n\nand GreenFortune are owned by Traumbuild AndesInfra.\n\n***Role Overview***\n\n* We are looking for a Full-Stack Engineer to build and maintain OpsGate, our internal platform for project and order management, surveys, production workflows, dispatch, installation, and service requests.\n* This is a hands-on, backend-heavy role. You will own features from understanding business requirements through database design, API development, testing, and frontend integration. Full-stack candidates are welcome, provided backend engineering is their strength.\n* You'll be one of the early engineers on the team, with direct access to founders and leadership, outsized ownership over what you build, and a fast track to growth as the company scales.\n\n***What You'll Do***\n\n* Build RESTAPIs using Node.js and TypeScript.\n* Translate operational requirements into workflows, approval flows, validations, and reliable state transitions.\n* Design PostgreSQL schemas, write SQL queries, and manage migrations, constraints, and transactions.\n* Implement authentication, role-based permissions, scoped data access, and audit trails.\n* Integrate external systems through APIs and webhooks, including CRM, quotation systems, email, WhatsApp, and file storage.\n* Build and maintain background jobs and notification systems that run reliably at scale.\n* Write automated tests, maintain API documentation, and debug issues across interconnected modules.\n* Work closely with other engineers and business stakeholders to deliver complete features without breaking existing flows.\n* Explore opportunities to use AI-powered tools and automation to speed up development, testing, and day-to-day engineering work.\n* Identify opportunities to use AI tools and LLMs to speed up development and build AI-powered features and automation use cases across OpsGate and internal tools.\n\n***Preferred Qualifications***\n\n* 2\u20134 years of hands-on full-stack development.\n* Strong JavaScript/TypeScript and Node.js fundamentals, including asynchronous programming and error handling.\n* Experience with Fastify, Express, NestJS, or a comparable Node.js framework.\n* Strong relational database fundamentals: joins, constraints, indexes, transactions, and schema changes.\n* Experience building authenticated APIs with validation, pagination, filtering, and authorisation.\n* Ability to reason about business rules, edge cases, concurrent updates, and data consistency.\n* Experience integrating third-partyAPIs and webhooks.\n* Practical automated testing experience and confidence working with Git and pull requests.\n* Ability to understand an existing codebase and independently own a bounded feature through delivery.\n\n***Good to Have***\n\n* Fastify, Drizzle ORM, TypeBox, and OpenAPI experience.\n* React and TypeScript experience for occasional frontend work.\n* AWS S3, messaging integrations, PDF/Excel generation, or scheduled jobs.\n* Experience with ERP, CRM, order management, approvals, or other workflow-heavy business software.\n* Familiarity with AI tools, LLM integrations, orAI-assisted development workflows.\n* Strong AI literacy \u2014 comfortable using AI coding assistants and LLM tools day to day, and experience with AI/LLM integrations orAI-assisted development workflows.\n\n***Current stack:*** Node.js \u00b7 TypeScript \u00b7 Fastify \u00b7 PostgreSQL \u00b7 Drizzle ORM \u00b7 Jest (frontend:\n\nReact \u00b7 TypeScript)\n\n***What We're Looking For***\n\n* Strong ownership and accountability for delivering quality software.\n* A collaborative mindset and ability to work effectively within cross-functional product teams.\n* Curiosity and willingness to learn new technologies and business domains.\n* Attention to detail and commitment to engineering excellence.\n* Ability to thrive in a fast-moving startup environment.\n* Strong communication and teamwork skills.\n\nPay: \u20b9800,000.00 - \u20b91,200,000.00 per year\n\nBenefits:\n\n* Health insurance\n* Provident Fund\n\nWork Location: In person",
+  "requirements": {
+    "required_skills": [
+      "Node.js + TypeScript REST APIs",
+      "PostgreSQL schemas, SQL, migrations, transactions",
+      "Auth, role-based permissions",
+      "Third-party APIs and webhooks",
+      "Automated tests, Git/PRs"
+    ],
+    "preferred_skills": [
+      "2-4 yrs full-stack (preferred)",
+      "Fastify/Drizzle/OpenAPI",
+      "React + TypeScript",
+      "AI coding assistants, LLM integrations"
+    ]
+  },
+  "match": {
+    "score": 52,
+    "reasoning": "Backend-heavy full-stack role on an internal ops platform (Hyderabad, in person, INR 8-12 LPA). Fits: Node.js/Express REST backend (SpendWise prototype), OAuth 2.0 and Gmail API/Pub/Sub integration, SQL/DBMS, JavaScript, Git, Claude Code. Gaps: 2-4 yrs is preferred and candidate has ~11 months; TypeScript unconfirmed; no PostgreSQL, React or automated-test evidence.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-27 (board description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_043/resume_v1.tex",
+    "pdf": "resumes/job_043/resume_v1.pdf",
+    "upload_copy": "applications/job_043/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_043/review/review_notes.md",
+    "approved": {
+      "date": "2026-11-27",
+      "decision": "both"
+    }
+  },
+  "application": {
+    "portal": "Indeed Apply (smartapply.indeed.com)",
+    "resume_uploaded": "applications/job_043/Animesh_Murai_Resume.pdf",
+    "answers": {
+      "contact": "Name, email, phone prefilled from the user's Indeed account (match profile)",
+      "screening_questions": "None asked by employer",
+      "cover_letter": "None (optional)",
+      "job_alert": "Left off"
+    },
+    "consents": {
+      "indeed_terms_on_submit": "Agreed on submit with user's approval ('both')"
+    },
+    "filling_log": [
+      "2026-11-27: user signed in to Indeed; uploaded resume; reached review page with no employer questions.",
+      "2026-11-28: re-uploaded applications/job_043/Animesh_Murai_Resume.pdf via Resume > Edit, checked preview (IndiFrame summary) and job alert off, submitted. Confirmation page: 'Your application has been submitted'."
+    ],
+    "status": "SUBMITTED",
+    "submission_approval": {
+      "date": "2026-11-28",
+      "decision": "both",
+      "note": "User replied 'both' to 'Submit both applications, or IndiFrame only?'"
+    },
+    "submitted": {
+      "date": "2026-11-28",
+      "by": "Claude (Claude in Chrome, Indeed Smart Apply)",
+      "confirmation_screenshot": "applications/job_043/screenshots/confirmation.jpg"
+    }
+  },
+  "user_comment": null,
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=056e54db9b5bb04e",
+    "job_url_direct": null,
+    "date_posted": "2026-11-25",
+    "is_remote": false,
+    "salary": {
+      "min": 800000.0,
+      "max": 1200000.0,
+      "currency": "INR",
+      "interval": "yearly"
+    },
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": null,
+    "candidate_skills_mentioned": [
+      "JavaScript",
+      "SQL",
+      "Node.js",
+      "Express",
+      "Git"
+    ],
+    "company_url": null,
+    "search_term": "Software Development Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for this application only, 2026-11-27.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-exp-training-005",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}
