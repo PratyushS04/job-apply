@@ -1,0 +1,120 @@
+{
+  "id": "job_054",
+  "url": "https://in.indeed.com/viewjob?jk=76e0422cef81967f",
+  "source": "jobspy",
+  "created_at": "2026-11-29T02:42:05.825033+00:00",
+  "updated_at": "2026-11-29T12:53:33.699460+00:00",
+  "company": "GE Vernova",
+  "title": "Engineer - Platform NPI",
+  "location": "TS, India",
+  "job_type": "fulltime",
+  "description": "Apply a systems engineering mindset and approach to align cross-functional business and technical needs, delivering high-quality products.\n  \n  \nResponsible for design, development and validation of next-generation advancements across HMI platforms, AI platform, virtualization, networking, and python coding. Implement end-to-end CI/CD pipelines for applications to reduce manual configuration and deployment time. Develop automated testing frameworks that simulate complex networking.\n\n**Job Description**\n===================\n\n**Roles and Responsibilities**\n\n  \n  \n\n* 0-2 yrs of experience in evelopment and deployment \u2014 Responsible for driving and evaluating emerging technology/features in next gen platform and application.\n* Drive Requisition Readiness \u2014 Create customized product documentation for internal and external customers.\n* Develop Deployment Automation Software \u2014 Partner with Technical Leaders, System Architects, and Product Owners to design and build software automation solutions that enable consistent, high-quality product deployments with minimal human intervention.\n* Convert NPI Inputs into Automated Workflows \u2014 Translate product specifications and NPI outputs into structured, executable automation processes that eliminate manual steps and reduce deployment risk.\n\n* Develop & Maintain Standard Work \u2014 continuously improve standardized deployment documentation and automation for HMI and AI platform, networking, and cybersecurity products.\n  \n\n**Required Qualifications**\n\n* Bachelor/Master or above in Electronics Engineering/Computer engineering/software engineering/controls-instrumentation engineering Industrial Automation or equivalent, 0-2 yrs of experience.\n* Proficieny in Python\n* Strong interpersonal and leadership skills and ability to influence.\n* Strong oral and written communication skills\n* Effective problem identification and solving skills\n  \n\n**Desired Characteristics**\n\n* Strong oral and written communication skills. Ability to document, plan, market, and execute programs.\n\n**Additional Information**\n==========================\n\n**Relocation Assistance Provided:** Yes",
+  "requirements": {
+    "required_skills": [
+      "Bachelor's in electronics/computer/software engineering or equivalent",
+      "0-2 years of experience",
+      "Proficiency in Python",
+      "Strong interpersonal, oral and written communication",
+      "Problem identification and solving"
+    ],
+    "preferred_skills": [
+      "Deployment automation software",
+      "CI/CD pipelines",
+      "Automated test frameworks simulating networking",
+      "HMI and AI platforms, virtualization, networking, cybersecurity products",
+      "Product documentation"
+    ]
+  },
+  "match": {
+    "score": 55,
+    "reasoning": "Entry-level platform/deployment-automation engineer (Hyderabad, 0-2 yrs). Fits: experience range; Python; automation of a team process (Apps Script weekly report); security background (endpoint security reviews for Google, Splunk SIEM, log analysis across network events, VM labs with RDP/SSH) relevant to their cybersecurity products; strong writing. Gaps: no CI/CD pipeline, virtualization, networking or industrial HMI work; Python evidence is project-level (MediHelp team project, data libraries) rather than professional.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-29 (board description, Indeed)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_054/resume_v1.tex",
+    "pdf": "resumes/job_054/resume_v1.pdf",
+    "upload_copy": "applications/job_054/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_054/review/review_notes.md",
+    "generated": "2026-11-29",
+    "approved": {
+      "date": "2026-11-29",
+      "decision": "Approve both"
+    }
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "GE Vernova careers site (careers.gevernova.com)",
+    "filling_log": [
+      "2026-11-29: GE Vernova Workday apply (gevernova.wd5.myworkdayjobs.com, Apply Manually). Non-essential cookies declined. Step 1 is Create Account/Sign In; no account created. Waiting for the user to sign in or approve creating an account.",
+      {
+        "date": "2026-11-29",
+        "note": "User signed in to GE Vernova Workday. My Information filled (source Indeed; not a former GE employee; name; address split from application_answers home_address into line 1 '262B, Marthanda Nagar' and line 2 'New Hafeezpet'; Hyderabad, Telangana 500049; mobile +91 8308082999). My Experience: resume upload copy uploaded; Accenture (Client: Google) Security Managed Services Associate from 01/2026, current, description from the approved job_054 bullets; education SRCOEM, degree category 'Bachelor's' (no B.Tech option), field 'Computer Science' (closest option), GPA 7.57, 2021-2025; LinkedIn and GitHub URLs; Skills left empty (picker unreliable). Application Questions: work authorized Yes, visa No, former government employee No, family in government No, contact Email. Waiting for the user on: non-compete/non-solicitation, confidentiality agreement, profile-retention consent. Voluntary Disclosures and Review not reached."
+      },
+      {
+        "date": "2026-11-29",
+        "note": "User decided (chat): non-compete 'No', confidentiality statement 'Yes, I agree.', profile retention 'I do not consent'. Entered; all 8 questions verified; Save and Continue marked steps 1-3 completed. Voluntary Disclosures then showed Workday 'Something went wrong' (VPS error). After reload the session was signed out (Create Account/Sign In page). Saved draft should be in the user's account; waiting for the user to sign in again."
+      },
+      {
+        "date": "2026-11-29",
+        "note": "User signed in again. My Information and My Experience survived and were re-saved; Application Questions had reset and were re-entered with the same 8 answers (verified). Reached Voluntary Disclosures: required Gender (Female/Male/Non-Binary/Wish not to disclose) and required 'Yes, I have read and consent to the terms and conditions' checkbox (Paradox data collection, AI processing). Both left for the user's decision."
+      },
+      {
+        "date": "2026-11-29",
+        "note": "User decided (chat): Gender 'Male'; tick terms consent. Entered and verified. Reached Review page; all sections checked against the profile. Stopped before Submit."
+      }
+    ],
+    "consents": [
+      {
+        "item": "GE Vernova terms and conditions (Paradox data collection, AI processing, accuracy confirmation)",
+        "decision": "User: 'Male, tick terms' (2026-11-29)"
+      }
+    ],
+    "submitted": {
+      "date": "2026-11-29",
+      "by": "Claude (Claude in Chrome, GE Vernova Workday) on the user's 'Submit GE'",
+      "confirmation_screenshot": "applications/job_054/screenshots/confirmation.jpg",
+      "confirmation": "Application Submitted. Nice! You have successfully applied for this position, and may be contacted by a member of our team regarding this or other opportunities at GE Vernova."
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-11-29 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "indeed",
+    "board_url": "https://in.indeed.com/viewjob?jk=76e0422cef81967f",
+    "job_url_direct": "https://careers.gevernova.com/engineer-platform-npi/job/R5059887",
+    "date_posted": "2026-11-27",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": null,
+    "required_experience_years_estimate": 0,
+    "candidate_skills_mentioned": [
+      "Python"
+    ],
+    "company_url": "https://in.indeed.com/cmp/GE-Vernova-1",
+    "search_term": "Software Development Engineer",
+    "search_location": "Hyderabad",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for this application only (user: 'Approve both', 2026-11-29).",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007",
+      "am-exp-training-005"
+    ]
+  }
+}

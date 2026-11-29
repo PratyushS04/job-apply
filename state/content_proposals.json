@@ -138,6 +138,18 @@
           "date": "2026-11-28",
           "artifact": "resumes/job_050/resume_v1.pdf",
           "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_053",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_053/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_054",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_054/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -282,6 +294,18 @@
           "date": "2026-11-28",
           "artifact": "resumes/job_050/resume_v1.pdf",
           "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_053",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_053/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_054",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_054/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -430,6 +454,18 @@
           "date": "2026-11-28",
           "artifact": "resumes/job_050/resume_v1.pdf",
           "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_053",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_053/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_054",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_054/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -606,6 +642,12 @@
           "date": "2026-11-28",
           "artifact": "resumes/job_050/resume_v1.pdf",
           "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_054",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_054/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -750,6 +792,18 @@
           "date": "2026-11-28",
           "artifact": "resumes/job_050/resume_v1.pdf",
           "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_053",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_053/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_054",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_054/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -894,6 +948,18 @@
           "date": "2026-11-28",
           "artifact": "resumes/job_050/resume_v1.pdf",
           "decision": "User reviewed the Google, NTT DATA and Meesho resumes (told approval covers these pending lines for these three applications only) and replied 'proceed'. Application-only approval."
+        },
+        {
+          "job_id": "job_053",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_053/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_054",
+          "date": "2026-11-29",
+          "artifact": "resumes/job_054/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
         }
       ]
     },

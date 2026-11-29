@@ -1,0 +1,125 @@
+{
+  "id": "job_053",
+  "url": "https://www.naukri.com/job-listings-software-development-engineer-ai-teknuova-bengaluru-1-to-5-years-281126011118",
+  "source": "jobspy",
+  "created_at": "2026-11-29T02:42:05.794148+00:00",
+  "updated_at": "2026-11-29T12:57:12.754689+00:00",
+  "company": "Teknuova",
+  "title": "Software Development Engineer : AI",
+  "location": "Bengaluru, India",
+  "job_type": "fulltime",
+  "description": "As an SDE, you'll build full-stack features for this platform, from APIs and document-processing services to the React or Angular application users work in every day. You'll learn production AI engineering hands-on and grow fast.\n\n**Why you'll love this:**\n\n* Hard problems, not CRUD work. Scanned drawings, complex Excel tables, decades of mixed formats and languages. Getting AI answers accurate enough that engineers trust them is a real engineering challenge.\n* Frontier tech, greenfield build. The latest LLMs, agentic workflows, MCP and knowledge graphs, built from the ground up on a brand-new project. No legacy maintenance.\n* Room for experiments. Try a new model, chunking strategy or retrieval technique. If it wins the benchmark, it ships.\n* Learn from the best. Work alongside experienced leads and architects building enterprise AI at scale and learn more in a year than most roles teach in three.\n* Real impact. What you build becomes the everyday knowledge tool for a global enterprise. We are an AI-native organization. AI isn't only what we build; it's how we build.\n\n**Key Responsibilities:**\n\n* Build full-stack features: Develop backend APIs and services and frontend components, from requirement through to production.\n* Contribute to AI capabilities: Implement parts of the document ingestion, extraction and retrieval pipelines, and integrate LLM APIs into product features.\n* Experiment & share: Try new AI tools and approaches in proofs of concept and share what you learn in team tech talks.\n* Code AI-native: Use AI coding assistants and agents productively. Understand, test and take ownership of every line you commit.\n* Write quality code: Write clean, tested code, take part in code reviews, and fix bugs quickly.\n* Learn & collaborate: Work in Agile sprints with the Tech Lead, peers and UI/UX, and keep growing your AI and cloud skills.\n\n**Skills and Competencies:**\n\n**Must have**\n\n* Full-stack development: backend in Python (FastAPI / Django / Flask) OR Node.js with TypeScript (Express / NestJS), including building REST APIs, plus frontend in React.js OR Angular with TypeScript. 1+ years of professional experience.\n* AI-native coding: uses AI coding assistants and agents (GitHub Copilot, Claude Code, Cursor or similar) as part of daily work. Can review, debug and test AI-generated code rather than accepting it blindly.\n\n**Core full-stack fundamentals:**\n\n* Programming: OOP concepts, data structures and algorithms, async programming, clean and readable code\n* Web & APIs: HTTP and REST, JSON, authentication basics (sessions, JWT, OAuth), consuming and building APIs\n* Frontend: HTML5, CSS3 (responsive layouts), JavaScript / TypeScript (ES6+), component-based UI, state management, forms and validation\n* Data: relational data modelling, SQL (joins, indexes, aggregations) - Engineering practice: Git, debugging, writing unit tests\n\n**Should have**\n\n* LLM integration: calling LLM APIs (Azure OpenAI, Gemini, Claude or similar); basics of prompt engineering\n* RAG basics: embeddings, chunking and vector search concepts\n* Document parsing: working with PDF, DOCX or XLSX files programmatically\n* Databases: PostgreSQL OR SQL Server\n* Cloud & DevOps basics: Azure OR AWS OR GCP; Docker; CI/CD pipelines\n\n**Good to have**\n\n* AI-native coding: uses AI coding assistants and agents (GitHub Copilot, Claude Code, Cursor or similar) as part of daily work. Can review, debug and test AI-generated code rather than accepting it blindly.\n* LangChain OR LlamaIndex\n* A vector database (pgvector, Azure AI Search, Pinecone or similar)\n* OCR tools\n* Personal or open-source AI projects, hackathons, GitHub portfolio\n* Certifications: Azure / AWS Fundamentals or Developer",
+  "requirements": {
+    "required_skills": [
+      "Full-stack: Python (FastAPI/Django/Flask) or Node.js + TypeScript (Express/NestJS) REST APIs, plus React or Angular with TypeScript",
+      "1+ years of professional experience",
+      "Daily use of AI coding assistants (Copilot, Claude Code, Cursor) with review/testing of generated code",
+      "OOP, data structures and algorithms, async programming",
+      "HTTP/REST, JSON, auth basics (sessions, JWT, OAuth)",
+      "HTML5, CSS3, JavaScript/TypeScript, component-based UI",
+      "Relational modelling and SQL; Git, debugging, unit tests"
+    ],
+    "preferred_skills": [
+      "LLM API integration, prompt engineering",
+      "RAG: embeddings, chunking, vector search",
+      "Document parsing (PDF/DOCX/XLSX)",
+      "PostgreSQL or SQL Server",
+      "Azure/AWS/GCP, Docker, CI/CD",
+      "LangChain or LlamaIndex",
+      "Vector DB",
+      "OCR tools",
+      "Personal AI projects, GitHub portfolio",
+      "Azure/AWS fundamentals certifications"
+    ]
+  },
+  "match": {
+    "score": 62,
+    "reasoning": "AI full-stack SDE (Bengaluru, 1-5 yrs). Fits: Claude Code as daily AI coding assistant plus two Anthropic Claude certifications; Node.js/Express REST prototype backend with OAuth 2.0; Python; LangChain + Llama 2 and PaddleOCR (OCR and LLM summarization, close to their document-extraction work); SQL/DBMS; DSA; HTML/CSS/JS; Git. Gaps: no React/Angular or confirmed TypeScript; no RAG/vector DB, Docker or CI/CD; ~11 months full-time and in a security role rather than as a developer.",
+    "deal_breaker": null,
+    "analyzed": "2026-11-29 (board description, Naukri)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_053/resume_v1.tex",
+    "pdf": "resumes/job_053/resume_v1.pdf",
+    "upload_copy": "applications/job_053/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_053/review/review_notes.md",
+    "generated": "2026-11-29",
+    "approved": {
+      "date": "2026-11-29",
+      "decision": "Approve both"
+    }
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Naukri (apply on Naukri or company site)",
+    "filling_log": [
+      "2026-11-29: Opened the Naukri posting in Claude in Chrome; Naukri showed a 'check the box to let us know you're human' check. Not completed (CAPTCHA is the user's). Waiting for the user to clear it and be signed in to Naukri.",
+      {
+        "date": "2026-11-29",
+        "note": "User cleared the Naukri human check. Job page shows Naukri's own 'Apply' button (applies with the Naukri profile, likely in one click), so it was not clicked: that would submit. Waiting for the user's yes and on which resume Naukri holds."
+      },
+      {
+        "date": "2026-11-29",
+        "note": "User: 'Apply to Teknuova'. Clicked Naukri Apply; Naukri's chatbot asked to upload a resume (profile has none). Two programmatic uploads of applications/job_053/Animesh_Murai_Resume.pdf failed ('File upload was unsuccessful'). Not yet applied. Asked the user to upload it via the chatbot's Upload Resume button."
+      },
+      {
+        "date": "2026-11-29",
+        "note": "User uploaded applications/job_053/Animesh_Murai_Resume.pdf in Naukri's apply chat (also saved to the Naukri profile); Naukri completed the apply and showed the Apply Confirmation page."
+      }
+    ],
+    "submitted": {
+      "date": "2026-11-29",
+      "by": "Naukri apply on the user's 'Apply to Teknuova' (Claude clicked Apply; the user uploaded the resume in Naukri's chat, which completed it)",
+      "confirmation_screenshot": "applications/job_053/screenshots/confirmation.jpg",
+      "confirmation": "Applied to \"Software Development Engineer : AI\" (Naukri Apply Confirmation page, multiApplyResp 200)."
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-11-29 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "naukri",
+    "board_url": "https://www.naukri.com/job-listings-software-development-engineer-ai-teknuova-bengaluru-1-to-5-years-281126011118",
+    "job_url_direct": null,
+    "date_posted": "2026-11-28",
+    "is_remote": false,
+    "salary": null,
+    "job_level": null,
+    "experience_range": "1-5 Yrs",
+    "required_experience_years_estimate": 1,
+    "candidate_skills_mentioned": [
+      "Python",
+      "JavaScript",
+      "SQL",
+      "Node.js",
+      "Express",
+      "REST APIs",
+      "LangChain",
+      "Data structures and algorithms",
+      "Git",
+      "Claude Code"
+    ],
+    "company_url": "https://www.naukri.com/teknuova-jobs-careers-123955401",
+    "search_term": "Software Development Engineer",
+    "search_location": "Bengaluru",
+    "description_source": "job board listing via JobSpy; verify against the live posting"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for this application only (user: 'Approve both', 2026-11-29).",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}
