@@ -1,0 +1,109 @@
+{
+  "id": "job_056",
+  "url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
+  "source": "chat",
+  "created_at": "2026-11-30T06:02:03.848698+00:00",
+  "updated_at": "2026-11-30T06:06:57.247861+00:00",
+  "company": "Hevo Data",
+  "title": "SDE I",
+  "location": "Bangalore, India (on-site)",
+  "job_type": "fulltime",
+  "description": "What you'll own as SDE I at Hevo:\n- Implement SaaS connectors for assigned applications, learning application specific nuances like basic auth and data extraction.\n- Assist in building simple REST API components, focusing on clean implementation and testing.\n- Debug and optimize code for data pipeline efficiency under mentorship.\n- Contribute to feature breakdown, coding, and documentation for smaller tasks.\n- Apply logical thinking to solve integration issues and improve component quality.\n\nWhat you'll bring to the table:\n- Basic object-oriented programming skills and familiarity with design principles.\n- Exposure to data pipelines or APIs; eagerness to learn concurrency and performance basics.\n- Foundational knowledge of REST APIs (e.g., making calls, handling JSON) - no deep expertise needed.\n- Proficiency in Java/TypeScript/Python, good problem-solving with data structures and algorithms.\n- Strong analytical and logical thinking for real-world challenges.\n\nCandidate Persona:\n- 0-1 years in software development, ideally with internships in integrations or data tools.\n- B Tech in Computer Science or equivalent from a reputed college.\n\nOn-site, full time, Bangalore, India.",
+  "requirements": {
+    "required_skills": [
+      "0-1 years in software development",
+      "B.Tech in Computer Science or equivalent",
+      "Java, TypeScript or Python proficiency",
+      "Data structures and algorithms",
+      "OOP and design principles",
+      "Foundational REST APIs (calls, JSON)",
+      "Exposure to data pipelines or APIs"
+    ],
+    "preferred_skills": [
+      "Internships in integrations or data tools",
+      "Concurrency and performance basics",
+      "SaaS connectors, auth, data extraction"
+    ],
+    "experience_years": "0-1",
+    "education": "B.Tech CS or equivalent"
+  },
+  "match": {
+    "score": 70,
+    "reasoning": "Entry SDE building SaaS connectors and REST components (Bangalore, on-site, 0-1 yrs). Fits: experience band (~11 months); B.Tech CSE (AI & ML); Python and Java; DSA (300 LeetCode); SpendWise Gmail API integration with Google Sign-In OAuth 2.0, rate-limit-aware parallel requests, retries with backoff and incremental sync, which is connector-style data extraction; Node.js/Express REST backend with Google Cloud Pub/Sub; bank-alert parsing into structured transactions; Apps Script automation at work; Bangalore relocation confirmed. Gaps: no professional developer role or internship in data tools; no TypeScript confirmed; no data-pipeline framework or concurrency work beyond the sync pipeline.",
+    "relevant_experience": [
+      "Accenture (Client: Google) Apps Script automation"
+    ],
+    "relevant_projects": [
+      "SpendWise",
+      "MediHelp"
+    ],
+    "skill_gaps": [
+      "professional integration work",
+      "TypeScript",
+      "data pipeline frameworks"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-11-30 (Hevo Lever posting)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_056/resume_v1.tex",
+    "pdf": "resumes/job_056/resume_v1.pdf",
+    "upload_copy": "applications/job_056/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_056/review/review_notes.md",
+    "generated": "2026-11-30",
+    "approved": {
+      "date": "2026-11-30",
+      "decision": "yes submit approve"
+    },
+    "status": "READY"
+  },
+  "application": {
+    "status": "SUBMITTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Hevo Data Lever (jobs.lever.co/hevodata)",
+    "apply_url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a/apply",
+    "filling_log": [
+      {
+        "date": "2026-11-30",
+        "note": "Lever form (no account). Resume upload copy attached (Success). Filled: Animesh Murai, asmurai27@gmail.com, +91 8308082999, location Hyderabad, Telangana, IND, current company Accenture, LinkedIn URL, current CTC 4.5 LPA, expected CTC 9 LPA (saved answers), notice 'Approximately 1 month (30 days)'. LinkedIn 'Apply with LinkedIn' not used. No consent boxes. Waiting for the user on: 5-day work from office at HSR Layout, Bangalore (required). Not submitted."
+      },
+      {
+        "date": "2026-11-30",
+        "note": "User replied 'yes submit approve': answered 'Yes' to 5-day work from office at HSR Layout, BLR, and clicked Submit application. Lever showed 'Application submitted!' (/thanks)."
+      }
+    ],
+    "submitted": {
+      "date": "2026-11-30",
+      "by": "Claude (Claude in Chrome, Hevo Data Lever form) on the user's 'yes submit approve'",
+      "confirmation_screenshot": "applications/job_056/screenshots/confirmation.jpg",
+      "confirmation": "Application submitted! (jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a/thanks)"
+    }
+  },
+  "user_comment": "User 2026-11-30: 'check my browser tab and apply at that job as well' (Indeed match email 'SDE I @ Hevo Data' open in Chrome). Hevo Associate SDE Pune (job_036) was submitted 2026-11-26; this is a different role.",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "Indeed match email (open in the user's Chrome)",
+    "board": "lever",
+    "board_url": "https://jobs.lever.co/hevodata/6cbbe304-e065-4711-bf3e-756795d2bc2a",
+    "experience_range": "0-1 Yrs",
+    "related_application": "job_036 Hevo Associate SDE- Pune, submitted 2026-11-26"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-11-30: user approved the resume and its pending lines for this job.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}

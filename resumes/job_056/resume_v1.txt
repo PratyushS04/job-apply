@@ -1,0 +1,51 @@
+Animesh Murai
+Hyderabad, India | +91-8308082999 | asmurai27@gmail.com | LinkedIn | GitHub | LeetCode
+Summary
+Engineer with a B.Tech in Computer Science (AI & ML) who writes Python, Java, JavaScript, and SQL, with
+strong data structures and algorithms (300 LeetCode problems solved). Built a Gmail API integration with OAuth
+2.0 sign-in, rate-limit-aware requests, retries with backoﬀ, and incremental sync, plus a prototype REST backend in
+Node.js and Express with Google Cloud Pub/Sub. Works with Google’s security team through Accenture, reviewing
+generative AI tools and automating the team’s weekly reporting in JavaScript.
+Experience
+Security Managed Services Associate
+Jan 2026 – Present
+Accenture | Client: Google (vendor, external workforce)
+Hyderabad, India
+• Built a JavaScript automation in Google Apps Script that generates the team’s end-of-week report,
+replacing a manual step and saving about 20 minutes every week.
+• Review endpoint security for third-party generative AI tools and other software components for Google’s
+security team, handling about 1,000 security tickets individually since March 2026.
+• Created a page on the team’s internal site in JavaScript, showcasing major team milestones.
+Projects
+SpendWise – personal ﬁnance app (solo) | Gmail API, OAuth 2.0, Node.js, Express, REST APIs
+Jul 2026
+• Integrated Google Sign-In (OAuth 2.0) for Gmail API access, with a sync pipeline that adjusts request
+parallelism to rate limits, retries with backoﬀ, and syncs incrementally.
+• Built a bank-alert parser (UPI, NEFT, IMPS, card) with merchant scoring, duplicate detection, and
+auto-categorization that learns from user corrections; stored data locally with SwiftData and Room.
+• Built a prototype push-sync backend in Node.js and Express (Gmail Watch →Google Cloud Pub/Sub →
+silent push notiﬁcation) that veriﬁes Google ID tokens before registering devices.
+• Built a privacy-ﬁrst expense tracker with native iPhone, Apple Watch, and Android apps that turns Gmail
+bank-alert emails into categorized transactions on-device; built v1 in about two weeks, in daily use since.
+MediHelp (team project) | Python, PaddleOCR, Llama 2, LangChain, web scraping
+2024
+• Web app that reads a photo of a medicine and extracts its name, ingredients, and strength with PaddleOCR.
+• Explains what the medicine does by scraping Drugs.com and summarizing the result with Llama 2 through
+LangChain, and suggests homeopathic alternatives.
+Certifications & Achievements
+Claude Certiﬁed Architect – Foundations (CCA-F) – Anthropic
+Jul 2026 – Jul 2027
+Claude Certiﬁed Developer – Foundations (CCDV-F) – Anthropic
+Nov 2026 – Nov 2027
+Solved 300 problems on LeetCode, including about 50 database (SQL) problems
+Technical Skills
+Languages: Python, Java, JavaScript, SQL, C++, HTML, CSS, Kotlin, Swift
+APIs / Integration: REST APIs, JSON, OAuth 2.0, Gmail API, Google Cloud Pub/Sub, Node.js, Express
+Data: SQL, MySQL, DBMS, Pandas, NumPy, SwiftData, Room
+AI / ML: LangChain, Llama 2, PaddleOCR, scikit-learn
+Tools: Git, Claude Code (AI coding assistant), Google Apps Script
+Education
+B. Tech. in Computer Science Engineering (specialization in AI & ML)
+Dec 2021 – May 2025
+Shri Ramdeobaba College of Engineering and Management | CGPA: 7.57
+Nagpur, Maharashtra
