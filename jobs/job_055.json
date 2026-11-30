@@ -1,0 +1,119 @@
+{
+  "id": "job_055",
+  "url": "https://www.linkedin.com/jobs/view/4448747440",
+  "source": "jobspy",
+  "created_at": "2026-11-30T05:43:10.898267+00:00",
+  "updated_at": "2026-11-30T05:50:45.931508+00:00",
+  "company": "Schr\u00f6dinger",
+  "title": "Software Developer - Python, Hyderabad",
+  "location": "Hyderabad, Telangana, India",
+  "job_type": "fulltime",
+  "description": "Schr\u00f6dinger is seeking a Python Developer to join us in our mission to improve human health and quality of life through the development, distribution, and application of advanced computational methods!\n\nSchr\u00f6dinger is on the cutting edge of computational drug discovery and materials science. Our platform is used by researchers and companies around the world and drives our own internal drug discovery projects.\n\nAs a member of our Python Development team, you'll play a key role in writing and maintaining GUI, workflow, and application code across a broad range of scientific products.\n\nWho Will Love This Job\n- A Python programmer who's passionate about building well-designed, well-tested, user-oriented software\n- A problem solver who enjoys translating complex scientific requirements into intuitive, performant software solutions\n- An excellent communicator who loves collaborating in a diverse, interdisciplinary team environment\n\nWhat You'll Do\n- Write clear, highly-organized, maintainable Python code\n- Adopt good software engineering practices and methodologies\n- Design and build complex software with multiple interacting components\n- Utilize the latest tools and practices to produce high-quality, clean code\n\nWhat You Should Have\n- 2 to 4 years of software development experience. While Python experience is preferred, we welcome engineers with strong backgrounds in C++, Java, JavaScript/React, or other development technologies who have basic exposure to Python and are eager to transition into a Python-focused role.\n- Strong foundational knowledge of data structures, algorithms, and complex problem-solving.\n- B.E. / B.Tech in Computer Science, Software Engineering, Mathematics, Physics, Chemistry, or any other stream.\n- Experience in GUI development and/or large, complex codebases preferred, but not required\n\nSeniority level: Associate. Employment type: Full-time.\n",
+  "requirements": {
+    "required_skills": [
+      "2 to 4 years of software development experience (Python preferred; strong C++, Java or JavaScript/React backgrounds with basic Python exposure welcome)",
+      "Strong foundations in data structures, algorithms and complex problem-solving",
+      "B.E./B.Tech in CS, software engineering, maths, physics, chemistry or any stream",
+      "Clear, organized, maintainable, well-tested Python code"
+    ],
+    "preferred_skills": [
+      "GUI development",
+      "Experience with large, complex codebases",
+      "Interdisciplinary collaboration and communication"
+    ],
+    "experience_years": "2-4",
+    "education": "B.E./B.Tech, any stream"
+  },
+  "match": {
+    "score": 56,
+    "reasoning": "Python developer for GUI, workflow and application code in scientific software (Hyderabad, Associate level). Fits: Python (MediHelp team project, Pandas/NumPy/scikit-learn) plus Java, C++ and JavaScript, which the posting explicitly accepts as a route in; strong DSA (300 LeetCode problems); B.Tech CSE (AI & ML); GUI work in SpendWise (native iPhone, Apple Watch and Android apps) and a JavaScript page on the team's internal site; Claude Code day to day. Gaps: asks for 2-4 years and candidate has ~11 months full-time, in a security role rather than as a developer; Python is project-level, not professional; no large-codebase or desktop GUI toolkit experience.",
+    "relevant_experience": [
+      "Accenture (Client: Google) automation and internal page in JavaScript"
+    ],
+    "relevant_projects": [
+      "SpendWise",
+      "MediHelp"
+    ],
+    "skill_gaps": [
+      "2+ years experience",
+      "professional Python",
+      "large complex codebases",
+      "desktop GUI toolkits (e.g. Qt)"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-11-30 (LinkedIn posting). Below the 2-year rule; user chose to apply anyway."
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_055/resume_v1.tex",
+    "pdf": "resumes/job_055/resume_v1.pdf",
+    "upload_copy": "applications/job_055/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_055/review/review_notes.md",
+    "generated": "2026-11-30",
+    "approved": {
+      "date": "2026-11-30",
+      "decision": "Approve, rate 4"
+    },
+    "status": "READY"
+  },
+  "application": {
+    "status": "SUBMITTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Schr\u00f6dinger Greenhouse (job-boards.greenhouse.io/schrdinger/jobs/7820024003), via LinkedIn 'Apply on company website'",
+    "filling_log": [
+      {
+        "date": "2026-11-30",
+        "note": "Greenhouse form (no account needed). Filled: Animesh Murai, asmurai27@gmail.com, India +91 8308082999, resume upload copy attached, no cover letter. Years in software development '0 to 1' (about 11 months at Accenture); languages used professionally 'JavaScript/ TypeScript' only (Apps Script at Accenture; Python, Java, C++ are project/academic); highest qualification 'Undergraduate degree in Computer Science Engineering (B.E./ B.Tech)'; found via LinkedIn; notice period Yes, 30 days (saved answer ~1 month); authorized to work Yes (Indian citizen); prior non-compete/non-solicit agreements No (as answered for Amazon and GE). Waiting for the user on: DSA/problem-solving self-rating 1-5 (required) and the Applicant Privacy Policy acknowledgement (consent). Not submitted."
+      },
+      {
+        "date": "2026-11-30",
+        "note": "User approved resume ('Approve, rate 4'). DSA/problem-solving self-rating set to 4 (user's answer). Privacy acknowledgement still waiting for the user's yes."
+      },
+      {
+        "date": "2026-11-30",
+        "note": "On the user's 'Yes, submit': selected Yes on the Applicant Privacy Policy acknowledgement and clicked Submit application. No reCAPTCHA challenge appeared. Greenhouse confirmation page shown."
+      }
+    ],
+    "consents": [
+      {
+        "date": "2026-11-30",
+        "consent": "Applicant Privacy Policy acknowledgement (Yes)",
+        "user_decision": "Yes, submit"
+      }
+    ],
+    "submitted": {
+      "date": "2026-11-30",
+      "by": "Claude (Claude in Chrome, Schr\u00f6dinger Greenhouse form) on the user's 'Yes, submit'",
+      "confirmation_screenshot": "applications/job_055/screenshots/confirmation.jpg",
+      "confirmation": "Thank you for applying. Your application has been received. (job-boards.greenhouse.io/schrdinger/jobs/7820024003/confirmation)"
+    }
+  },
+  "user_comment": "User 2026-11-30: 'apply at schrodinger' after I skipped it for asking 2-4 years (user overrides the 2-year limit for this job).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "jobspy",
+    "board": "linkedin",
+    "board_url": "https://www.linkedin.com/jobs/view/4448747440",
+    "date_posted": "2026-11-29",
+    "experience_range": "2-4 Yrs",
+    "digest": "2026-11-30 #9",
+    "description_source": "LinkedIn public job page, read 2026-11-30"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-11-30: user approved the resume and its pending lines for this job.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}

@@ -150,6 +150,12 @@
           "date": "2026-11-29",
           "artifact": "resumes/job_054/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_055",
+          "date": "2026-11-30",
+          "artifact": "resumes/job_055/resume_v1.pdf",
+          "decision": "User reviewed the job_055 resume (told it uses these pending lines plus the new SpendWise interfaces bullet) and replied 'Approve, rate 4'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -306,6 +312,12 @@
           "date": "2026-11-29",
           "artifact": "resumes/job_054/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_055",
+          "date": "2026-11-30",
+          "artifact": "resumes/job_055/resume_v1.pdf",
+          "decision": "User reviewed the job_055 resume (told it uses these pending lines plus the new SpendWise interfaces bullet) and replied 'Approve, rate 4'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -466,6 +478,12 @@
           "date": "2026-11-29",
           "artifact": "resumes/job_054/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_055",
+          "date": "2026-11-30",
+          "artifact": "resumes/job_055/resume_v1.pdf",
+          "decision": "User reviewed the job_055 resume (told it uses these pending lines plus the new SpendWise interfaces bullet) and replied 'Approve, rate 4'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -804,6 +822,12 @@
           "date": "2026-11-29",
           "artifact": "resumes/job_054/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_055",
+          "date": "2026-11-30",
+          "artifact": "resumes/job_055/resume_v1.pdf",
+          "decision": "User reviewed the job_055 resume (told it uses these pending lines plus the new SpendWise interfaces bullet) and replied 'Approve, rate 4'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -960,6 +984,12 @@
           "date": "2026-11-29",
           "artifact": "resumes/job_054/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_055",
+          "date": "2026-11-30",
+          "artifact": "resumes/job_055/resume_v1.pdf",
+          "decision": "User reviewed the job_055 resume (told it uses these pending lines plus the new SpendWise interfaces bullet) and replied 'Approve, rate 4'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
