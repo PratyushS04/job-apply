@@ -1,0 +1,113 @@
+{
+  "id": "job_057",
+  "url": "https://www.linkedin.com/jobs/view/4496357886",
+  "source": "daily_digest",
+  "created_at": "2026-12-01T02:41:41.803187+00:00",
+  "updated_at": "2026-12-01T10:05:14.852519+00:00",
+  "company": "Postman",
+  "title": "Software Engineer, Workspaces",
+  "location": "Bengaluru, India (office 3 days/week, moving to 5)",
+  "job_type": "fulltime",
+  "description": "**Who Are We?**\nPostman is the world\u2019s leading API platform, used by more than 45 million+ developers and 500,000 organizations, including 98% of the Fortune 500. Postman is helping developers and professionals across the globe build the API-first world by simplifying each step of the API lifecycle and streamlining collaboration\u2014enabling users to create better APIs, faster.\n  \n  \nThe company is headquartered in San Francisco and has offices in Boston, New York, Austin, Tokyo, London, and Bangalore - where Postman was founded. Postman is privately held, with funding from Battery Ventures, BOND, Coatue, CRV, Insight Partners, and Nexus Venture Partners. Learn more at postman.com or connect with Postman on X via @getpostman.\n  \n  \nP.S: We highly recommend reading The \"API-First World\" graphic novel to understand the bigger picture and our vision at Postman.\n  \n  \n**About The Team**\nWorkspaces is where teams organise, share and collaborate on their API work in Postman, and we are making it work for AI agents as well as people. We own how workspaces are created, shared and kept consistent, and how fast they load.\n  \n  \nSoftware Engineer, Workspaces\n  \n  \nYou will build and ship features and fixes across the Workspaces services and the Postman app, with design guidance from senior engineers.\n  \n  \n**What You Will Do**\n\n* Deliver well-scoped features and bug fixes end to end: code, tests, rollout behind a feature flag, and follow-up.\n* Contribute to the CLI and API surfaces that agents and automation rely on.\n* Help improve workspace load time and reliability, using traces and metrics to find the slow parts.\n* Write design notes for small changes and give thoughtful code reviews.\n* Join the weekly on-call rotation once you have ramped, with a senior engineer as backup.\n* Work with product, design and other teams who build on Workspaces.\n\n**What We Are Looking For**\n\n* 2+ years building production software.\n* Solid JavaScript or TypeScript, ideally Node.js, and experience with REST APIs and relational databases.\n* Good habits around testing, debugging and reading unfamiliar code.\n* Curiosity about how systems fail, and care for the people who depend on yours.\n* Clear written communication.\n\n**Nice to have**\n\n* Experience with queues, workflow engines or event streams.\n* AWS or Kubernetes.\n* Electron or React front-end experience.\n* Building developer tools, CLIs or MCP servers.\n\n**What Else?**\nIn addition to Postman's pay-on-performance philosophy, and a flexible schedule working with a fun, collaborative team, Postman offers a comprehensive set of benefits, including full medical coverage, flexible PTO, wellness reimbursement, and a monthly lunch stipend. Along with that, our wellness programs will help you stay in the best of your physical and mental health. Our frequent and fascinating team-building events will keep you connected, while our donation-matching program can support the causes you care about. We\u2019re building a long-term company with an inclusive culture where everyone can be the best version of themselves.\n  \n  \nAt Postman we value in person collaboration. We are in office 5 days a week for all roles based out of our hubs in San Francisco Bay Area, Boston, Austin, New York City, Tokyo and London. For roles based in Bangalore, employees currently work in the office three days a week and will transition to five days per week by the end of the year. We were thoughtful in our approach which is based on collaboration and grounded in feedback from our workforce, leadership team, and peers. The benefits of our in office model will be shared knowledge, brainstorming sessions, communication, and building trust in-person that cannot be replicated via zoom.\n  \n  \n**Our Values**\nAt Postman, we create with the same curiosity that we see in our users. We value transparency and honest communication about not only successes, but also failures. In our work, we focus on specific goals that add up to a larger vision. Our inclusive work culture ensures that everyone is valued equally as important pieces of our final product. We are dedicated to delivering the best products we can.\n  \n  \n**Equal Opportunity**\nPostman is an Equal Employment Opportunity and Affirmative Action Employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender perception or identity, national origin, age, marital status, protected veteran status, or disability status. Headhunters and recruitment agencies may not submit resumes/CVs through this website or directly to managers. Postman does not accept unsolicited headhunter and agency resumes. Postman will not pay fees to any third-party agency or company that does not have a signed agreement with Postman.",
+  "requirements": {
+    "required_skills": [
+      "2+ years building production software",
+      "Solid JavaScript or TypeScript, ideally Node.js",
+      "REST APIs and relational databases",
+      "Testing, debugging, reading unfamiliar code",
+      "Clear written communication"
+    ],
+    "preferred_skills": [
+      "Queues, workflow engines or event streams",
+      "AWS or Kubernetes",
+      "Electron or React front end",
+      "Developer tools, CLIs or MCP servers"
+    ],
+    "experience_years": "2+"
+  },
+  "match": {
+    "score": 57,
+    "reasoning": "Entry-level SWE on Postman Workspaces (Bengaluru; LinkedIn level 'entry level'; posting asks 2+ years). Fits: JavaScript at work (Apps Script weekly-report automation, internal team page); Node.js and Express prototype REST backend that verifies Google ID tokens; event stream work (Gmail Watch -> Google Cloud Pub/Sub -> push), which matches their queues/event-streams nice-to-have; SQL and DBMS; debugging and DSA (300 LeetCode); daily Claude Code use and two Anthropic certifications, relevant to their agent/MCP direction; strong written communication. Gaps: ~11 months full-time against 2+ years asked, and in a security role, not production software; no TypeScript confirmed; no AWS, Kubernetes, React or Electron; no production on-call.",
+    "relevant_experience": [
+      "Accenture (Client: Google) JavaScript automation and internal page"
+    ],
+    "relevant_projects": [
+      "SpendWise"
+    ],
+    "skill_gaps": [
+      "2+ years production software",
+      "TypeScript",
+      "AWS/Kubernetes",
+      "React/Electron"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-01 (LinkedIn description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_057/resume_v1.tex",
+    "pdf": "resumes/job_057/resume_v1.pdf",
+    "upload_copy": "applications/job_057/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_057/review/review_notes.md",
+    "generated": "2026-12-01",
+    "approved": {
+      "date": "2026-12-01",
+      "by": "user",
+      "note": "'approved'"
+    }
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "LinkedIn Easy Apply (6 pages)",
+    "apply_url": "https://www.linkedin.com/jobs/view/4496357886 (LinkedIn Easy Apply; posting says ATS Workday)",
+    "filling_log": [
+      {
+        "date": "2026-12-01",
+        "note": "Easy Apply pages 1-3 filled: contact (Hyderabad, +91 8308082999, India), tailored resume uploaded to LinkedIn as Animesh_Murai_Resume.pdf, work experience edited to the resume's title 'Security Managed Services Associate', company 'Accenture (Client: Google)', city Hyderabad, description = the three resume bullets (LinkedIn profile had 'Associate Software Engineer'). Page 4 (education) requires a degree level for all three LinkedIn education entries; only the B.Tech is in candidate/education.json, so stopped to ask. Dialog was then closed by an accidental navigation; must be redone (LinkedIn may keep a draft)."
+      },
+      {
+        "date": "2026-12-01",
+        "note": "Redone after user approval ('approved', 'b'). Pages 1-4 filled again: contact (Hyderabad, +91 8308082999, India); tailored resume uploaded as Animesh_Murai_Resume.pdf; work experience set to 'Security Managed Services Associate', 'Accenture (Client: Google)', Hyderabad, three resume bullets; education: SRCOEM degree level 'Bachelor' (field of study left blank because LinkedIn's list has no exact match for the education.json field), GH Raisoni and Kendriya Vidyalaya removed from this application only (user chose 'b'). Page 5: work authorization Yes, sponsorship No (Indian citizen, application_answers.json). Waiting on the user for: 5-days-in-office RTO answer and 'Do you know anyone at Postman?'. Page 6 (review) not yet seen; not submitted."
+      },
+      {
+        "date": "2026-12-01",
+        "note": "User answered RTO 5 days 'yes' and knows anyone at Postman 'no'. Page 5 complete; page 6 review checked (contact, tailored resume, work entry, SRCOEM Bachelor only, 4 answers). 'Follow Postman' unticked. Stopped before 'Submit application'."
+      },
+      {
+        "date": "2026-12-01",
+        "note": "User replied 'submit'. Clicked 'Submit application'; LinkedIn confirmed 'Your application was sent to Postman!'. Dismissed the profile-update prompt (Not now)."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-01",
+      "by": "Claude (Claude in Chrome, LinkedIn Easy Apply) on the user's 'submit'",
+      "confirmation": "Your application was sent to Postman! (linkedin.com/jobs/view/4496357886)",
+      "resume": "applications/job_057/Animesh_Murai_Resume.pdf"
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-01 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-01 (linkedin)",
+    "board": "linkedin",
+    "experience_range": "2+ years (LinkedIn level: entry)"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for this application only on 2026-12-01.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}

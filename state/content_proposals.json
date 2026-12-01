@@ -162,6 +162,18 @@
           "date": "2026-11-30",
           "artifact": "resumes/job_056/resume_v1.pdf",
           "decision": "User reviewed the job_056 resume (told it uses these pending lines) and replied 'yes submit approve'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_057",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_057/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_058",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_058/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -330,6 +342,18 @@
           "date": "2026-11-30",
           "artifact": "resumes/job_056/resume_v1.pdf",
           "decision": "User reviewed the job_056 resume (told it uses these pending lines) and replied 'yes submit approve'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_057",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_057/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_058",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_058/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -502,6 +526,18 @@
           "date": "2026-11-30",
           "artifact": "resumes/job_056/resume_v1.pdf",
           "decision": "User reviewed the job_056 resume (told it uses these pending lines) and replied 'yes submit approve'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_057",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_057/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_058",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_058/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -684,6 +720,12 @@
           "date": "2026-11-29",
           "artifact": "resumes/job_054/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs) and replied 'Approve both'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_058",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_058/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -852,6 +894,18 @@
           "date": "2026-11-30",
           "artifact": "resumes/job_056/resume_v1.pdf",
           "decision": "User reviewed the job_056 resume (told it uses these pending lines) and replied 'yes submit approve'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_057",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_057/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_058",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_058/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -1020,6 +1074,18 @@
           "date": "2026-11-30",
           "artifact": "resumes/job_056/resume_v1.pdf",
           "decision": "User reviewed the job_056 resume (told it uses these pending lines) and replied 'yes submit approve'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_057",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_057/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_058",
+          "date": "2026-12-01",
+          "artifact": "resumes/job_058/resume_v1.pdf",
+          "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these two jobs, with ~20 min/week as an estimate) and replied 'approved'. Application-only approval; global approval_status unchanged."
         }
       ]
     },

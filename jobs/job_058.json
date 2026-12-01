@@ -1,0 +1,118 @@
+{
+  "id": "job_058",
+  "url": "https://in.indeed.com/viewjob?jk=10369f3f12eeb8ef",
+  "source": "daily_digest",
+  "created_at": "2026-12-01T02:41:41.803187+00:00",
+  "updated_at": "2026-12-01T10:07:11.723165+00:00",
+  "company": "Vanguard",
+  "title": "Application Engineer - I",
+  "location": "Hyderabad, India (hybrid)",
+  "job_type": "fulltime",
+  "description": "**About Vanguard**\n  \nFounded in 1975, Vanguard is one of the world's leading investment management companies. The firm offers investments, advice, and retirement services to tens of millions of individual investors around the globe\u2014directly, through workplace plans, and through financial intermediaries.\n\n  \n\n**Vanguard India**\n\nVanguard\u2019s office in India is a significant milestone in our global expansion. We are committed to establishing an enduring technology center in Hyderabad, Telangana and are excited to be adding talent who will focus on Artificial Intelligence (AI), mobile, and cloud-based technologies that drive our business outcomes and deliver a world-class experience for our clients.\n\n**Role Summary**\n\nThis role provides support in system analysis, design, development, and implementation of applications and databases and supports backend development, documentation, performance monitoring, and data flow across systems.\n\n**Responsibilites**\n  \n1. Provides support in system analysis, design, development, and implementation of applications and databases.\n  \n2. Translates technical specifications into code for new or enhancement projects for internal clients. Writes programs, develops code, tests artifacts, and produces reports. Employs software development techniques to implement tests that support automation.\n  \n3. Elevates code into the development, test, and production environments on schedule. Provides follow up production support.\n  \n4. Learns and follows software development methodology. Learns and follows development architecture standards.\n  \n5. Participates in design, code, and test inspections throughout the life cycle to identify issues. Participates in systems analysis activities.\n  \n6. Learns client business functions and technology needs. Learns Vanguard's tools, technologies, and applications/databases, including those that interface with business area and systems.\n  \n7. Learns and complies with Information Technology and Information Security policies and procedures.\n  \n8. Participates in special projects and performs other duties as assigned.\n  \n9. Assist in basic performance monitoring and debugging of code and databases to support high performance and stability.\n  \n10. Collaborate with team members to help ensure smooth data flow between systems and APIs.\n  \n11. Contribute to documentation efforts by recording code logic and structures for reference and learning purposes.\n  \n12. Support development of back-end components that are secure and reliable, while gradually learning about data protection best practices.\n\n**Qualifications and Skills**\n\n* Two years of related work experience preferred.\n* Undergraduate degree in related field or the equivalent combination of training and experience.\n* Strong knowledge of Debugging in AWS and legacy using modern tools & Optional \u2013 Agile, confluence, JIRA\n* Strong knowledge of Java, Spring Boot, Angular, Node.js, and cloud platforms (AWS, Azure, GCP).\n* Experience with API development, integration, and data flow management across multiple systems.\n* Ability to work collaboratively with cross-functional teams, including front-end developers, business analysts, and IT stakeholders.\n* Proficiency in debugging in AWS and legacy systems using modern tools.\n* Experience in monitoring, refining dashboards, SLOs, and resolving known issues by following defined playbooks.\n* Familiarity with Agile methodologies and tools like Confluence and JIRA is an added advantage.\n* Exposure to modern development tools and practices.\n\n**Location**\n\nThis role is based in Hyderabad, Telangana at Vanguard India. Only qualified external applicants will be considered.\n\n**Our mission**\n\nVanguard adheres to a simple purpose: To take a stand for all investors, to treat them fairly, and to give them the best chance for investment success.\n\n  \n\n**Our commitment to you**\n\nVanguard takes the same long-term view of your success\u2014at work and in life\u2014with Benefits and Rewards packages that reflect what you care about, throughout all the phases and stages of your life. Our Total Rewards programs provide you and your loved ones with wellness support for key areas in your life:\n\n**Financial wellness**\n  \nWe're committed to enabling your financial success and provide competitive offers and programs.\n\n**Physical wellness**\n  \nWe're committed to providing benefits that support your physical health and wellness.\n\n**Personal wellness**\n  \nWe're committed to providing resources that help support the full scope of your life.\n\n**How we work**\n\nVanguard has implemented a hybrid working model for most of our employees (crew members), designed to capture the benefits of enhanced flexibility while enabling in-person learning, collaboration, and connection. We believe our mission-driven and highly collaborative culture is a critical enabler to support long-term client outcomes and enrich the employee experience.",
+  "requirements": {
+    "required_skills": [
+      "Undergraduate degree in a related field",
+      "Java, Spring Boot, Angular, Node.js, cloud platforms (AWS, Azure, GCP)",
+      "API development, integration, and data flow across systems",
+      "Debugging in AWS and legacy systems",
+      "Monitoring, refining dashboards, SLOs, resolving known issues with playbooks",
+      "Cross-functional collaboration"
+    ],
+    "preferred_skills": [
+      "Two years of related work experience",
+      "Agile, Confluence, JIRA"
+    ],
+    "experience_years": "2 preferred"
+  },
+  "match": {
+    "score": 51,
+    "reasoning": "Entry application engineer (Hyderabad; two years preferred, not required). Fits: Node.js/Express API with Google Cloud Pub/Sub and OAuth 2.0 (API integration and data flow across systems, GCP); Java; Splunk dashboards and alerts training plus security ticket work following defined procedures (monitoring and playbook-driven issue resolution); documentation and debugging; SQL. Gaps: no Spring Boot or Angular; no AWS or Azure; Java is academic, not professional; ~11 months full-time in a security role.",
+    "relevant_experience": [
+      "Accenture (Client: Google) security reviews, Splunk training"
+    ],
+    "relevant_projects": [
+      "SpendWise"
+    ],
+    "skill_gaps": [
+      "Spring Boot",
+      "Angular",
+      "AWS",
+      "professional Java"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-01 (Indeed description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_058/resume_v1.tex",
+    "pdf": "resumes/job_058/resume_v1.pdf",
+    "upload_copy": "applications/job_058/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_058/review/review_notes.md",
+    "generated": "2026-12-01",
+    "approved": {
+      "date": "2026-12-01",
+      "by": "user",
+      "note": "'approved'"
+    }
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Vanguard Workday (vanguard.wd5.myworkdayjobs.com)",
+    "apply_url": "https://vanguard.wd5.myworkdayjobs.com/vanguard_external/job/Hyderabad-India/Application-Engineer---I_182793/apply",
+    "filling_log": [
+      {
+        "date": "2026-12-01",
+        "note": "Opened Workday apply flow (Apply Manually). First step is Create Account/Sign In; stopped for the user (account creation needs permission; password stays with the user)."
+      },
+      {
+        "date": "2026-12-01",
+        "note": "User said 'go ahead, ill sign in'. Waiting for the user to sign in or create the Workday account in the open tab; Claude does not type passwords or codes."
+      },
+      {
+        "date": "2026-12-01",
+        "note": "User signed in. Step 1 My Information saved: source Indeed; never worked with Vanguard as crew/agency/vendor = No (Accenture client is Google); legal name Animesh Murai; home address from application_answers.json; mobile +91 8308082999. Step 2 My Experience saved: tailored resume uploaded; work entry (Security Managed Services Associate, Accenture (Client: Google), Hyderabad, from 01/2026, current, four resume bullets); education: school not in Workday list so 'Other- School not found' (Workday auto-picked 'Nagpur University' once; removed), degree 'Undergraduate Degree' (no B.Tech option), field of study blank (no exact match), GPA 7.57, 2021-2025; skills Java, Javascript, Python, SQL, Node.js, Splunk, Git; LinkedIn and GitHub URLs. Step 3 partly answered: authorized in India Yes; sponsorship No; work for/with Vanguard No (crew member); temporary/agency work No; search agency No; government official No (family_in_government No). Waiting on user: PAN-name match, Indian passport, interviewed before, post-employment obligations, political contributions, relatives at Vanguard, related/close associate of a government official, related to a Vanguard client decision-maker, AI-matching consent."
+      },
+      {
+        "date": "2026-12-01",
+        "note": "User filled the remaining step 3 questions themselves (PAN name Yes, Indian passport Yes, interviewed No, post-employment obligations No, political contributions No, relatives No, related to government official No, related to client decision-maker No, AI-matching consent Yes). Step 3 saved. Step 4 is a required Terms and Conditions consent and accuracy certification; stopped for the user's per-action yes."
+      },
+      {
+        "date": "2026-12-01",
+        "note": "User ticked the Terms and Conditions consent and submitted the application themselves ('done'). Claude checked Workday Candidate Home: 'Application Engineer - I, 182793, Application Received, December 1, 2026'. Tabs closed."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-01",
+      "by": "User (accepted terms and submitted in Workday); verified by Claude on Candidate Home",
+      "confirmation": "Application Received (Workday Candidate Home, job req 182793)",
+      "resume": "applications/job_058/Animesh_Murai_Resume.pdf"
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-01 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-01 (indeed)",
+    "board": "indeed",
+    "direct_url": "http://www.vanguardjobs.com/job/24265384/application-engineer-i-hyderabad-in/",
+    "experience_range": "Two years preferred"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for this application only on 2026-12-01.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007",
+      "am-exp-training-005"
+    ]
+  }
+}
