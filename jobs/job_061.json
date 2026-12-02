@@ -1,0 +1,111 @@
+{
+  "id": "job_061",
+  "url": "https://in.indeed.com/viewjob?jk=209c09a74b5ce6c6",
+  "source": "daily_digest",
+  "created_at": "2026-12-02T02:41:08.920860+00:00",
+  "updated_at": "2026-12-02T15:56:30.203303+00:00",
+  "company": "Glory Global Solutions",
+  "title": "Software Engineer (Associate)",
+  "location": "Hyderabad, India (office)",
+  "job_type": "fulltime",
+  "description": "### **Description**\n\nLocated in the heart of Hyderabad in a modern high-tech office setting, we have vacancies for Associate level .Net, Java and Python development engineers to join our team and support software development, covering all aspects of development, testing and implementation of Glory products.\n\n### **Key Responsibilities**\n\n**Technical Skills Required - Java Engineer**\n\nTechnical stack: Angular / Spring Boot / Rest API / SQL Server/Oracle\n\n**Must have skills:**\n\n* Excellent programming skills in Java / JavaScript / Type Script\n* Strong Knowledge of **Java 8+, Spring Boot,** **Bootstrap.**  \n  + Expertise in **RESTful API\u2019s, Hibernate/JPA**, and Relational Data Base (**SQL Server, Oracle**)\n* Knowledge and Experience with administration and configuration of enterprise application servers (**Tomcat**, **JBoss**, **WebSphere**)\n* Problem Solving skills and ability to work in an **Agile environment**.\n* Solid understanding of **network security protocols**.\n* Reporting engines - Jasper Reports.\n* Ability to troubleshoot IT issues at an enterprise level and identify technical root causes from non-technical problem statements\n* Understand customer issues presented in a non-technical way and find their technical root cause.\n* Experience writing unit and load tests using **JUnit**\n\n**Technical Skills Required - .Net Engineer**\n\nTechnical stack: .Net (Dot Net framework) / ASP.Net / SOAP Web services / SQL Server / Python\n\n**Must have skills:**\n\n* Programming language: C# (UI), C++, .Net Core, ASP.Net\n* SOAP webservice with axis2c, Apache web server, Nginx web server\n* Programming with SQL databases (Microsoft SQL Server, Oracle).\n* Rest API programming.\n* Solid understanding of network security protocols.\n* Able to troubleshoot IT issues at an enterprise level\n* Understands customer issues presented in a non-technical way, and to find their technical root cause.\n\n**Technical Skills Required - Python:**  \n  \n**Must have skills:**\n\n* **Programming: Python, Django.**\n* **Scripting: Bootstrap, PyScript.**\n* APIs in Python\n* Programming with SQL databases (**Microsoft SQL Server, Oracle**).\n* Rest API programming.\n* Solid understanding of network security protocols.\n* Able to troubleshoot IT issues at an enterprise level.\n\n  \n\n### **Skills, Knowledge & Expertise**\n\n  \n\n* **B.E., B.Tech., M.Sc., MCA** in Computer Science, Information Technology, or related field.\n* **Freshers and Associate-level graduates** from **2024\u20132025 and 2025\u20132026** will be considered.\n* **Proficiency in English (written and oral)** must be able to confidently communicate across different audiences and management levels within the company \u2014 this requirement is essential.\n\n### **About GLORY**\n\n**Global Leaders in Customer Experience Automation**\n\nWith a culture rooted in innovation, each day Glory\u2019s people are transforming our customer\u2019s businesses. Our automation solutions empower retailers, restaurants and financial institutions to save time, money, and deliver unrivalled customer experiences. Publicly listed and proudly international, Glory has been a trusted name for over 100 years, and a global leader for more than a decade. That\u2019s a reputation we\u2019ve earned by combining our pioneering software and hardware with our dynamic people. Because alongside our technology, it\u2019s our people who are driving our successes.\n  \n  \n**Why Join Us**\n\nHere at Glory, our ambitions are as big as yours. And that\u2019s why we are actively looking to recruit the best of the best. Join Glory and you will be part of the force driving our transformative technology and leading-edge innovations. That\u2019s because every Glory solution is powered by exceptional people like you. People with experience, skills and dedication. Here, we prioritise the development and well-being of our people. Across vibrant and collaborative workplaces, you\u2019ll team up with colleagues across the world to deliver remarkable solutions in more than one-hundred countries. Looking to make a global impact? Join Glory in innovating the future of business transformation.\n  \n  \n**Glory Values**\n\nThe Glory Values are our ethos of working together, diversity and innovation: a practical blueprint of how we work together. We live our values wherever we are \u2013 with both colleagues and customers. Glory Values help us meet new challenges and exceed expectations. And they help us further our skills and work with trust and respect.\n\n* Customer Delight. We put our customers first.\n* Integrity. We do the right thing, always.\n* Innovation. We embrace new challenges and share the future.\n* Speed. We move fast, that\u2019s how we stay ahead.\n* Diversity & Respect. We value the strength in our differences.\n* Teamwork. We succeed together.",
+  "requirements": {
+    "required_skills": [
+      "B.E./B.Tech/M.Sc/MCA in CS, IT or related; freshers and associates from 2024-2026",
+      "Proficiency in English (written and oral) - essential",
+      "Java track: Java 8+, Spring Boot, REST, Hibernate/JPA, SQL Server/Oracle, Tomcat/JBoss, JUnit",
+      "Python track: Python, Django, APIs in Python, SQL Server/Oracle, REST",
+      "All tracks: network security protocols, enterprise-level troubleshooting, root cause from non-technical reports"
+    ],
+    "preferred_skills": [
+      "Agile",
+      "Jasper Reports",
+      "Bootstrap"
+    ],
+    "experience_years": "fresher/associate (2024-2026 graduates)"
+  },
+  "match": {
+    "score": 53,
+    "reasoning": "Associate developer intake (Hyderabad; 2024-2026 graduates; Java, .NET and Python tracks). Fits: B.Tech CS 2025; Python (MediHelp) and Java; SQL/DBMS; REST API work (Node.js/Express backend); security background (endpoint security reviews for Google, Splunk/SIEM training, log analysis across network, firewall and DNS events) for their network-security and enterprise troubleshooting requirement; turning non-technical requests into root causes through about 1,000 security tickets; strong English. Gaps: no Spring Boot, Hibernate, Django, SQL Server/Oracle or app servers; Java and Python are project-level, not professional.",
+    "relevant_experience": [
+      "Accenture (Client: Google) security reviews, Splunk training"
+    ],
+    "relevant_projects": [
+      "MediHelp",
+      "SpendWise"
+    ],
+    "skill_gaps": [
+      "Spring Boot/Hibernate",
+      "Django",
+      "SQL Server/Oracle",
+      "app servers"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-02 (Indeed description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_061/resume_v1.tex",
+    "pdf": "resumes/job_061/resume_v1.pdf",
+    "upload_copy": "applications/job_061/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_061/review/review_notes.md",
+    "generated": "2026-12-02",
+    "approved": {
+      "date": "2026-12-02",
+      "by": "user",
+      "note": "'approve all resumes'"
+    }
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Glory careers (gloryglobal.pinpointhq.com)",
+    "apply_url": "https://gloryglobal.pinpointhq.com/postings/0c24169c-4083-42ae-9143-97cf017a2189?utm_medium=job_board&utm_source=indeed",
+    "filling_log": [
+      {
+        "date": "2026-12-02",
+        "note": "Pinpoint form filled: name, email, phone +91 8308082999, LinkedIn URL, country India, address/town/postcode from application_answers.json, tailored resume uploaded (Animesh_Murai_Resume.pdf). Optional cover letter, personal summary and diversity questions left blank. Stopped at required consents: 'Candidate Consent' (keep details for two years / do not give consent) and the required checkbox 'Allow us to process your personal information'. Cookie banner: Reject all."
+      },
+      {
+        "date": "2026-12-02",
+        "note": "User: 'keep my details but don't process my personal information'. Set Candidate Consent (underlying select) to 'I give consent to keep my personal details for two years' (value all_data); could not visually confirm because the tab's renderer did not screenshot. Left the required 'Allow us to process your personal information' checkbox unticked, so the form cannot be submitted as is."
+      },
+      {
+        "date": "2026-12-02",
+        "note": "User approved ticking \"Allow us to process your personal information\"; ticked. Form complete: details, resume, two-year retention consent; optional diversity questions blank. Ready for submit approval."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-02",
+      "by": "Claude on user approval (\"Yes, submit Glory\")",
+      "confirmation": "Pinpoint thanks page: \"Your application was received successfully.\"",
+      "resume": "applications/job_061/Animesh_Murai_Resume.pdf"
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-02 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-02 (indeed)",
+    "direct_url": "https://gloryglobal.pinpointhq.com/postings/0c24169c-4083-42ae-9143-97cf017a2189?utm_medium=job_board&utm_source=indeed",
+    "board": "indeed",
+    "experience_range": "freshers and associates, 2024-2026 graduates"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for this application only on 2026-12-02.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007",
+      "am-exp-training-005"
+    ]
+  }
+}

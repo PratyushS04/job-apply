@@ -1,0 +1,121 @@
+{
+  "id": "job_059",
+  "url": "https://in.indeed.com/viewjob?jk=c61f12861d5e4176",
+  "source": "daily_digest",
+  "created_at": "2026-12-02T02:41:08.920860+00:00",
+  "updated_at": "2026-12-02T16:00:17.864616+00:00",
+  "company": "agilon health",
+  "title": "Associate Software Engineer",
+  "location": "Bengaluru, India",
+  "job_type": "fulltime",
+  "description": "**Company****:**\n================\n\nAHIPL Agilon Health India Private Limited\n\n**Job Posting Location****:**\n=============================\n\nIndia\\_Bangalore\n\n**Job Title****:**\n==================\n\nAssociate Software Engineer\n\n**Job Description****:**\n========================\n\n**Essential Job Functions:**\n\n* Design, develop, test, and deploy software features and fixes under the guidance of senior engineers.\n* Write clean, maintainable, and well-documented code that follows team standards and engineering best practices.\n* Participate in code reviews, both providing and receiving constructive feedback to improve code quality and team knowledge.\n* Build and maintain APIs, data pipelines, and integrations that bring together clinical, claims, and operational data.\n* Write unit and integration tests and help maintain CI/CD pipelines to support reliable software delivery.\n* Troubleshoot, debug, and resolve production issues in collaboration with the team.\n* Participate in Agile ceremonies, including sprint planning, daily stand-ups, retrospectives, and demos.\n* Collaborate with product, data, and clinical stakeholders to understand requirements and translate them into technical solutions.\n* Follow security and compliance practices for protected health information (PHI), including HIPAA requirements.\n* Continuously learn new tools, technologies, and healthcare domain concepts and apply them to day-to-day work.\n* Use AI-assisted development tools responsibly to improve productivity and code quality, validating all AI-generated code and ensuring no PHI or confidential data is shared with unapproved tools.\n* Leverage and embrace technology to drive process improvement, operational efficiency, and improved clinical outcomes.\n* Work collaboratively with colleagues to continue to define and support the agilon health culture within the market and across the company.\n\n**Other Job Functions:**\n\n* Understand, adhere to, and implement the Company's policies and procedures.\n* Provide excellent customer service, consistently demonstrating awareness and sensitivity to the needs of internal and external clients and proactively working to meet or exceed those needs.\n* Take personal responsibility for continued growth by actively engaging in mentorship, pairing, and structured learning, and applying new technical, business, and healthcare knowledge to the engineering environment.\n* Communicate clearly and professionally, including asking questions early, sharing progress and blockers, and explaining technical work to non-technical stakeholders.\n* Set and complete challenging goals while balancing priorities in a fast-paced environment.\n* Demonstrate attention to detail, sound judgment, accountability, and accuracy in all work products.\n\n**Required Qualifications:**\n\n**Minimum Experience**\n\n* 0\u20132 years of professional software development experience, including internships or co-ops.\n* Proficiency in at least one programming language such as Python, Java, C#, or JavaScript/TypeScript.\n* Working knowledge of SQL and relational databases.\n* Familiarity with version control (Git) and collaborative development workflows.\n* Understanding of core computer science fundamentals, including data structures, algorithms, and object-oriented design.\n* Strong problem-solving skills and attention to detail.\n\n**Preferred Experience**\n\n* Experience with cloud platforms (AWS, Azure, or GCP).\n* Exposure to RESTful API design and microservices.\n* Familiarity with modern front-end frameworks (React, Angular).\n* Experience with data tools such as Snowflake, Databricks, Spark, or dbt.\n* Knowledge of containerization and orchestration (Docker, Kubernetes).\n* Exposure to CI/CD tools (GitHub Actions, Jenkins, Azure DevOps).\n* Interest in or exposure to healthcare data standards (HL7, FHIR, claims data) or value-based care.\n* Experience using AI-assisted development tools.\n\n**Education/Licensure:**\n\n* A bachelor's degree in Computer Science, Software Engineering, or a related field, or equivalent practical experience (e.g., bootcamp, internships, or personal or open-source projects), is required.\n* No professional certifications are required.\n\n**Knowledge, Skills and Abilities:**\n\nLanguage Skills: Clear written and verbal communication skills and the ability to work effectively with technical and non-technical stakeholders in a collaborative team environment. Technical Skills: Proficiency in at least one modern programming language, working knowledge of SQL and relational databases, and familiarity with Git, testing practices, and CI/CD workflows. Reasoning Ability: Ability to break down problems, debug issues methodically, and apply computer science fundamentals to develop practical, maintainable solutions. Security and Compliance: Awareness of secure coding practices and willingness to follow healthcare privacy and regulatory requirements, including HIPAA. Collaboration: Ability to work effectively with engineers, product managers, data teams, and clinical stakeholders; give and receive constructive feedback; and contribute to a culture of shared ownership and continuous improvement. AI Tools: Ability to use AI-assisted development tools (e.g., GitHub Copilot, Claude, ChatGPT) responsibly to accelerate coding, testing, debugging, and documentation, while critically reviewing AI-generated output for accuracy, security, and quality, and following company policies on protecting PHI and confidential data. Learning Agility: Curiosity and eagerness to learn new tools, technologies, and healthcare domain concepts, and to grow through mentorship and feedback. Organization: Ability to manage assigned tasks and priorities within sprint timelines while maintaining quality and accuracy. Confidentiality: Ability to appropriately handle confidential company, employee, and patient-related information in accordance with privacy and security requirements.\n\n* undefined\n\n**Location****:**\n=================\n\nIndia\\_Bangalore",
+  "requirements": {
+    "required_skills": [
+      "0-2 years of professional software development (internships count)",
+      "Proficiency in Python, Java, C# or JavaScript/TypeScript",
+      "Working knowledge of SQL and relational databases",
+      "Git and collaborative workflows",
+      "Data structures, algorithms, object-oriented design",
+      "Problem solving, attention to detail"
+    ],
+    "preferred_skills": [
+      "AWS, Azure or GCP",
+      "RESTful API design and microservices",
+      "React or Angular",
+      "Snowflake, Databricks, Spark or dbt",
+      "Docker, Kubernetes",
+      "CI/CD (GitHub Actions, Jenkins, Azure DevOps)",
+      "Healthcare data (HL7, FHIR, claims)",
+      "AI-assisted development tools"
+    ],
+    "experience_years": "0-2"
+  },
+  "match": {
+    "score": 63,
+    "reasoning": "Associate SWE (Bengaluru, 0-2 yrs). Fits: experience range; Python, Java and JavaScript; SQL/DBMS; Git; DSA (300 LeetCode); REST API and integration work (Node.js/Express backend with Gmail API and Google Cloud Pub/Sub, GCP); daily Claude Code use with review of AI output plus two Anthropic certifications (they ask for responsible AI-assisted development); security and confidentiality habits from Google security reviews (relevant to their PHI/HIPAA practices). Gaps: no CI/CD, Docker or data tools (Snowflake/Spark/dbt); no React/Angular; no healthcare data; professional work is in a security role, not development.",
+    "relevant_experience": [
+      "Accenture (Client: Google) security reviews and JavaScript tools"
+    ],
+    "relevant_projects": [
+      "SpendWise",
+      "MediHelp"
+    ],
+    "skill_gaps": [
+      "CI/CD",
+      "Docker",
+      "data tools",
+      "React/Angular",
+      "healthcare data"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-02 (Indeed description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_059/resume_v1.tex",
+    "pdf": "resumes/job_059/resume_v1.pdf",
+    "upload_copy": "applications/job_059/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_059/review/review_notes.md",
+    "generated": "2026-12-02",
+    "approved": {
+      "date": "2026-12-02",
+      "by": "user",
+      "note": "'approve all resumes'"
+    }
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "agilon health Workday (agilonhealth.wd1.myworkdayjobs.com)",
+    "apply_url": "https://agilonhealth.wd1.myworkdayjobs.com/en-US/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
+    "filling_log": [
+      {
+        "date": "2026-12-02",
+        "note": "Workday: Apply > Apply Manually reached step 1 of 6 'Create Account/Sign In' (Apple, Google, LinkedIn or email). Stopped: sign-in or account creation is the user's. Posting ends 2026-12-09."
+      },
+      {
+        "date": "2026-12-02",
+        "note": "User approved resume and signed in. Step 1 saved: source Indeed; previously employed No; name; address; mobile. Step 2 saved: tailored resume uploaded; work entry (three resume bullets, from 01/2026, current); education entry removed because agilon's school list has only US colleges and no 'Other' option (optional section; degree is on the resume); skills empty (list returned no items); LinkedIn and GitHub URLs. Step 3 saved: previously employed 'No'; authorized to work in India 'Yes'. Stopped at step 4 required Terms and Conditions consent (certification, at-will statement, background check authorization)."
+      },
+      {
+        "date": "2026-12-02",
+        "note": "User approved ticking the Terms consent; ticked it. Save failed with a Workday page error because the sign-in had expired; reload shows the Sign In page. Needs the user to sign in again, then re-check saved steps, tick consent, Review."
+      },
+      {
+        "date": "2026-12-02",
+        "note": "User signed in again; saved steps 1-3 intact. Terms consent ticked (user approved). At Review page; waiting for submit approval."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-02",
+      "by": "Claude on user approval (\"Yes, submit agilon\")",
+      "confirmation": "Workday: \"Your application has successfully been submitted.\" Candidate Home shows R003701 In Progress, submitted December 2, 2026.",
+      "resume": "applications/job_059/Animesh_Murai_Resume.pdf"
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-02 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-02 (indeed)",
+    "direct_url": "https://agilonhealth.wd1.myworkdayjobs.com/en-US/External/job/India_Bangalore/Associate-Software-Engineer_R003701-1",
+    "board": "indeed",
+    "experience_range": "0-2 years"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for this application only on 2026-12-02.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}
