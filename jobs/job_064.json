@@ -1,0 +1,86 @@
+{
+  "id": "job_064",
+  "url": "https://www.linkedin.com/jobs/view/4494524441",
+  "source": "daily_digest",
+  "created_at": "2026-12-03T02:41:43.358659+00:00",
+  "updated_at": "2026-12-03T02:44:34.823524+00:00",
+  "company": "UST",
+  "title": "Product Engineer I - Full Stack Developer",
+  "location": "Hyderabad, India",
+  "job_type": "fulltime",
+  "description": "**Role Description**\n***Who we are:***\nAt UST, we help the world\u2019s best organizations grow and succeed through transformation. Bringing together the right talent, tools, and ideas, we work with our client to co-create lasting change. Together, with over 30,000 employees in 30+ countries, we build for boundless impact\u2014touching billions of lives in the process. Visit us at .\n  \n  \n**Summary**\nUST is looking\n**Full Stack Developer \u2013 React/Next.js + Backend**\n**Role Overview**\nWe are looking for a\n**Full Stack Developer**\nwith strong experience building end-to-end web applications across frontend, backend, APIs, and databases.\n  \n  \nThe Ideal Candidate Should Have Hands-on Experience With Next.js Or React With TypeScript, Along With Strong Backend Development Experience In At Least One Of The Following Stacks\n  \n  \n\n* Python \u2013 FastAPI / Flask\n* Java \u2013 Spring Boot\n* TypeScript \u2013 Node.js\n\nYou will work closely with product, design, and engineering teams across implementation, testing, deployment, and production support.\n  \n  \n**Key Responsibilities**\n\n* Design, develop, and maintain end-to-end application features across the frontend, backend, APIs, and database.\n* Build responsive and accessible user interfaces using Next.js or React with TypeScript.\n* Develop reusable components, forms, state management, and API integrations.\n* Design and develop scalable backend services and REST APIs.\n* Implement input validation, authentication, authorization, and error handling.\n* Design and integrate PostgreSQL databases, including schemas and migrations.\n* Write automated unit and integration tests to ensure application quality.\n* Participate in code reviews, Git-based development, CI/CD, and cloud deployments.\n* Troubleshoot production issues across the frontend, backend, APIs, and database using logs and monitoring tools.\n* Collaborate with product, design, and engineering teams throughout the development lifecycle.\n\n**Mandatory Skills**\n\n* Strong hands-on experience with Next.js or React + TypeScript\n* Strong HTML and CSS skills with experience building responsive and accessible interfaces\n* Strong backend development experience in at least one of:\n\n+ Python + FastAPI/Flask\n+ Java + Spring Boot\n+ TypeScript + Node.js\n\n* Strong experience designing and integrating REST APIs\n* Experience with authentication, authorization, input validation, and error handling\n* Good hands-on experience with PostgreSQL and SQL, including schema design and migrations\n* Experience with unit testing and integration testing\n* Experience with Git and CI/CD\n* Exposure to cloud deployment and production support\n* Ability to troubleshoot application issues across frontend, backend, and database layers\n\n**Good-to-Have Skills**\n\n* Server-side rendering (SSR), static site generation (SSG), or web performance optimization\n* Background jobs and asynchronous processing\n* Message queues, caching, or event-driven architectures\n* End-to-end testing using Playwright or Cypress\n* Experience with application monitoring and observability\n\n**What We Believe**\n*We\u2019re proud to embrace the same values that have shaped UST since the beginning. Since day one, we\u2019ve been building enduring relationships and a culture of integrity. And today, it's those same values that are inspiring us to encourage innovation from everyone, to champion diversity and inclusion and to place people at the centre of everything we do.*\n**Humility**\n*We will listen, learn, be empathetic and help selflessly in our interactions with everyone.*\n**Humanity**\n*Through business, we will better the lives of those less fortunate than ourselves.*\n**Integrity**\n*We honour our commitments and act with responsibility in all our relationships.*\n***Equal Employment Opportunity Statement***\n*UST is an Equal Opportunity Employer. We believe that no one should be discriminated against because of their differences, such as age, disability, ethnicity, gender, gender identity and expression, religion, or sexual orientation.*\n*All employment decisions shall be made without regard to age, race, creed, colour, religion, sex, national origin, ancestry, disability status, veteran status, sexual orientation, gender identity or expression, genetic information, marital status, citizenship status or any other basis as protected by federal, state, or local law.*\n*UST reserves the right to periodically redefine your roles and responsibilities based on the requirements of the organization and/or your performance.*\n\n* To support and promote the values of UST.\n* Comply with all Company policies and procedures\n\n**Skills**\nApplication Security, Authentication and Authorization, Backend Development",
+  "requirements": {
+    "required_skills": [
+      "Next.js or React with TypeScript",
+      "HTML and CSS; responsive, accessible UI",
+      "Backend in Python (FastAPI/Flask), Java (Spring Boot) or TypeScript (Node.js)",
+      "REST API design and integration",
+      "Authentication, authorization, input validation, error handling",
+      "PostgreSQL and SQL, schemas and migrations",
+      "Unit and integration testing",
+      "Git and CI/CD",
+      "Cloud deployment and production support",
+      "Troubleshooting across frontend, backend and database"
+    ],
+    "preferred_skills": [
+      "SSR/SSG, web performance",
+      "Background jobs, async processing",
+      "Queues, caching, event-driven design",
+      "Playwright or Cypress",
+      "Monitoring and observability"
+    ],
+    "experience_years": "not stated (Product Engineer I)"
+  },
+  "match": {
+    "score": 50,
+    "reasoning": "Entry-level full-stack product engineer (Hyderabad). Fits: HTML/CSS/JavaScript; Node.js/Express REST backend; Google Sign-In/OAuth 2.0 authentication; event-driven work with Google Cloud Pub/Sub (a good-to-have); SQL/MySQL/DBMS; JUnit tests in SpendWise; Git; troubleshooting from about 1,000 security tickets. Gaps: no React/Next.js or TypeScript (mandatory); no PostgreSQL, FastAPI/Flask or Spring Boot; no CI/CD or production deployment.",
+    "relevant_experience": [
+      "Accenture (Client: Google) JavaScript automation and internal page"
+    ],
+    "relevant_projects": [
+      "SpendWise"
+    ],
+    "skill_gaps": [
+      "React/Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "CI/CD"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-03 (LinkedIn description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_064/resume_v1.tex",
+    "pdf": "resumes/job_064/resume_v1.pdf",
+    "upload_copy": "applications/job_064/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_064/review/review_notes.md",
+    "generated": "2026-12-03",
+    "approved": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "LinkedIn (check Easy Apply vs UST careers)",
+    "apply_url": "https://www.linkedin.com/jobs/view/4494524441",
+    "skip_reason": "UST careers page (RippleHire job 68927) lists 5-7 years of experience; outside the 2-year limit. Found 2026-12-03 before prefill."
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-03 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-03 (linkedin)",
+    "direct_url": null,
+    "board": "linkedin"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Skipped before approval; resume prepared but not used.",
+    "proposal_ids": []
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "job_062",
+  "url": "https://in.indeed.com/viewjob?jk=f02520f9434c03a9",
+  "source": "daily_digest",
+  "created_at": "2026-12-03T02:41:43.358659+00:00",
+  "updated_at": "2026-12-03T09:06:15.839388+00:00",
+  "company": "Light & Wonder",
+  "title": "Associate Back-End Engineer",
+  "location": "Pune, India",
+  "job_type": "fulltime",
+  "description": "**iGaming:**  \nIf it\u2019s iGaming, we know a thing or two. At Light & Wonder, It\u2019s all about the games, and our digital team leads the global iGaming market, providing jaw-dropping content and innovative software that powers the world's most successful online gaming providers.\n\n**Position Summary**\n\n**Associate Back-end Software Engnieer**\n\n**Job Description:**\n\nWe are looking for a Associate Back-End Software Engineer to join our team at Light & Wonder. In this role, you will help develop and maintain our backend game engines, contributing to the creation of top-quality online slot games. You will collaborate closely with game designers, mathematicians, and frontend developers to deliver engaging and innovative gaming experiences.\n  \nAs part of our development team, you will implement the rules and mechanics of our online slot games. Familiarity with Java or another object-oriented programming language is highly recommended, along with the ability to write clean, efficient, and maintainable code. This position offers opportunities to expand your skills in game development and general programming, working on exciting projects that will challenge you and support your career growth.\n\n**Key Responsibilities**\n\nAs an Associate Software Engineer your responsibilities will include:\n\n* Developing and maintaining game engines for Light & Wonder digital games\n* Writing comprehensive tests to ensure quality and reliability\n* Creating technical and process documentation to share knowledge and best practices with the team\n* Collaborating with game designers and mathematicians to implement game mechanics and features\n* Working with frontend developers to ensure seamless integration of game engines with game clients\n* Assisting the Quality Assurance team in testing and debugging games\n* Participating in code reviews and providing constructive feedback to other developers\n* Contributing to the development of tools and processes to improve the efficiency of the game development pipeline\n* Actively participating in team meetings and supporting the overall success of the team\n\n**Qualifications**\n\nTo succeed as an Associate Software Engineer you should have:\n\n* 1-3 years of software development experience\n* Familiarity with Java 17 and above or another object-oriented programming language, with a strong understanding of OOP principles\n* Solid understanding of data structures and algorithms\n* Good knowledge of design patterns and their appropriate use\n* Familiarity with structured file formats such as XML and JSON\n* Ability to use debugging tools and analyse logs\n* Practical experience with Version Control Systems (VCS), such as Git\n* Understanding of Agile software development methodologies and tools like Jira\n* Familiarity with SSH and command-line tools\n* Knowledge of SQL databases and SQL queries\n\n**Education:**  \n\n* Bachelor's Degree in Computer Science, Computer Engineering or equivalent experience\n\n**Nice to Have**\n\nThe following qualifications are a plus:\n\n* Understanding of online casino games and common game mechanics\n* Experience with Java build tools such as Maven and its ecosystem\n* Experience with scripting languages such as Python\n* Experience with frontend technologies such as HTML, JavaScript, and browser debugging tools\n* Understanding of CI/CD processes and tools\n* Familiarity with mathematical and statistical concepts\n* Experience with Excel and basic spreadsheet functions\nPassion for programming and state-of-the-art technology  \n\n**Qualifications**",
+  "requirements": {
+    "required_skills": [
+      "1-3 years of software development experience",
+      "Java 17+ or another object-oriented language; strong OOP",
+      "Data structures and algorithms",
+      "Design patterns",
+      "Structured formats (XML, JSON)",
+      "Debugging tools and log analysis",
+      "Git",
+      "Agile and Jira",
+      "SSH and command-line tools",
+      "SQL databases and queries",
+      "Bachelor's in CS/CE"
+    ],
+    "preferred_skills": [
+      "Online casino game mechanics",
+      "Maven",
+      "Python scripting",
+      "HTML, JavaScript, browser debugging",
+      "CI/CD",
+      "Mathematical/statistical concepts",
+      "Excel"
+    ],
+    "experience_years": "1-3"
+  },
+  "match": {
+    "score": 58,
+    "reasoning": "Associate back-end engineer on online slot game engines (Pune). Fits: Java and C++ (OOP), DSA as a confirmed strong point; JSON/REST work in the Node.js/Express backend; log analysis and debugging from endpoint security reviews and Splunk training; Git; SQL/MySQL/DBMS; Python scripting (MediHelp, ML project); HTML/JavaScript (internal site page, Apps Script automation); JUnit tests in SpendWise. Gaps: about 11 months of experience against 1-3 years, in a security role rather than development; Java is project-level; no Maven, CI/CD, Jira or game-engine experience.",
+    "relevant_experience": [
+      "Accenture (Client: Google) security reviews and JavaScript automation"
+    ],
+    "relevant_projects": [
+      "SpendWise",
+      "MediHelp"
+    ],
+    "skill_gaps": [
+      "professional Java",
+      "Maven",
+      "CI/CD",
+      "game mechanics"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-03 (Indeed description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_062/resume_v1.tex",
+    "pdf": "resumes/job_062/resume_v1.pdf",
+    "upload_copy": "applications/job_062/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_062/review/review_notes.md",
+    "generated": "2026-12-03",
+    "approved": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Light & Wonder Workday (lnw.wd5.myworkdayjobs.com)",
+    "apply_url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Back-end-Engineer_R322951",
+    "filling_log": [
+      {
+        "date": "2026-12-03",
+        "note": "Guest application: step 1 filled (Indeed, not a former employee, name, Hyderabad address, Telangana, email, mobile; SMS/WhatsApp opt-ins left unticked); step 2 work entry, education (BE/B.Tech; field of study left blank, no exact match) and resume uploaded. Page then showed \"Something went wrong\"; on reload the posting R322951 returns \"page doesn't exist\" and 403 from the job API, and is gone from L&W job search."
+      }
+    ],
+    "skip_reason": "Posting R322951 taken down on 2026-12-03 during prefill, before submission."
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-03 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-03 (indeed)",
+    "direct_url": "https://lnw.wd5.myworkdayjobs.com/en-US/LightWonderExternalCareers/job/Pune-India/Associate-Back-end-Engineer_R322951",
+    "board": "indeed",
+    "experience_range": "1-3 years"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Skipped; posting removed.",
+    "proposal_ids": []
+  }
+}

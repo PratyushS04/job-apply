@@ -1,0 +1,112 @@
+{
+  "id": "job_065",
+  "url": "https://www.linkedin.com/jobs/view/4496659623",
+  "source": "daily_digest",
+  "created_at": "2026-12-03T09:04:39.821924+00:00",
+  "updated_at": "2026-12-03T09:31:13.728343+00:00",
+  "company": "Apple",
+  "title": "Junior Fullstack Engineer - ETS",
+  "location": "Hyderabad, India",
+  "job_type": "fulltime",
+  "description": "Junior Fullstack Engineer - ETS (Apple IS&T, Hyderabad). Role Number: 200694892-1052.\nStart your career building AI-powered internal platforms that ETS runs on, with senior engineers guiding your work. Forge builds the internal platforms Apple's Enterprise Technology Services uses to plan and operate large-scale infrastructure; now building an AI-agent layer with human judgment in the loop.\nResponsibilities: build and ship well-scoped features across the data model, services, APIs, and UI of an enterprise web application, with attention to accessibility and usability; integrations with internal systems and automation for common standards; agentic workflows with approvals and human oversight, including tests and reliability evaluation; security and scalable design (authentication and authorization, least privilege, input validation, graceful failure); logging, metrics, dashboards, production troubleshooting, shadow on-call; prototype with partner teams; use GenAI coding tools responsibly; clear documentation and communication.\nMinimum: B.S. in CS/CE or related, or equivalent; 0-2 years of software development (internships, co-ops, substantial projects count); working proficiency in a backend language such as Java or Python, and exposure to building web UIs with React or Angular; security and scalability basics shown through coursework or a project (authentication, input validation, failure cases); data structures, algorithms, REST APIs, SQL; tested, maintainable code; curiosity and clear communication.\nPreferred: LLM concepts (prompting, tool use, retrieval) or LLM API/agent framework projects; Docker, CI/CD, cloud; logging/metrics/observability; secure coding or security coursework; WCAG accessibility; open-source or personal projects.\n(Copied from the LinkedIn posting 4496659623 on 2026-12-03.)",
+  "requirements": {
+    "required_skills": [
+      "B.S. in CS/CE or related",
+      "0-2 years of software development (projects count)",
+      "Backend language such as Java or Python",
+      "Exposure to web UIs with React or Angular",
+      "Security and scalability basics (authentication, input validation, failure cases)",
+      "Data structures, algorithms, REST APIs, SQL",
+      "Tested, maintainable code",
+      "Clear communication"
+    ],
+    "preferred_skills": [
+      "LLM concepts, LLM APIs or agent frameworks",
+      "Docker, CI/CD, cloud",
+      "Logging, metrics, observability",
+      "Secure coding or security coursework",
+      "WCAG accessibility",
+      "Personal or open-source projects"
+    ],
+    "experience_years": "0-2"
+  },
+  "match": {
+    "score": 66,
+    "reasoning": "Early-career full-stack role on Apple IS&T's internal platforms and AI-agent layer (Hyderabad, 0-2 yrs). Fits: experience range; Java and Python; DSA as a confirmed strong point (300 LeetCode, ~50 SQL); REST API backend in Node.js/Express that verifies Google ID tokens (authentication), OAuth 2.0, retries with backoff (failure handling); SQL/MySQL/DBMS; LLM project (MediHelp: Llama 2 via LangChain); daily Claude Code use and two Anthropic certifications (responsible GenAI tooling); security background from Google endpoint reviews and Splunk training (secure practices, dashboards, logs); JUnit tests; personal projects. Gaps: no React/Angular; no Docker, CI/CD or production on-call; Java/Python are project-level.",
+    "relevant_experience": [
+      "Accenture (Client: Google) security reviews and JavaScript tools"
+    ],
+    "relevant_projects": [
+      "SpendWise",
+      "MediHelp"
+    ],
+    "skill_gaps": [
+      "React/Angular",
+      "Docker/CI/CD",
+      "production on-call"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-03 (LinkedIn description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_065/resume_v1.tex",
+    "pdf": "resumes/job_065/resume_v1.pdf",
+    "upload_copy": "applications/job_065/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_065/review/review_notes.md",
+    "generated": "2026-12-03",
+    "approved": {
+      "date": "2026-12-03",
+      "by": "user",
+      "note": "\"Approved, signed in\""
+    }
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Apple careers (jobs.apple.com, Apple Account sign-in)",
+    "apply_url": "https://jobs.apple.com/en-in/details/200694892-1052",
+    "filling_log": [
+      {
+        "date": "2026-12-03",
+        "note": "Opened jobs.apple.com Submit CV for 200694892-1052; Apple Account sign-in page shown (email prefilled by the browser). Waiting for the user to sign in."
+      },
+      {
+        "date": "2026-12-03",
+        "note": "User signed in and approved the resume. Replaced the 24 Nov CV with job_065 resume; profile carried over from job_014 (added street address, skills Java/JavaScript/Node.js, LinkedIn and GitHub links). Questions prefilled from last time: 18+ Yes, employed by Apple No, Apple contractor No, authorized Yes, sponsorship No. At Review & Submit; waiting for submit approval."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-03",
+      "by": "Claude on user approval (\"Yes, submit Apple\")",
+      "confirmation": "jobs.apple.com Your Roles: \"Submitted - 3 Dec 2026\", Junior Fullstack Engineer - ETS (200694892).",
+      "resume": "applications/job_065/Animesh_Murai_Resume.pdf"
+    }
+  },
+  "user_comment": "User asked to apply (pasted LinkedIn link) on 2026-12-03, during the auto-pick run.",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-03 (linkedin)",
+    "direct_url": null,
+    "board": "linkedin",
+    "requested_by_user": "2026-12-03 (user pasted the LinkedIn link)",
+    "role_number": "200694892-1052"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Pending proposals approved for job_065 only (2026-12-03).",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}

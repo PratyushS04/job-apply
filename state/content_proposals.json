@@ -192,6 +192,12 @@
           "date": "2026-12-02",
           "artifact": "resumes/job_061/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these three jobs, with ~20 min/week as an estimate) and replied 'approve all resumes'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_065",
+          "date": "2026-12-03",
+          "artifact": "resumes/job_065/resume_v1.pdf",
+          "decision": "approved (user: \"Approved, signed in\")"
         }
       ]
     },
@@ -390,6 +396,12 @@
           "date": "2026-12-02",
           "artifact": "resumes/job_061/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these three jobs, with ~20 min/week as an estimate) and replied 'approve all resumes'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_065",
+          "date": "2026-12-03",
+          "artifact": "resumes/job_065/resume_v1.pdf",
+          "decision": "approved (user: \"Approved, signed in\")"
         }
       ]
     },
@@ -592,6 +604,12 @@
           "date": "2026-12-02",
           "artifact": "resumes/job_061/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these three jobs, with ~20 min/week as an estimate) and replied 'approve all resumes'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_065",
+          "date": "2026-12-03",
+          "artifact": "resumes/job_065/resume_v1.pdf",
+          "decision": "approved (user: \"Approved, signed in\")"
         }
       ]
     },
@@ -984,6 +1002,12 @@
           "date": "2026-12-02",
           "artifact": "resumes/job_061/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these three jobs, with ~20 min/week as an estimate) and replied 'approve all resumes'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_065",
+          "date": "2026-12-03",
+          "artifact": "resumes/job_065/resume_v1.pdf",
+          "decision": "approved (user: \"Approved, signed in\")"
         }
       ]
     },
@@ -1182,6 +1206,12 @@
           "date": "2026-12-02",
           "artifact": "resumes/job_061/resume_v1.pdf",
           "decision": "User reviewed the auto-picked resumes (told approval covers these pending lines for these three jobs, with ~20 min/week as an estimate) and replied 'approve all resumes'. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_065",
+          "date": "2026-12-03",
+          "artifact": "resumes/job_065/resume_v1.pdf",
+          "decision": "approved (user: \"Approved, signed in\")"
         }
       ]
     },

@@ -1,0 +1,87 @@
+{
+  "id": "job_063",
+  "url": "https://in.indeed.com/viewjob?jk=858c32b9c39db7a1",
+  "source": "daily_digest",
+  "created_at": "2026-12-03T02:41:43.358659+00:00",
+  "updated_at": "2026-12-03T09:05:47.181612+00:00",
+  "company": "EmbarkingOnVoyage Digital Solutions",
+  "title": "Software Full Stack Developer Trainee",
+  "location": "Baner, Pune, India (work from office)",
+  "job_type": "fulltime",
+  "description": "**Position:** Software Full Stack Developer Trainee\n\n**Location:** Baner, Pune\n\n**Work Mode:** Work From Office (WFO)\n\n**Experience:** 0\u20131 Year (Freshers Welcome)\n\n**Employment Type:** Full-Time / Trainee\n\n**Job Overview**\n\nWe are looking for enthusiastic and motivated Software Full Stack Developer Trainees who are passionate about software development and eager to build their careers in technology. The ideal candidates should have a strong foundation in programming, basic knowledge of frontend and backend technologies, and a willingness to learn and work on real-world projects.\n\n**Key Responsibilities**\n\n* Develop, test, and maintain responsive web applications.\n* Build user-friendly interfaces using HTML, CSS, JavaScript, and React.js.\n* Assist in developing backend applications using Node.js and Express.js.\n* Create, integrate, and maintain RESTful APIs.\n* Work with databases such as MongoDB, MySQL, or PostgreSQL.\n* Identify and resolve bugs and technical issues.\n* Collaborate with senior developers and cross-functional teams.\n* Write clean, reusable, and maintainable code.\n* Stay updated with emerging technologies and development practices.\n\n**Required Technical Skills**\n\n* Good understanding of HTML5, CSS3, and JavaScript.\n* Basic knowledge of React.js.\n* Familiarity with Node.js and Express.js.\n* Understanding of databases such as MongoDB or MySQL.\n* Basic understanding of REST APIs and JSON.\n* Familiarity with Git and GitHub.\n* Strong programming fundamentals and logical reasoning.\n\n**Eligibility Criteria**\n\n* BE/B.Tech/BCA/B.Sc./MCA in Computer Science, IT, or a related field.\n* Freshers and candidates with up to 1 year of experience can apply.\n* Academic projects, internships, or personal full-stack projects will be an advantage.\n* Strong interest in software development and problem-solving.\n* Good communication skills and ability to work in a team.\n\n**What We Offer**\n\n* Opportunity to work on real-world development projects.\n* Exposure to modern technologies and AI-driven engineering.\n* Learning and development opportunities.\n* Collaborative and growth-oriented work environment.\n* Opportunity to build a strong foundation in full-stack development",
+  "requirements": {
+    "required_skills": [
+      "0-1 year (freshers welcome); BE/B.Tech in CS/IT or related",
+      "HTML5, CSS3, JavaScript",
+      "Basic React.js",
+      "Node.js and Express.js",
+      "MongoDB or MySQL",
+      "REST APIs and JSON",
+      "Git and GitHub",
+      "Programming fundamentals and logical reasoning"
+    ],
+    "preferred_skills": [
+      "Academic, internship or personal full-stack projects",
+      "Communication and teamwork"
+    ],
+    "experience_years": "0-1"
+  },
+  "match": {
+    "score": 64,
+    "reasoning": "Full-stack trainee role (Pune, office, 0-1 yr). Fits: experience range (about 11 months); B.Tech CS; HTML, CSS and JavaScript (internal site page, Apps Script automation); Node.js/Express backend with REST/JSON for SpendWise; MySQL/DBMS; Git and GitHub; DSA as a confirmed strong point. Gaps: no React; no MongoDB. Trainee role: pay not stated and may be below current CTC (4.5 LPA).",
+    "relevant_experience": [
+      "Accenture (Client: Google) JavaScript automation and internal page"
+    ],
+    "relevant_projects": [
+      "SpendWise"
+    ],
+    "skill_gaps": [
+      "React",
+      "MongoDB"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-03 (Indeed description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_063/resume_v1.tex",
+    "pdf": "resumes/job_063/resume_v1.pdf",
+    "upload_copy": "applications/job_063/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_063/review/review_notes.md",
+    "generated": "2026-12-03",
+    "approved": null
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "EOV careers on Keka (eovdigital.keka.com)",
+    "apply_url": "https://eovdigital.keka.com/careers/jobdetails/172216?source=indeed%20job%20posts",
+    "filling_log": [
+      {
+        "date": "2026-12-03",
+        "note": "Prefilled Keka form (resume, details, 0 yrs 11 months, CTC 4.5/9 LPA, 30 days, Pune, fixed parsed job title and education wording). Form lost when the tab was reused; on reopening, the posting returned \"not available anymore\" and is gone from the EOV careers page."
+      }
+    ],
+    "skip_reason": "Posting 172216 removed by EOV on 2026-12-03 before submission."
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-03 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-03 (indeed)",
+    "direct_url": "https://eovdigital.keka.com/careers/jobdetails/172216?source=indeed%20job%20posts",
+    "board": "indeed",
+    "experience_range": "0-1 year",
+    "pay_note": "not stated; trainee role"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Skipped; posting removed.",
+    "proposal_ids": []
+  }
+}
