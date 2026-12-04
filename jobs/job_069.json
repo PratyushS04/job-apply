@@ -1,0 +1,109 @@
+{
+  "id": "job_069",
+  "url": "https://www.linkedin.com/jobs/view/4495458640",
+  "source": "daily_digest",
+  "created_at": "2026-12-04T02:41:36.189358+00:00",
+  "updated_at": "2026-12-04T05:25:56.638119+00:00",
+  "company": "Loylogic",
+  "title": "Java Software Engineer",
+  "location": "Pune, India",
+  "job_type": "fulltime",
+  "description": "Java Software Engineer (Loylogic, Pune, hybrid). Full stack developers with product development experience; Java developer building robust, scalable solutions on a microservice architecture in an Agile team.\nWhat you will do: understand requirements and do implementation design; build robust and scalable solutions; learn and leverage new technologies.\nPrimary: 1 to 3 years of Java programming and implementations using Spring Framework; microservices; Agile delivery; configuration management, test automation, CI/CD and monitoring (Docker, Kubernetes, Jenkins, Ansible, cloud platform services); troubleshoot production issues and root cause analysis.\nPreferred: SaaS on public cloud (AWS, Google, Azure); RDBMS and NoSQL (MySQL, PostgreSQL, MongoDB, Cassandra, DynamoDB); e-commerce platforms; LLM integration in Java (Spring AI, LangChain4j, Amazon Bedrock); AI integration patterns (RAG, embeddings/vector search, tool calling, MCP); AI risks in production (hallucinations, prompt injection, cost, data privacy).\n(Copied from the LinkedIn posting 4495458640 on 2026-12-04; LinkedIn Easy Apply.)",
+  "requirements": {
+    "required_skills": [
+      "1-3 years Java with Spring Framework",
+      "Microservices",
+      "Agile delivery",
+      "CI/CD, test automation, monitoring (Docker, Kubernetes, Jenkins)",
+      "Production troubleshooting and RCA"
+    ],
+    "preferred_skills": [
+      "Public cloud SaaS",
+      "RDBMS/NoSQL (MySQL, PostgreSQL, MongoDB)",
+      "E-commerce",
+      "LLM integration in Java (Spring AI, LangChain4j)",
+      "RAG, tool calling, MCP",
+      "AI risks (prompt injection, hallucination, privacy)"
+    ],
+    "experience_years": "1-3"
+  },
+  "match": {
+    "score": 51,
+    "reasoning": "Java microservices role at a loyalty/points platform in Pune, 1-3 years, with an LLM-integration preference. Fits: Java and SQL/MySQL; DSA; Node.js REST backend; LLM project with LangChain (MediHelp); two Anthropic Claude certifications and daily Claude Code use; security review background (AI risk awareness); troubleshooting tickets. Gaps: no Spring, microservices, Docker/Kubernetes or Jenkins; ~11 months against a 1-year minimum; Java is project-level.",
+    "relevant_experience": [
+      "Accenture (Client: Google)"
+    ],
+    "relevant_projects": [
+      "SpendWise",
+      "MediHelp"
+    ],
+    "skill_gaps": [
+      "Spring",
+      "microservices",
+      "Docker/Kubernetes/Jenkins"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-04 (LinkedIn description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_069/resume_v1.tex",
+    "pdf": "resumes/job_069/resume_v1.pdf",
+    "upload_copy": "applications/job_069/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_069/review/review_notes.md",
+    "generated": "2026-12-04",
+    "approved": {
+      "date": "2026-12-04",
+      "by": "user",
+      "record": "User replied \"approve\" after reviewing the job_067-069 resumes (told approval covers the pending lines for these applications only)."
+    }
+  },
+  "application": {
+    "status": "SUBMITTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "LinkedIn Easy Apply",
+    "apply_url": "https://www.linkedin.com/jobs/view/4495458640",
+    "filling_log": [
+      {
+        "date": "2026-12-04",
+        "note": "LinkedIn Easy Apply: contact info prefilled (asmurai27@gmail.com, +91 8308082999); uploaded job_069 resume (12/4/2026) and selected it; answered commute to Pune = Yes (based on confirmed willingness to relocate to Pune). Hybrid-setting question left for the user. Page 3 of 4, before Review."
+      },
+      {
+        "date": "2026-12-04",
+        "note": "User answered hybrid = Yes and replied \"yes\" to submit. Selected Yes for 'comfortable working in a hybrid setting?', reached Review (4/4), clicked Submit application. LinkedIn showed 'Your application was sent to Loylogic!'."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-04",
+      "by": "Claude on user approval (\"yes\")",
+      "confirmation": "LinkedIn Easy Apply dialog: \"Your application was sent to Loylogic!\" (Java Software Engineer, Pune, job 4495458640).",
+      "resume": "applications/job_069/Animesh_Murai_Resume.pdf"
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-04 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-04 (linkedin)",
+    "direct_url": null,
+    "board": "linkedin",
+    "apply_type": "LinkedIn Easy Apply"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-12-04: user approved the resume and the pending proposal lines for this application only (\"approve\").",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ],
+    "resume_approved": "2026-12-04"
+  }
+}

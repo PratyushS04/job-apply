@@ -1,0 +1,117 @@
+{
+  "id": "job_066",
+  "url": "https://www.linkedin.com/jobs/view/4496931322",
+  "source": "user_link",
+  "created_at": "2026-12-03T13:07:27.199313+00:00",
+  "updated_at": "2026-12-03T13:24:46.622207+00:00",
+  "company": "Apple",
+  "title": "Security Operations (SecOps) Engineer",
+  "location": "Bengaluru, India",
+  "job_type": "fulltime",
+  "description": "Security Operations (SecOps) Engineer (Apple IS&T, Sales and Operations Engineering, Bengaluru). Role Number: 200696589-0321.\nPerform security assessments, support threat modeling, analyze vulnerabilities, improve security controls/gates in CI/CD pipelines, and automate repetitive security operations across cloud, container, application, and infrastructure environments; write code and integrations; explore AI-assisted workflows with access controls, validation, and human oversight.\nResponsibilities: application and infrastructure security assessments and remediation; secure design reviews and threat modeling; CI/CD controls (SAST, DAST, SCA, secrets scanning, container scanning); prioritize findings by risk and business impact; vulnerability management; investigate security events, incident response, root cause analysis; scripts, APIs and automated workflows linking security tools with repositories, pipelines, asset inventory and issue tracking; monitoring, dashboards, alerts and reporting; cloud-native, API, container, Kubernetes and IaC security; evaluate tools and prototype AI-assisted security use cases (deduplication, triage, evidence gathering) under human approval; assess risks in AI-enabled apps and agent workflows (permissions, secrets, data exposure, prompt injection, untrusted tool outputs); document reusable patterns.\nMinimum: 3+ years in security engineering, SecOps, DevSecOps, AppSec, cloud/infrastructure security or related engineering; application and infrastructure security concepts; vulnerability management and one or more of SAST, DAST, SCA, pen testing, container scanning, secrets detection; CI/CD and automated security checks; scripting in Python, Go, Bash or similar, APIs and integration troubleshooting; explain risk and collaborate on remediation.\nPreferred: AWS or GCP; containers and Kubernetes security; Linux, networking, TLS, DNS, IAM, secrets management; communication; OWASP Top 10; PKI, encryption, zero trust; end-to-end security workflow improvement; CS/CE/Cybersecurity degree; Splunk, OpenSearch, Grafana; threat modeling; incident response and RCA; security dashboards and reporting; AI-assisted development or security workflows and agent automation; supply-chain security (SBOMs, provenance, signed builds); LLM and AI agent security (least privilege, prompt injection, tool access, auditability); Security+ or equivalent.\n(Copied from the LinkedIn posting 4496931322 on 2026-12-03.)",
+  "requirements": {
+    "required_skills": [
+      "3+ years in security engineering, SecOps, DevSecOps, AppSec or related engineering",
+      "Application and infrastructure security concepts",
+      "Vulnerability management; SAST/DAST/SCA/pen testing/container or secrets scanning",
+      "CI/CD platforms and automated security checks",
+      "Scripting in Python, Go, Bash or similar; APIs and integrations",
+      "Explain risk and collaborate on remediation"
+    ],
+    "preferred_skills": [
+      "AWS or GCP",
+      "Containers and Kubernetes security",
+      "Linux, networking, TLS, DNS, IAM, secrets management",
+      "OWASP Top 10",
+      "Splunk, OpenSearch, Grafana",
+      "Threat modeling",
+      "Incident response and RCA",
+      "Security dashboards and reporting",
+      "AI-assisted security workflows and agent automation",
+      "LLM and AI agent security",
+      "Security+ or equivalent"
+    ],
+    "experience_years": "3+"
+  },
+  "match": {
+    "score": 52,
+    "reasoning": "Strong domain overlap but below the experience bar. Fits: reviews endpoint security for third-party generative AI tools for Google's security team through Accenture (~1,000 tickets since March 2026), which maps to assessments, finding analysis and explaining risk; Accenture SIEM training with Splunk (SPL, dashboards, alert tuning, log analysis), NIST incident response, threat intelligence (MISP, TAXII); JavaScript automation of a repetitive team task; Node.js backend that verifies Google ID tokens, OAuth 2.0; Python/Java/JS/SQL; two Anthropic Claude certifications and daily Claude Code use (AI-assisted workflows). Gaps: posting asks 3+ years (candidate has about 11 months); no hands-on SAST/DAST/SCA, CI/CD security gates, cloud, containers or Kubernetes; no Go/Bash evidence.",
+    "relevant_experience": [
+      "Accenture (Client: Google) endpoint security reviews",
+      "Accenture SIEM/Splunk training"
+    ],
+    "relevant_projects": [
+      "SpendWise (token verification, OAuth 2.0)",
+      "MediHelp (LLM)"
+    ],
+    "skill_gaps": [
+      "3+ years experience",
+      "SAST/DAST/SCA and CI/CD security gates",
+      "AWS/GCP, containers, Kubernetes",
+      "Go/Bash"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-03 (LinkedIn description)"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_066/resume_v1.tex",
+    "pdf": "resumes/job_066/resume_v1.pdf",
+    "upload_copy": "applications/job_066/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_066/review/review_notes.md",
+    "generated": "2026-12-03",
+    "approved": {
+      "date": "2026-12-03",
+      "by": "user",
+      "record": "User replied \"submit\" after reviewing the job_066 resume (told approval covers the pending lines for this application only)."
+    }
+  },
+  "application": {
+    "status": "SUBMITTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Apple careers (jobs.apple.com, Apple Account sign-in)",
+    "apply_url": "https://jobs.apple.com/en-in/details/200696589-0321",
+    "filling_log": [
+      {
+        "date": "2026-12-03",
+        "note": "Signed-in Apple session carried over. Replaced the job_065 CV with the job_066 resume (uploaded 3 Dec 2026 18:39). Profile carried over unchanged from job_065. Questions prefilled from last time: 18+ Yes, employed by Apple No, Apple contractor No, authorized Yes, sponsorship No; gender self-disclosure Male (consented earlier). At Review & Submit; waiting for resume and submit approval."
+      },
+      {
+        "date": "2026-12-03",
+        "note": "User replied \"submit\". Clicked Submit on Review & Submit; Your Roles shows \"Submitted - 3 Dec 2026\" for Security Operations (SecOps) Engineer (200696589)."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-03",
+      "by": "Claude on user approval (\"submit\")",
+      "confirmation": "jobs.apple.com Your Roles: \"Submitted - 3 Dec 2026\", Security Operations (SecOps) Engineer (200696589), Bengaluru.",
+      "resume": "applications/job_066/Animesh_Murai_Resume.pdf"
+    }
+  },
+  "user_comment": "User asked to apply (pasted LinkedIn link) on 2026-12-03.",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "user pasted LinkedIn link 2026-12-03",
+    "board": "linkedin",
+    "role_number": "200696589-0321",
+    "direct_url": "https://jobs.apple.com/en-in/details/200696589-0321"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-12-03: user approved the resume for job_066 (application-only approval of the pending proposals).",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007",
+      "am-exp-training-005"
+    ]
+  }
+}

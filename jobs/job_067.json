@@ -1,0 +1,110 @@
+{
+  "id": "job_067",
+  "url": "https://in.indeed.com/viewjob?jk=b5d4eceba9048edd",
+  "source": "daily_digest",
+  "created_at": "2026-12-04T02:41:36.184808+00:00",
+  "updated_at": "2026-12-04T05:31:33.108265+00:00",
+  "company": "Visa",
+  "title": "SW Engineer (6 to 24 months, Java, GenAI)",
+  "location": "Bengaluru, India",
+  "job_type": "fulltime",
+  "description": "**About Us**  \nVisa is a world leader in payments technology, facilitating transactions between consumers, merchants, financial institutions and government entities across more than 200 countries and territories, dedicated to uplifting everyone, everywhere by being the best way to pay and be paid.\n\nAt Visa, you'll have the opportunity to create impact at scale \u2014 tackling meaningful challenges, growing your skills and seeing your contributions impact lives around the world.\n\nJoin Visa and do work that matters \u2013 to you, to your community, and to the world. Progress starts with you.\n\n**Job Description**\n\nRole Summary:\n\nVisa Technology is a global community of engineers, architects, and technology professionals solving complex challenges in payments and commerce.\n\nOur engineers work on highly distributed, secure, resilient, and scalable platforms supporting payment processing, real-time payments, new payment flows, data solutions, cybersecurity, and consumer and B2B experiences.\n\nAs a Software Engineer, you will be part of a cross-functional engineering team responsible for designing, developing, testing, and operating high-quality software solutions.\n\nYou will work on challenging technical problems, build scalable backend services, contribute to technical design decisions, and continuously improve the quality and reliability of the platforms you support.\n\nThis is a hands-on engineering role for someone who enjoys solving problems, writing high-quality code, learning new technologies, and taking ownership of software from development through production.\n\nWe are looking for a versatile, curious, and motivated Software Engineer who enjoys building reliable, scalable, and secure applications.You will collaborate with engineers, Product Owners, Architects, DevOps/SRE, and Test Engineering teams to translate business requirements into well-designed software solutions.\n\nYou will have opportunities to work with modern technologies including Java, Spring Boot, microservices, Kafka, Docker, Kubernetes, cloud platforms, and Generative AI-assisted development while contributing to platforms operating at global scale.\n\nAs you grow in the role, you will take increasing ownership of application components, technical designs, and engineering decisions while learning from experienced engineers and technical leaders.\n\nWhat You'll Work On\n\nAs a Software Engineer, you will:\n\n* Design, develop, test, deploy, and support scalable and reliable backend applications and services.\n* Build applications using technologies such as Java, Spring Boot, REST APIs, microservices, Kafka, relational databases, Docker, and Kubernetes.\n* Translate functional requirements into well-structured technical designs and implementations.\n* Develop secure, maintainable, reusable, and production-quality code.\n* Build and enhance APIs, services, application components, and data integrations.\n* Understand and incorporate non-functional requirements such as performance, scalability, availability, security, and resiliency into application design.\n* Develop automated unit, integration, functional, and regression tests to ensure software quality.\n* Participate actively in design reviews, code reviews, technical discussions, and Agile ceremonies.\n* Troubleshoot application issues and contribute to production incident investigation and resolution.\n* Continuously improve existing applications by addressing technical debt, performance, automation, code quality, and operational reliability.\n* Explore and use modern engineering tools, including Generative AI-based development tools, to improve developer productivity and software quality.\n\nEssential Functions:\n\nSoftware Design & Development:\n\n* Understand business and functional requirements and translate them into technical designs and working software.\n* Design and develop application components and services that are scalable, secure, maintainable, testable, and reusable.\n* Write clean, efficient, and production-quality code that follows established coding standards and engineering best practices.\n* Develop and maintain RESTful APIs and microservices using modern backend technologies.\n* Create appropriate data models and develop efficient database queries.\n* Understand existing architecture and identify the impact of proposed changes across dependent components and services.\n* Participate in technical design discussions and clearly communicate implementation approaches, dependencies, risks, and trade-offs.\n\nQuality & Test Automation:\n\n* Develop comprehensive unit, integration, functional, and automated tests as part of feature development.\n* Build automated testing using frameworks such as JUnit and Karate.\n* Participate in peer code reviews and incorporate feedback to improve overall software quality.\n* Ensure appropriate test coverage for new functionality and defect fixes.\n* Work closely with Test Engineering teams to improve overall test strategy and automation.\n\nProduction & Operational Excellence:\n\n* Build applications with production readiness in mind, including appropriate logging, monitoring, telemetry, exception handling, and alerting.\n* Troubleshoot defects and production issues using application logs, monitoring tools, and system telemetry.\n* Contribute to root-cause analysis and implement sustainable fixes rather than short-term workarounds.\n* Identify opportunities to improve application performance, availability, reliability, and operational efficiency.\n\nEngineering Excellence:\n\n* Follow established software engineering standards covering coding, security, testing, documentation, version control, and deployment.\n* Participate constructively in code reviews and design reviews.\n* Identify opportunities for code reuse, automation, simplification, and technical debt reduction.\n* Build software with security and data protection requirements incorporated from the beginning of development.\n* Contribute to continuous improvements in development processes, CI/CD pipelines, test automation, and developer productivity.\n\nCollaboration & Ownership:\n\n* Collaborate effectively with Product Owners, Architects, Software Engineers, DevOps/SRE, and Test Engineering teams.\n* Take ownership of assigned features and components from requirement clarification through implementation, testing, deployment, and production support.\n* Communicate technical issues, risks, dependencies, and progress clearly and proactively.\n* Work independently on well-defined problems while seeking guidance from senior engineers when required.\n* Share technical knowledge and contribute positively to the broader engineering team.\n\nGenerative AI & Continuous Learning:\n\n* Learn and apply Generative AI and AI-assisted software development tools to improve engineering productivity.\n* Use AI appropriately across areas such as coding, testing, debugging, documentation, code understanding, and development automation.\n* Understand the importance of security, privacy, intellectual property, and responsible AI practices when using AI-assisted development tools.\n* Continuously build expertise in relevant technologies, engineering practices, and application architecture.\n\nThe Skills You Bring\n\nStrong Engineering Fundamentals:\n\nA solid understanding of object-oriented programming, algorithms, data structures, APIs, databases, distributed application concepts, and software design principles.\n\nHands-on Development:\n\nStrong hands-on experience building backend applications using Java, Spring Boot, microservices, and RESTful APIs.\n\nQuality Mindset:\n\nYou consider testing, security, error handling, maintainability, and observability part of development rather than activities performed after coding is complete.\n\nProblem Solving:\n\nAbility to analyze technical problems systematically, identify root causes, evaluate possible approaches, and implement effective solutions.\n\nProduction Ownership:\n\nYou understand that engineering responsibility continues after deployment and take ownership of how your applications perform and behave in production.\n\nCollaboration:\n\nAbility to work effectively with Product, Engineering, Architecture, Test Engineering, and DevOps/SRE teams to deliver end-to-end solutions.\n\nCommunication:\n\nAbility to clearly communicate technical ideas, challenges, dependencies, and implementation decisions to other engineers and stakeholders.\n\nLearning Mindset:\n\nCuriosity and willingness to continuously learn technologies such as Kafka, Kubernetes, Docker, cloud platforms, observability technologies, and Generative AI.\n\nWhat Success Looks Like\n\nA successful Software Engineer in this role will:\n\n* Consistently deliver high-quality, tested, and maintainable code.\n* Independently own features and application components from development through production.\n* Build a strong understanding of the systems and business capabilities they support.\n* Make sound technical decisions within their area of responsibility.\n* Develop software with scalability, security, reliability, and operability in mind.\n* Diagnose application and production issues effectively and drive them toward permanent resolution.\n* Actively contribute to design discussions, code reviews, testing, and engineering improvements.\n* Improve team productivity through automation, reusable solutions, and effective use of modern development tools.\n* Demonstrate continuous technical growth and progressively take ownership of more complex engineering problems.\n* Be a dependable and collaborative member of the engineering team.\n\nCandidate Profile\n\nWe do not expect every candidate to have experience with every technology or domain listed above.\n\nStrong candidates will demonstrate solid software engineering fundamentals, hands-on coding ability, a quality-focused mindset, curiosity, and the ability to learn new technologies quickly.\n\nPrevious payments experience is beneficial but not required. Experience developing distributed, transactional, real-time, financial, or other high-availability applications is valuable.\n\nVisa requires at least 3 days in office, expectations of these days will be confirmed by your Hiring Manager.\n\n**Qualifications**\n\nBasic Qualifications:\n\n* 6 to 24 months of relevant software development experience with a Bachelor\u2019s degree in Computer Science, Computer Engineering, Information Technology, or a related technical field, or relevant experience with an advanced degree.\n* Strong hands-on experience developing backend applications using Java 17 or later, Spring Boot, microservices architecture, and RESTful APIs.\n* Solid understanding of object-oriented programming, data structures, algorithms, software design principles, and common design patterns.\n* Working knowledge of relational databases, including data modeling and the ability to develop efficient SQL queries.\n* Experience developing unit, integration, and automated tests using frameworks such as JUnit and Karate.\n* Working knowledge of event streaming and messaging technologies such as Apache Kafka.\n* Hands-on experience with Docker and working knowledge of container orchestration technologies such as Kubernetes.\n* Familiarity with application and web server technologies such as Tomcat and Apache.\n* Experience with development and engineering tools such as Maven, NPM, Git, Bitbucket, and JIRA.\n* Ability to understand business and functional requirements and translate them into technical designs, application components, APIs, and process flows.\n* Strong hands-on coding and debugging skills, with the ability to develop production-quality software as well as proof-of-concepts (POCs) when required.\n* Understanding of non-functional requirements, including performance, scalability, availability, resiliency, security, and maintainability.\n* Experience troubleshooting application issues using logs, monitoring, telemetry, and other diagnostic information.\n* Good understanding of Agile development methodologies and the end-to-end Software Development Life Cycle (SDLC).\n* Strong analytical and problem-solving skills with a proactive, collaborative, and ownership-driven mindset.\n* Good written and verbal communication skills and the ability to work effectively with Product, Engineering, Architecture, Test Engineering, and DevOps/SRE teams.\n* Working knowledge of Generative AI and AI-assisted software development, particularly its practical application across the SDLC for areas such as coding, testing, debugging, documentation, and developer productivity.\n\nPreferred Qualifications:\n\n* Experience developing high-volume, low-latency, real-time, or event-driven applications.\n* Experience building distributed systems and microservices in production environments.\n* Working knowledge of public cloud platforms and cloud-native application development.\n* Experience with CI/CD pipelines, automated deployments, and modern DevOps practices.\n* Familiarity with production observability practices covering logging, metrics, monitoring, tracing, and alerting.\n* Experience in payments, financial technology, transactional platforms, or other mission-critical systems is beneficial but not required.\n* Demonstrated interest in continuously learning and applying emerging technologies, engineering practices, automation, and Generative AI to improve software quality and developer productivity.\n\n**Visa is an EEO Employer**\n\nQualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability or protected veteran status. Visa will also consider for employment qualified applicants with criminal histories in a manner consistent with EEOC guidelines and applicable local law.",
+  "requirements": {
+    "required_skills": [
+      "6-24 months software development, B.Tech CS or related",
+      "Java 17+, Spring Boot, microservices, REST APIs",
+      "OOP, data structures, algorithms, design patterns",
+      "Relational databases and SQL",
+      "JUnit / Karate tests",
+      "Kafka",
+      "Docker, Kubernetes",
+      "Maven, NPM, Git, JIRA",
+      "Troubleshooting with logs and monitoring",
+      "GenAI and AI-assisted development across the SDLC"
+    ],
+    "preferred_skills": [
+      "Event-driven or real-time systems",
+      "Distributed systems in production",
+      "Public cloud",
+      "CI/CD",
+      "Observability",
+      "Payments/fintech"
+    ],
+    "experience_years": "0.5-2"
+  },
+  "match": {
+    "score": 56,
+    "reasoning": "Early-career Java backend role (6-24 months) with a GenAI focus in Bengaluru. Fits: experience band; Java, SQL and REST APIs; DSA strength (300 LeetCode, ~50 SQL); JUnit tests; Node.js REST backend with token verification, retries and backoff; security mindset from Google endpoint reviews; troubleshooting from ~1,000 tickets; daily Claude Code use and two Anthropic certifications (AI-assisted development). Gaps: no Spring Boot, microservices, Kafka, Docker or Kubernetes; Java is project-level.",
+    "relevant_experience": [
+      "Accenture (Client: Google) security reviews and JavaScript tools"
+    ],
+    "relevant_projects": [
+      "SpendWise",
+      "MediHelp"
+    ],
+    "skill_gaps": [
+      "Spring Boot",
+      "Kafka",
+      "Docker/Kubernetes",
+      "microservices"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-04"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_067/resume_v1.tex",
+    "pdf": "resumes/job_067/resume_v1.pdf",
+    "upload_copy": "applications/job_067/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_067/review/review_notes.md",
+    "generated": "2026-12-04",
+    "approved": {
+      "date": "2026-12-04",
+      "by": "user",
+      "record": "User replied \"approve\" after reviewing the job_067-069 resumes."
+    }
+  },
+  "application": {
+    "status": "SKIPPED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Visa Workday (visa.wd5.myworkdayjobs.com)",
+    "apply_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/SW-Engineer--6-to-24-months--Java--GenAI-_REF090927W",
+    "filling_log": [
+      {
+        "date": "2026-12-04",
+        "note": "Opened Visa Workday REF090927W (posted today), declined non-essential cookies, chose Autofill with Resume; step 1 is Create Account/Sign In. Waiting for the user to sign in or approve creating a Visa Workday account."
+      },
+      {
+        "date": "2026-12-04",
+        "note": "User created a Visa Workday account (asmurai27@gmail.com) and signed in. Uploaded the job_067 resume on Autofill with Resume; Continue returned 'Something went wrong' (Error VPS). On reload the posting page said 'The page you are looking for doesn't exist'; searching REF090927W on visa.wd5 returned 0 jobs. Posting was taken down on 2026-12-04 before the application was submitted."
+      }
+    ]
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-04 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-04 (indeed)",
+    "direct_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/SW-Engineer--6-to-24-months--Java--GenAI-_REF090927W",
+    "board": "indeed",
+    "req_id": "REF090927W"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-12-04: user approved the resume and the pending proposal lines for this application only (\"approve\").",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ],
+    "resume_approved": "2026-12-04"
+  },
+  "skip_reason": "Posting REF090927W removed from Visa careers on 2026-12-04 during the application (0 results for the requisition). Not submitted."
+}

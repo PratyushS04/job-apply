@@ -1,0 +1,112 @@
+{
+  "id": "job_068",
+  "url": "https://in.indeed.com/viewjob?jk=7e446c15592f5341",
+  "source": "daily_digest",
+  "created_at": "2026-12-04T02:41:36.189358+00:00",
+  "updated_at": "2026-12-04T05:38:12.138276+00:00",
+  "company": "Siemens",
+  "title": "Software Engineer - Backend",
+  "location": "Pune, India",
+  "job_type": "fulltime",
+  "description": "**Siemens Digital Industries Software** is a leading provider of solutions for the design, simulation, and manufacture of products across many different industries. Formula 1 cars, skyscrapers, ships, space exploration vehicles, and many of the objects we see in our daily lives are being conceived and manufactured using our Product Lifecycle Management (PLM) software.\n\nAbout the role\n\nJoin our engineering software team and help create solutions that support simulation and engineering workflows. You\u2019ll collaborate with software developers and product managers to turn engineering needs and user feedback into reliable, easy-to-use software.\n\nThis role brings together software development and engineering knowledge, with opportunities to contribute across the development lifecycle and work with a range of technologies.\n\n**What you\u2019ll do**\n\nYou\u2019ll design, develop, and maintain software for engineering applications, creating code that is reliable, reusable, and easy to maintain.\n\nWorking closely with development teams and product managers, you\u2019ll turn engineering requirements and user needs into practical software solutions.\n\nAs part of an Agile/Kanban environment, you\u2019ll contribute to code reviews,\n\ndevelopment discussions, testing, debugging, and software improvements.\n\nYou\u2019ll take part in user testing and use feedback to improve applications and interfaces. You\u2019ll also investigate technical issues, explore solutions, and contribute ideas that improve the quality and usability of our software.\n\n**What you bring**\n\n* A degree in Mechanical, Aerospace, Chemical, Computer Engineering, or a related technical field.\n* Professional experience in software development, with the ability to take ownership of software solutions from development through delivery.\n* Programming experience with Python and/or C++, with Python particularly relevant to this role.\n* Knowledge of data structures and algorithms, together with experience in debugging, troubleshooting, and engineering simulation processes.\n* Experience with databases and microservices, and familiarity with technologies such as Docker and Kubernetes. Exposure to graph databases is a plus.\n* Familiarity with tools such as Git, Jira, and Confluence, and the ability to communicate and collaborate effectively with colleagues from different disciplines.\n\n**Why Us?**\n\nAt Siemens Software, flexibility is how we work\u2014hybrid by default, built on trust and autonomy. Together, 30,000 people across more than 200 countries build technology that shapes the real world. You'll grow through real projects, strong technical peers, and global mobility, backed by the scale and benefits of an industrial software leader. We're committed to equality and inclusion, and we hire based on merit, skills, and impact. Bring your curiosity and creativity and help us shape tomorrow!\n\n**Our Commitment to Equity and Inclusion**\n\nWe value your unique identity and perspective. We are fully committed to providing equitable opportunities and building a workplace that reflects the diversity of society, while ensuring that we attract the best talent based on qualifications, skills, and experiences. We welcome you to bring your authentic self and transform the everyday with us.",
+  "requirements": {
+    "required_skills": [
+      "Degree in Computer Engineering or related",
+      "Professional software development experience",
+      "Python and/or C++ (Python especially)",
+      "Data structures and algorithms; debugging and troubleshooting",
+      "Databases and microservices; Docker, Kubernetes",
+      "Git, Jira, Confluence"
+    ],
+    "preferred_skills": [
+      "Engineering simulation processes",
+      "Graph databases"
+    ],
+    "experience_years": "not stated (Experienced Professional)"
+  },
+  "match": {
+    "score": 52,
+    "reasoning": "Python/C++ backend role on Siemens simulation software in Pune; years not stated (portal level 'Experienced Professional'). Fits: Python and C++; DSA strength (300 LeetCode); SQL/MySQL/DBMS; Python LLM project (MediHelp); debugging and troubleshooting from ~1,000 security tickets; Node.js REST backend; Git. Gaps: no microservices, Docker or Kubernetes; no engineering-simulation background; Python is project-level; 'Experienced Professional' may expect more than 11 months.",
+    "relevant_experience": [
+      "Accenture (Client: Google) security reviews"
+    ],
+    "relevant_projects": [
+      "MediHelp",
+      "SpendWise"
+    ],
+    "skill_gaps": [
+      "microservices",
+      "Docker/Kubernetes",
+      "simulation domain"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-04"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_068/resume_v1.tex",
+    "pdf": "resumes/job_068/resume_v1.pdf",
+    "upload_copy": "applications/job_068/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_068/review/review_notes.md",
+    "generated": "2026-12-04",
+    "approved": {
+      "date": "2026-12-04",
+      "by": "user",
+      "record": "User replied \"approve\" after reviewing the job_067-069 resumes."
+    }
+  },
+  "application": {
+    "status": "SUBMITTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Siemens Careers Marketplace (jobs.siemens.com)",
+    "apply_url": "https://jobs.siemens.com/externaljobs/JobDetail/527661?source=Indeed",
+    "filling_log": [
+      {
+        "date": "2026-12-04",
+        "note": "Opened Siemens Careers Marketplace 527661 (Pune, Office/Site only), rejected non-essential cookies, chose Upload file and attached the job_068 resume. Next step creates a Siemens account (or the user logs in). Waiting for the user."
+      },
+      {
+        "date": "2026-12-04",
+        "note": "User approved creating a Siemens account; I filled the registration from the CV parse and corrected it (citizenship India, Telangana address, education copied from education.json, experience bullets from the resume, current position Yes; removed unsupported skill tags JUnit, Foreign Languages, Management, Transactions; declined Siemens news; visibility limited to this job). User set the password and validated the email. Global questions: legally eligible Yes (Indian citizen), expected minimum annual salary 900000 INR (screening_answers expected_ctc 9 LPA), PwC left unticked. Truthfulness declaration left unticked pending user consent. Saved as draft."
+      },
+      {
+        "date": "2026-12-04",
+        "note": "User said \"Yes, tick it\": ticked the truthfulness declaration. Country questions: Date of Birth optional, left blank. No job-specific questions. User replied \"Yes, submit Siemens\"; clicked Submit. Page: \"Thank you for applying for Software Engineer - Backend\". Post-apply feedback survey not answered."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-04",
+      "by": "Claude on user approval (\"Yes, submit Siemens\")",
+      "confirmation": "jobs.siemens.com My Applications: Software Engineer - Backend, 527661, status \"Application Received\".",
+      "resume": "applications/job_068/Animesh_Murai_Resume.pdf"
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-04 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-04 (indeed)",
+    "direct_url": "https://jobs.siemens.com/externaljobs/JobDetail/527661?source=Indeed",
+    "board": "indeed",
+    "siemens_job_id": "527661",
+    "experience_level": "Experienced Professional",
+    "work_mode": "Office/Site only"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-12-04: user approved the resume and the pending proposal lines for this application only (\"approve\").",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ],
+    "resume_approved": "2026-12-04"
+  }
+}
