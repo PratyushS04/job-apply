@@ -1,0 +1,113 @@
+{
+  "id": "job_070",
+  "url": "https://in.indeed.com/viewjob?jk=72725126e0c2adc9",
+  "source": "daily_digest",
+  "created_at": "2026-12-05T12:34:01.746591+00:00",
+  "updated_at": "2026-12-05T12:49:53.581404+00:00",
+  "company": "Aon",
+  "title": "Software Engineer",
+  "location": "Bengaluru, India",
+  "job_type": "fulltime",
+  "description": "Posting Description:\n\n**Job Title- Software Engineer**\n\n**Position type-** Full Time\n\n**Working style-** Hybrid\n\n**Required education and certifications critical for the role -** Bachelor's or Master's degree\n\nJob Summary\\*\\*  \n  \nWe are seeking a talented and motivated Software Engineer to join our dynamic team at Aon Service Corporation. In this role, you will contribute to the design, development, and integration of cutting-edge software solutions, leveraging modern technologies and agile methodologies to deliver high-quality products.  \n  \nJob Responsibilities\\*\\*  \n  \n\n* Design, develop, test, deploy, and maintain robust and scalable software applications using C++, Java, Python, and JavaScript.\n* Participate actively in all phases of the software development lifecycle, adhering to Agile Scrum development principles.\n* Collaborate with cross-functional teams to define, design, and ship new features and enhancements.\n* Implement and manage continuous integration pipelines using tools like Jenkins and Docker.\n* Develop and integrate solutions within cloud computing environments.\n* Contribute to system integration efforts, ensuring seamless communication between various software components.\n* Utilize Linux environments for development, deployment, and troubleshooting.\n* Apply machine learning concepts and techniques to enhance software capabilities where applicable.\n* Document software designs, technical specifications, and operational procedures.\n* Troubleshoot and debug complex software issues, providing timely resolutions.\n* Actively participate in code reviews to ensure code quality and adherence to best practices.\n* Utilize Atlassian JIRA for issue tracking, project management, and collaboration.\n\n  \nJob Qualifications\\*\\*  \n  \n\n* Bachelor's degree in Computer Science, Software Engineering, or a related technical field.\n* Proven experience with Agile Methodology and Agile Scrum Development.\n* Strong proficiency in C++ Programming Language, Java (Programming Language), and Python (Programming Language).\n* Experience with JavaScript is highly desirable.\n* Familiarity with Cloud Computing platforms and concepts.\n* Demonstrated experience with Continuous Integrations tools such as Jenkins (Software).\n* Practical experience with Docker (Software) for containerization.\n* Proficiency in Linux operating systems.\n* Understanding of Machine Learning (ML) principles and applications.\n* Solid understanding of Software Design principles and patterns.\n* Experience with System Integration.\n* Familiarity with Atlassian JIRA for project management.\n* Excellent problem-solving skills and attention to detail.\n* Strong communication and teamwork abilities.",
+  "requirements": {
+    "required_skills": [
+      "Bachelor's in CS or related",
+      "Agile Scrum",
+      "C++, Java and Python",
+      "JavaScript (highly desirable)",
+      "Cloud computing",
+      "Jenkins CI",
+      "Docker",
+      "Linux",
+      "Machine learning principles",
+      "Software design principles and patterns",
+      "System integration",
+      "Atlassian JIRA"
+    ],
+    "preferred_skills": [],
+    "experience_years": "not stated"
+  },
+  "match": {
+    "score": 58,
+    "reasoning": "General software engineer role at Aon Service Corporation in Bengaluru (hybrid) asking for C++, Java, Python and JavaScript plus ML understanding. Fits: C++ is the candidate's strongest language with DSA strength (300 LeetCode); Java and Kotlin/Swift mobile work; Python ML project (MediHelp: PaddleOCR, LangChain, Llama 2) and scikit-learn/Pandas/NumPy; JavaScript tools at work and a Node.js REST backend; B.Tech CS (AI & ML). Gaps: no Jenkins, Docker, Linux administration, cloud platform deployment beyond Google Cloud Pub/Sub, or JIRA/Agile Scrum stated in the profile.",
+    "relevant_experience": [
+      "Accenture (Client: Google) security reviews and JavaScript tools"
+    ],
+    "relevant_projects": [
+      "MediHelp",
+      "SpendWise"
+    ],
+    "skill_gaps": [
+      "Jenkins",
+      "Docker",
+      "Linux",
+      "JIRA/Agile Scrum"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-05"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_070/resume_v1.tex",
+    "pdf": "resumes/job_070/resume_v1.pdf",
+    "upload_copy": "applications/job_070/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_070/review/review_notes.md",
+    "generated": "2026-12-05",
+    "approved": {
+      "date": "2026-12-05",
+      "by": "user",
+      "record": "User replied \"Approve, tick consent\" after reviewing the job_070 resume."
+    }
+  },
+  "application": {
+    "status": "SKIPPED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Aon careers (iCIMS, india-careers-aon.icims.com)",
+    "apply_url": "https://india-careers-aon.icims.com/jobs/114296/job",
+    "filling_log": [
+      {
+        "date": "2026-12-05",
+        "note": "iCIMS posting 2592052 (IN-KA-Bengaluru, hybrid). Clicked Apply; Enter Your Information page: email filled (asmurai27@gmail.com). Stopped at Aon Recruitment Privacy Notice consent (collection/use, disclosure to third parties, cross-border transfer): consent dropdown and confirmation checkbox left for the user."
+      },
+      {
+        "date": "2026-12-05",
+        "note": "User said \"Approve, tick consent\". Privacy consent: chose \"processed for this job only\" and ticked the confirmation. Candidate Profile: uploaded the job_070 resume (parsed). Fixed parse errors: deleted two bogus education entries made from certification dates; education set to Shri Ramdeobaba College of Engineering and Management (typed in School If Not Listed), Bachelor of Technology, Computer Science Engineering, Nagpur, Maharashtra, India, graduated May 2025 (day left blank); experience state Andhra Pradesh -> Telangana, start Jan 2026 (day blank), description cleaned, salary left blank (currency INR); address line and PIN added, state Telangana. Text messages: No. Source: Aon Career Site (Indeed not offered). Preferred name Animesh Murai, DOB 27 Feb 2004 (required), nationality Indian, skills Java and SQL. Left for user: password x2 (creates iCIMS account), Marital Status, Gender, PAN ID (government ID). Step 2 Candidate Questions not yet seen."
+      },
+      {
+        "date": "2026-12-05",
+        "note": "User answered \"Unmarried, Male\"; set Marital Status Unmarried and Gender Male. Remaining for user: password x2 and PAN ID."
+      },
+      {
+        "date": "2026-12-05",
+        "note": "Aon requires a PAN ID on the candidate profile (or all 5s only if the applicant has no PAN). User did not want to submit a PAN and said \"skip\". Closed the tab before Submit profile; no Aon account created, nothing submitted."
+      }
+    ]
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-05 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SKIPPED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-05 (indeed)",
+    "direct_url": "https://india-careers-aon.icims.com/jobs/114296/job?utm_source=indeed_integration&iis=Job%20Board&iisn=Indeed&indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+    "board": "indeed",
+    "req_id": "114296"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-12-05: user approved the resume and the pending proposal lines for this application only.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ],
+    "resume_approved": "2026-12-05"
+  },
+  "skip_reason": "User chose not to provide PAN, which Aon requires on the iCIMS candidate profile (2026-12-05). Not submitted."
+}

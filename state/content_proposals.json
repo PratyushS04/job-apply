@@ -222,6 +222,18 @@
           "date": "2026-12-04",
           "artifact": "resumes/job_069/resume_v1.pdf",
           "decision": "User reviewed the job_067-069 resumes (told approval covers these pending lines for these three applications only) and replied \"approve\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_070",
+          "date": "2026-12-05",
+          "artifact": "resumes/job_070/resume_v1.pdf",
+          "decision": "User reviewed the job_070 resume (told approval covers these pending lines for this application only) and replied \"Approve, tick consent\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_071",
+          "date": "2026-12-06",
+          "artifact": "resumes/job_071/resume_v1.pdf",
+          "decision": "User reviewed the job_071 resume (told approval covers these pending lines for this application only) and replied \"apply\". Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -450,6 +462,18 @@
           "date": "2026-12-04",
           "artifact": "resumes/job_069/resume_v1.pdf",
           "decision": "User reviewed the job_067-069 resumes (told approval covers these pending lines for these three applications only) and replied \"approve\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_070",
+          "date": "2026-12-05",
+          "artifact": "resumes/job_070/resume_v1.pdf",
+          "decision": "User reviewed the job_070 resume (told approval covers these pending lines for this application only) and replied \"Approve, tick consent\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_071",
+          "date": "2026-12-06",
+          "artifact": "resumes/job_071/resume_v1.pdf",
+          "decision": "User reviewed the job_071 resume (told approval covers these pending lines for this application only) and replied \"apply\". Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -682,6 +706,18 @@
           "date": "2026-12-04",
           "artifact": "resumes/job_069/resume_v1.pdf",
           "decision": "User reviewed the job_067-069 resumes (told approval covers these pending lines for these three applications only) and replied \"approve\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_070",
+          "date": "2026-12-05",
+          "artifact": "resumes/job_070/resume_v1.pdf",
+          "decision": "User reviewed the job_070 resume (told approval covers these pending lines for this application only) and replied \"Approve, tick consent\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_071",
+          "date": "2026-12-06",
+          "artifact": "resumes/job_071/resume_v1.pdf",
+          "decision": "User reviewed the job_071 resume (told approval covers these pending lines for this application only) and replied \"apply\". Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -1110,6 +1146,18 @@
           "date": "2026-12-04",
           "artifact": "resumes/job_069/resume_v1.pdf",
           "decision": "User reviewed the job_067-069 resumes (told approval covers these pending lines for these three applications only) and replied \"approve\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_070",
+          "date": "2026-12-05",
+          "artifact": "resumes/job_070/resume_v1.pdf",
+          "decision": "User reviewed the job_070 resume (told approval covers these pending lines for this application only) and replied \"Approve, tick consent\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_071",
+          "date": "2026-12-06",
+          "artifact": "resumes/job_071/resume_v1.pdf",
+          "decision": "User reviewed the job_071 resume (told approval covers these pending lines for this application only) and replied \"apply\". Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -1338,6 +1386,18 @@
           "date": "2026-12-04",
           "artifact": "resumes/job_069/resume_v1.pdf",
           "decision": "User reviewed the job_067-069 resumes (told approval covers these pending lines for these three applications only) and replied \"approve\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_070",
+          "date": "2026-12-05",
+          "artifact": "resumes/job_070/resume_v1.pdf",
+          "decision": "User reviewed the job_070 resume (told approval covers these pending lines for this application only) and replied \"Approve, tick consent\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_071",
+          "date": "2026-12-06",
+          "artifact": "resumes/job_071/resume_v1.pdf",
+          "decision": "User reviewed the job_071 resume (told approval covers these pending lines for this application only) and replied \"apply\". Application-only approval; global approval_status unchanged."
         }
       ]
     },

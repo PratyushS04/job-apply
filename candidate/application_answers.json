@@ -20,7 +20,7 @@
     },
     "gender_eeo": {
       "answer": "Male",
-      "confirmed": "2026-11-24 (user chat; consented for Apple and NielsenIQ)"
+      "confirmed": "2026-11-24 (user chat; consented for Apple and NielsenIQ); also consented for Aon 2026-12-05"
     },
     "relatives_at_employer": {
       "answer": "No (Verisk)",
@@ -62,6 +62,11 @@
       "answer": "Any shift is fine; night shift preferred (better pay)",
       "source": "User, 2026-11-27 (Genpact form)",
       "scope": "Application forms that ask about shift preference"
+    },
+    "marital_status": {
+      "answer": "Unmarried",
+      "source": "User, 2026-12-05 (Aon form)",
+      "scope": "Application forms that require marital status"
     }
   },
   "reuse_rule": "Empty: created 2026-11-23 when this branch was converted to a single-candidate workspace. Ask the candidate for each answer and record it here with its confirmation date."
