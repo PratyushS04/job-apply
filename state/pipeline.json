@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-07T07:14:51.479660+00:00",
-  "total_jobs": 20,
+  "last_updated": "2026-12-08T10:12:15.229959+00:00",
+  "total_jobs": 21,
   "status_counts": {
     "NEW": 0,
     "ANALYZING": 0,
@@ -8,7 +8,7 @@
     "MATCHING": 0,
     "MATCHED": 1,
     "RESUME_GENERATING": 0,
-    "RESUME_READY": 15,
+    "RESUME_READY": 16,
     "RESUME_REVIEWED": 0,
     "APP_PREPARING": 2,
     "APP_READY": 1,
@@ -38,7 +38,8 @@
     "job_017",
     "job_018",
     "job_019",
-    "job_020"
+    "job_020",
+    "job_021"
   ],
   "recent_errors": []
 }

@@ -1,0 +1,82 @@
+{
+  "id": "job_021",
+  "url": "https://jobs.apple.com/en-us/details/200689026-0321/software-engineer-ai",
+  "source": "chat",
+  "created_at": "2026-12-08T10:11:06.520705+00:00",
+  "updated_at": "2026-12-08T10:12:15.228997+00:00",
+  "company": "Apple",
+  "title": "Software Engineer: AI (IS&T AI & Data Platforms, Enterprise Data Warehouse)",
+  "location": "Bengaluru, Karnataka or Hyderabad, Telangana, India",
+  "job_type": "full-time",
+  "description": "Apple IS&T AI & Data Platforms (AiDP) Enterprise Data Warehouse team: petabyte-scale real-time, near real-time, and batch pipelines and data-centric agentic solutions for Retail, Sales, Operations, Finance, AppleCare, Marketing, and Internet Services. Understand business challenges, collaborate cross-functionally, design statistical or deep learning solutions, build or guide them, deliver to production, and maintain governance. Posted 2026-10-15. Fetched from jobs.apple.com embedded data on 2026-12-08.",
+  "requirements": {
+    "required_skills": [
+      "Bachelor's or equivalent with 1+ years in software and applied AI/ML engineering",
+      "Python or Java",
+      "GenAI apps: RAG, embeddings, vector databases, semantic search over structured/unstructured enterprise data",
+      "AI agents/agentic workflows (planning, memory, tool use, execution loops) with LangChain, LlamaIndex, or similar"
+    ],
+    "preferred_skills": [
+      "Full-stack data/AI products (backend APIs, data services, UI)",
+      "Prototype to production with governance, reliability, observability",
+      "Cross-functional communication",
+      "Multi-agent systems across data pipelines",
+      "Cloud data platforms (AWS preferred, GCP, Azure); PyTorch or TensorFlow",
+      "React, Streamlit, FastAPI for internal AI apps and dashboards",
+      "Shipping GenAI POCs; partner communication",
+      "Retail, Finance, Sales, Marketing, or Operations analytics domain"
+    ],
+    "experience_years": 1,
+    "education": "Bachelor's degree or equivalent experience"
+  },
+  "match": {
+    "score": 84,
+    "reasoning": "Meets all minimum qualifications: about 1 year 4 months full-time in Python/Java applied GenAI work plus internship; RAG with embeddings, ChromaDB, and retrieval over enterprise product documentation (GMS Knowledge Bot), deployed Meta-RAG; agentic tool use (MCP server, Copilot Agent SDK migration proof of concept, multi-agent evaluations) with LangChain. Preferred overlaps: full-stack ContX AI (React, REST APIs; 10-customer pilot) and Streamlit apps; prototypes taken to production or pilot; Power BI/DAX analytics dashboards; marketing-domain GenAI; TensorFlow from college projects; Azure. Gaps: AWS depth, PyTorch, FastAPI, petabyte-scale data pipelines, LlamaIndex.",
+    "score_breakdown": {
+      "required_skills": "33/35",
+      "experience": "20/25",
+      "preferred_skills": "11/15",
+      "education": "10/10",
+      "preferences": "10/15"
+    },
+    "relevant_experience": [
+      "Amadeus SDE: ContX AI pilot, Meta-RAG, MCP, agentic proof of concept, multi-agent evaluations, Pod Brain.",
+      "Amadeus intern: Splunk/SQL data workflows, Power BI, DAX."
+    ],
+    "relevant_projects": [
+      "GMS Knowledge Bot and ingestion pipeline",
+      "Container Image Security Scanner (48 users)"
+    ],
+    "skill_gaps": [
+      "AWS depth",
+      "PyTorch",
+      "FastAPI",
+      "Large-scale data pipelines",
+      "LlamaIndex"
+    ],
+    "preference_fit": "Bengaluru or Hyderabad, both preferred locations; relocation confirmed.",
+    "status": "SCORED",
+    "score_note": "Editorial estimate from supported facts only."
+  },
+  "resume": {
+    "status": "GENERATED",
+    "path": "resumes/job_021/resume_v1.tex",
+    "pdf_path": "resumes/job_021/resume_v1.pdf",
+    "version": 1,
+    "review_notes": "v1 from supported content only; no invented content. RAG/embeddings/vector search, agentic tool use, full-stack ContX AI pilot, Pod Brain, Streamlit, Power BI/DAX, TensorFlow listed from existing skills. Tectonic compiled with no warnings; one A4 page; content ends about 0.6 inch from the bottom; text clean; fonts embedded; links match profile.json; education unchanged."
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "RESUME_READY",
+  "error": null,
+  "metadata": {
+    "apple_job_id": "200689026-0321",
+    "fetched_at": "2026-12-08"
+  }
+}
