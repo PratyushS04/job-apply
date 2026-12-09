@@ -1,0 +1,117 @@
+{
+  "id": "job_073",
+  "url": "https://www.linkedin.com/jobs/view/4498417340",
+  "source": "daily_digest",
+  "created_at": "2026-12-08T02:51:25.429800+00:00",
+  "updated_at": "2026-12-09T18:13:42.471930+00:00",
+  "company": "Qualys",
+  "title": "Software Engineer",
+  "location": "Pune, Maharashtra, India",
+  "job_type": "fulltime",
+  "description": "Come work at a place where innovation and teamwork come together to support the most exciting missions in the world!\n  \n  \n**Job Description \u2013Software Engineer**\n**Position Requirements:**\nEligible Candidates should meet the following criteria\n  \n  \n**Required:**\n\n* 0 to 4 years of C/C++/ development experience on Enterprise/Consumer level product lines on Linux/macOS platforms\n* Excellent debugging and problem-solving skills. Well versed with data structure, algorithms, and system design.\n* Innovative thinker and adept at building highly scalable, high-performance applications\n* Possess excellent knowledge of best engineering practices of SDLC model, including Coding standards, Code reviews, Source Control Management, CI/CD pipelines, testing\n* Self-driven, quick learner, and ready to explore new approaches\n* Excellent communication skills with peers and should be able to engage with different teams to seek technical clarification or build consensus\n* Hiring Engineers/Interns\n\n**Basic Qualifications:**\nBachelor / Master's degree in Computer Science Engineering (M.E / M.Tech, B.E / B.Tech, MCA) and 0 to 4 years of previous experience in the job offered, or as Software Engineer, Software Developer, or a similar related role",
+  "requirements": {
+    "required_skills": [
+      "0-4 years of C/C++ development on enterprise or consumer products on Linux/macOS",
+      "Debugging and problem solving; data structures, algorithms and system design",
+      "Scalable, high-performance applications",
+      "SDLC practices: coding standards, code reviews, source control, CI/CD, testing",
+      "Self-driven, quick learner",
+      "Communication across teams"
+    ],
+    "preferred_skills": [],
+    "experience_years": "0-4 (engineers and interns)"
+  },
+  "match": {
+    "score": 55,
+    "reasoning": "Entry-level (0-4 years, engineers/interns) C/C++ role at a security company in Pune, one of the candidate's cities. Fits: C++ is the candidate's DSA language (300 LeetCode problems); strong debugging and investigation from about 1,000 security tickets reviewing endpoint security for Google's security team (security domain match); built native iPhone/Apple Watch/Android apps and a Node.js backend with code review via Git; JUnit tests. Gaps: no professional C/C++ product development, no Linux systems programming claimed, no CI/CD, system design is basic.",
+    "relevant_experience": [
+      "Accenture (Client: Google) endpoint security reviews"
+    ],
+    "relevant_projects": [
+      "SpendWise",
+      "MediHelp"
+    ],
+    "skill_gaps": [
+      "Professional C/C++ product development",
+      "Linux/macOS systems programming",
+      "CI/CD"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-08"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_073/resume_v1.tex",
+    "pdf": "resumes/job_073/resume_v1.pdf",
+    "upload_copy": "applications/job_073/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_073/review/review_notes.md",
+    "generated": "2026-12-08",
+    "approved": true
+  },
+  "application": {
+    "status": "submitted",
+    "questions": [],
+    "answers": {
+      "how_heard": "Corporate Website",
+      "previously_worked_qualys": "No",
+      "eligible_to_work": "Yes",
+      "age_18": "Yes",
+      "sponsorship": "No",
+      "relatives_at_qualys": "No",
+      "ai_future_roles_consent": "Yes",
+      "automated_ranking_consent": "Yes",
+      "notice_period": "30days (saved answer: about 1 month)",
+      "located_in_pune": "No, I am ready to relocate",
+      "terms_and_conditions_consent": "Yes (user: Submit both, 2026-12-09)"
+    },
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Qualys careers (external apply from LinkedIn)",
+    "apply_url": "https://www.linkedin.com/jobs/view/4498417340",
+    "filling_log": [
+      "2026-12-08: Qualys Workday R0004976 (qualys.wd5.myworkdayjobs.com). Chose Apply Manually; first step is Create Account/Sign In. No Qualys account known; account creation needs the user's permission. Not filled.",
+      "2026-12-08: User created the Qualys Workday account. Filled My Information (Corporate Website, never worked at Qualys, name, Hyderabad address, mobile), My Experience (Accenture Security Managed Services Associate 01/2026-current, RCOEM B.Tech GPA 7.57, skills C++/Python/Java/SQL, resume applications/job_073/Animesh_Murai_Resume.pdf, LinkedIn). Application Questions 1 of 2: eligible Yes, 18+ Yes, sponsorship No; waiting on user for relatives at Qualys and two AI-screening consents. Steps 4-6 not reached; not submitted.",
+      {
+        "date": "2026-12-09",
+        "note": "User answered: relatives at Qualys No, AI future-roles consent Yes, automated ranking consent Yes. Qualys Workday session expired; waiting for the user to sign in (tab open at Sign In)."
+      },
+      {
+        "date": "2026-12-09",
+        "note": "User signed in. My Information and My Experience still saved (phone re-entered as 8308082999). Application Questions 1 re-filled (eligible Yes, 18+ Yes, sponsorship No, relatives No, AI future roles Yes, automated ranking Yes). Questions 2: notice 30days, not in Pune / ready to relocate, no photo. Stopped at Voluntary Disclosures: terms-and-conditions / AI-tool consent checkbox needs the user. Not submitted."
+      },
+      {
+        "date": "2026-12-09",
+        "note": "Submitted after user said \"Submit both\"."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-09",
+      "method": "Qualys Workday (qualys.wd5.myworkdayjobs.com), signed in as asmurai27@gmail.com",
+      "resume": "applications/job_073/Animesh_Murai_Resume.pdf",
+      "approval": "User replied \"Submit both\" on 2026-12-09, covering the terms-and-conditions consent and submission.",
+      "confirmation": "Application Submitted: your application has been successfully submitted."
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-08 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-08 (linkedin)",
+    "direct_url": null,
+    "board": "linkedin",
+    "req_id": "4498417340"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-12-09: user replied \"Submit both\"; application-only approval recorded on the five BASE proposals.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}

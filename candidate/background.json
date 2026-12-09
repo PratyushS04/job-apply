@@ -1,0 +1,36 @@
+{
+  "gaming": {
+    "games_played": [
+      "Minecraft (favourite)",
+      "GTA: San Andreas",
+      "Bully",
+      "GTA V",
+      "God of War",
+      "God of War Ragnarok",
+      "Red Dead Redemption 2",
+      "Call of Duty",
+      "Counter-Strike",
+      "Clash of Clans (mobile)",
+      "Call of Duty: Mobile",
+      "Clash Royale (mobile)",
+      "many more classic games"
+    ],
+    "source": "User chat 2026-12-09 (abbreviations coc/cod/cr expanded by Claude)",
+    "reuse_scope": "Games-writing and gaming-related applications (first used for job_075)"
+  },
+  "writing": {
+    "article_types": [
+      "news",
+      "fan reactions",
+      "opinions",
+      "features",
+      "other types"
+    ],
+    "author_pages": {
+      "PFSN": "https://www.profootballnetwork.com/author/amurai/",
+      "ITRWrestling": "https://itrwrestling.com/author/animesh-murai/"
+    },
+    "source": "User chat 2026-12-09",
+    "note": "PFSN author page showed 1050 articles on 2026-12-09 because some articles were taken down from the site; 1,300+ published stands (user, 2026-12-09)."
+  }
+}

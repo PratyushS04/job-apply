@@ -1,0 +1,129 @@
+{
+  "id": "job_074",
+  "url": "https://in.indeed.com/viewjob?jk=f702ca5aa40854d7",
+  "source": "daily_digest",
+  "created_at": "2026-12-09T02:43:24.331777+00:00",
+  "updated_at": "2026-12-09T18:13:42.460386+00:00",
+  "company": "Nike",
+  "title": "Software Engineer I, ITC",
+  "location": "Bengaluru, Karnataka, India",
+  "job_type": "fulltime",
+  "description": "Position Type\n\nFull Time\n\nCareer area\n\nSoftware Engineering\n\nLocation\n\n4/F, WeWork, Embassy GolfLinks, Karnataka, Karn\u0101taka 560093, India\n\nJob ID\n\nR-97110\n\nBecome a Part of the NIKE, Inc. Team\n\nNIKE, Inc. does more than outfit the world\u2019s best athletes. It is a place to explore potential, obliterate boundaries and push out the edges of what can be. The company looks for people who can grow, think, dream and create. Its culture thrives by embracing diversity and rewarding imagination. The brand seeks achievers, leaders and visionaries. At NIKE, Inc. it\u2019s about each person bringing skills and passion to a challenging and constantly evolving game.\n\n**WHO YOU\u2019LL WORK WITH**\n\nYou will be part of the Global Technology organization and report to the Engineering Manager. On a daily basis, you will collaborate with peer software engineers, product managers, and architects on product teams to achieve business objectives. Additionally, you will engage with other Global Technology teams to align on both organizational and individual development goals.\n\n  \n\n**WHO WE ARE LOOKING FOR**\n\nWe are seeking a ambitious Full Stack Software Engineer to join our dynamic team. You\u2019ll be responsible for developing and maintaining both front-end and back-end applications, ensuring seamless and scalable experiences for users. You will play a critical role in building robust features, maintaining system performance, and collaborating across teams to deliver high-quality cloud native software solutions. If you thrive in a collaborative environment, are energized by innovative technology, and excel at problem-solving, this role may be a great fit for you.\n\nKey Qualifications:\n\n* Bachelor\u2019s Degree in Computer Science, Engineering, or a related field (or equivalent experience).\n* 1+ years of professional experience as a Full Stack Software Engineer or in a similar role.\n* Hands on Exposure on Front-End Skills in React or similar technologies.\n* Hands on Exposure on in server-side programming languages such as Node.js, Python or similar.\n* Database Expertise: Experience NoSQL databases.\n* API Development: Hands on exposure to designing and consuming RESTful APIs and web services.\n* Cloud Technologies: Familiarity with cloud platforms preferably AWS, including experience with serverless architectures and cloud-native development.\n* Version Control: Proficient with Git, GitHub, or similar version control tools.\n* Testing Frameworks: Experience with unit testing, integration testing, and test-driven development (TDD).\n* Problem-Solving: Strong debugging, troubleshooting, and performance optimization skills.\n* Collaboration: Excellent communication and interpersonal skills, with the abiity to work well in a team-oriented, fast-paced environment.\n\nBonus Skills:\n\n* Familiarity with CI/CD tools (e.g., Jenkins, CircleCI, GitLab), containerization\n* technologies like Docker, or familiarity with microservices architecture.\n* Ability to thrive in a fast-paced, dynamic environment with ambiguity.\n\n**WHAT YOU\u2019LL WORK ON**\n\nAs a Software Engineer I, you will:\n\n* Design & Develop: Build, test, and maintain scalable web applications and services. Work on both front-end and back-end development to deliver end-to-end functionality.\n* Collaborate: Work closely with product managers, designers, and other engineers to define requirements, technical specifications, and deliver quality software.\n* Front-End Development: Implement dynamic, responsive, and user-friendly web interfaces using modern JavaScript frameworks ( React).\n* Back-End Development: Design and implement RESTful APIs, microservices, and backend services using technologies like Node.js, Python or similar.\n* Database Management: Develop NoSQL databases, ensuring efficient data storage and retrieval.\n* Testing & Quality Assurance: Write unit tests, integration tests, and maintain high code\n* quality standards using tools such as Jest, Mocha, or similar.\n* Performance Optimization: Identify and fix performance bottlenecks across the full stack,\n* ensuring high availability and responsiveness. CI/CD Integration: Integrate with and maintain continuous integration/continuous deployment (CI/CD) pipelines for seamless software delivery.\n* Agile Methodologies: Participate in Agile processes, including sprint planning, daily stand-ups, code reviews, and retrospectives.\n\nNIKE, Inc. is a growth company that looks for team members to grow with it. Nike offers a generous total rewards package, casual work environment, a diverse and inclusive culture, and an electric atmosphere for professional development. No matter the location, or the role, every Nike employee shares one galvanizing mission: To bring inspiration and innovation to every athlete\\* in the world.\n\nNIKE, Inc. is an equal opportunity employer. Qualified applicants will receive consideration without regard to race, color, religion, sex, national origin, age, sexual orientation, gender identity, gender expression, veteran status, or disability.\n\nWhat You Can Expect\n\n**OUR HIRING GAME PLAN**\n------------------------\n\n### **01 Apply**\n\nOur teams are made up of diverse skillsets, knowledge bases, inputs, ideas and backgrounds. We want you to find your fit \u2013 review job descriptions, departments and teams to discover the role for you.\n\n### **02 Meet a Recruiter or Take an Assessment**\n\nIf selected for a corporate role, a recruiter will reach out to start your interview process and be your main contact throughout the process. For retail roles, you\u2019ll complete an interactive assessment that includes a chat and quizzes and takes about 10-20 minutes to complete. No matter the role, we want to learn about you \u2013 the whole you \u2013 so don\u2019t shy away from how you approach world-class service and what makes you unique.\n\n### **03 Interview**\n\nGo into this stage confident by doing your research, understanding what we are looking for and being prepared for questions that are set up to learn more about you, and your background.",
+  "requirements": {
+    "required_skills": [
+      "Bachelor's in CS, Engineering or related",
+      "1+ years as a full stack software engineer or similar",
+      "Front end: React or similar",
+      "Server side: Node.js, Python or similar",
+      "NoSQL databases",
+      "Designing and consuming RESTful APIs",
+      "Cloud (AWS preferred), serverless, cloud-native",
+      "Git/GitHub",
+      "Unit and integration testing, TDD",
+      "Debugging, troubleshooting, performance optimization",
+      "Communication and teamwork"
+    ],
+    "preferred_skills": [
+      "CI/CD (Jenkins, CircleCI, GitLab)",
+      "Docker",
+      "Microservices"
+    ],
+    "experience_years": "1+"
+  },
+  "match": {
+    "score": 52,
+    "reasoning": "Entry-level (Software Engineer I, 1+ years) full stack role in Bengaluru, one of the candidate's cities. Fits: B.Tech CSE (AI & ML); built and debugged a prototype REST backend in Node.js and Express that verifies Google ID tokens (SpendWise); JavaScript automation and an internal site page in Google Apps Script at Accenture (Client: Google); Python (MediHelp, ML project); HTML/CSS/JS; Git; Android unit tests in JUnit; strong debugging from about 1,000 security tickets. Gaps: no React, no NoSQL database, no AWS/serverless, no CI/CD or Docker; experience is about 11 months and not in a full stack role. Borderline pick: the only digest job that passed the experience, location and stack screens.",
+    "relevant_experience": [
+      "Accenture (Client: Google) JavaScript automation and internal site page"
+    ],
+    "relevant_projects": [
+      "SpendWise",
+      "MediHelp"
+    ],
+    "skill_gaps": [
+      "React",
+      "NoSQL databases",
+      "AWS / serverless",
+      "CI/CD, Docker"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-09"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_074/resume_v1.tex",
+    "pdf": "resumes/job_074/resume_v1.pdf",
+    "upload_copy": "applications/job_074/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_074/review/review_notes.md",
+    "generated": "2026-12-09",
+    "approved": true
+  },
+  "application": {
+    "status": "submitted",
+    "questions": [],
+    "answers": {
+      "cross_border_data_transfer_consent": "Yes (user: \"continue with nike\", 2026-12-09)",
+      "how_heard": "Job Board > Indeed",
+      "employed_by_nike": "No",
+      "work_authorization": "Yes, without restriction",
+      "age": "18 or over",
+      "citizen": "Yes",
+      "resident": "Yes",
+      "relocate": "Yes",
+      "non_compete": "No (as for Amazon 2026-11-26)",
+      "referred_by_government_official": "No",
+      "background_check_acknowledgement": "Yes (filled by user)",
+      "close_relationship_nike_employee": "Not to my knowledge (filled by user)",
+      "outside_work_or_business": "No (filled by user)"
+    },
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Nike careers (Workday)",
+    "apply_url": "https://nike.wd1.myworkdayjobs.com/nke/job/Karnataka-India/Software-Engineer-I--ITC_R-97110/apply",
+    "filling_log": [
+      "2026-12-09: Nike Workday (nike.wd1.myworkdayjobs.com) Start Your Application. Choosing Autofill/Apply Manually/Use My Last Application counts as consent to cross-border transfer of personal data; waiting for the user's yes. Account sign-in/creation likely follows. Declined non-essential cookies on careers.nike.com. Not filled.",
+      {
+        "date": "2026-12-09",
+        "note": "User consented (continue with nike). Chose Apply Manually; user was signed in as asmurai27@gmail.com. My Information filled (Indeed, never at Nike, name, Hyderabad address, phone). My Experience: Accenture 01/2026-current with approved description, RCOEM Bachelors, resume job_074 uploaded. Application Questions: filled 7 of 10; waiting on user for background-check acknowledgement, close personal relationship with a Nike employee, and outside work/own business (freelance writing). Step 3 not saved yet; tab left open."
+      },
+      {
+        "date": "2026-12-09",
+        "note": "User filled the last three Nike questions. At Review (step 4 of 4); all fields checked; not submitted."
+      },
+      {
+        "date": "2026-12-09",
+        "note": "Submitted after user said \"Submit both\"."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-09",
+      "method": "Nike Workday (nike.wd1.myworkdayjobs.com), signed in as asmurai27@gmail.com",
+      "resume": "applications/job_074/Animesh_Murai_Resume.pdf",
+      "approval": "User replied \"Submit both\" on 2026-12-09 after the Review page summary.",
+      "confirmation": "Application Submitted page; Candidate Home lists Software Engineer I, ITC R-97110, Application Received, December 9, 2026."
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-09 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-09 (indeed)",
+    "direct_url": "https://careers.nike.com/software-engineer-i-itc/job/R-97110",
+    "board": "indeed",
+    "req_id": "R-97110",
+    "nike_careers_url": "https://careers.nike.com/software-engineer-i-itc/job/R-97110"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-12-09: user replied \"Submit both\"; application-only approval recorded on the five BASE proposals.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}

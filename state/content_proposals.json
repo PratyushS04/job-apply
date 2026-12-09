@@ -234,6 +234,24 @@
           "date": "2026-12-06",
           "artifact": "resumes/job_071/resume_v1.pdf",
           "decision": "User reviewed the job_071 resume (told approval covers these pending lines for this application only) and replied \"apply\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_072",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_072/resume_v1.pdf",
+          "decision": "User reviewed the job_072 resume (told approval covers these pending lines for this application only) and replied \"submit amazon\" on 2026-12-09. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_074",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_074/resume_v1.pdf",
+          "decision": "User reviewed the job_074 resume (told approval covers these pending lines for this application only) and replied \"continue with nike\" on 2026-12-09. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_073",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_073/resume_v1.pdf",
+          "decision": "User was told ticking the Qualys consent and submitting counts as approving the job_073 resume (which uses these pending lines) and replied \"Submit both\" on 2026-12-09. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -474,6 +492,24 @@
           "date": "2026-12-06",
           "artifact": "resumes/job_071/resume_v1.pdf",
           "decision": "User reviewed the job_071 resume (told approval covers these pending lines for this application only) and replied \"apply\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_072",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_072/resume_v1.pdf",
+          "decision": "User reviewed the job_072 resume (told approval covers these pending lines for this application only) and replied \"submit amazon\" on 2026-12-09. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_074",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_074/resume_v1.pdf",
+          "decision": "User reviewed the job_074 resume (told approval covers these pending lines for this application only) and replied \"continue with nike\" on 2026-12-09. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_073",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_073/resume_v1.pdf",
+          "decision": "User was told ticking the Qualys consent and submitting counts as approving the job_073 resume (which uses these pending lines) and replied \"Submit both\" on 2026-12-09. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -718,6 +754,24 @@
           "date": "2026-12-06",
           "artifact": "resumes/job_071/resume_v1.pdf",
           "decision": "User reviewed the job_071 resume (told approval covers these pending lines for this application only) and replied \"apply\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_072",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_072/resume_v1.pdf",
+          "decision": "User reviewed the job_072 resume (told approval covers these pending lines for this application only) and replied \"submit amazon\" on 2026-12-09. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_074",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_074/resume_v1.pdf",
+          "decision": "User reviewed the job_074 resume (told approval covers these pending lines for this application only) and replied \"continue with nike\" on 2026-12-09. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_073",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_073/resume_v1.pdf",
+          "decision": "User was told ticking the Qualys consent and submitting counts as approving the job_073 resume (which uses these pending lines) and replied \"Submit both\" on 2026-12-09. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -1158,6 +1212,24 @@
           "date": "2026-12-06",
           "artifact": "resumes/job_071/resume_v1.pdf",
           "decision": "User reviewed the job_071 resume (told approval covers these pending lines for this application only) and replied \"apply\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_072",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_072/resume_v1.pdf",
+          "decision": "User reviewed the job_072 resume (told approval covers these pending lines for this application only) and replied \"submit amazon\" on 2026-12-09. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_074",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_074/resume_v1.pdf",
+          "decision": "User reviewed the job_074 resume (told approval covers these pending lines for this application only) and replied \"continue with nike\" on 2026-12-09. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_073",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_073/resume_v1.pdf",
+          "decision": "User was told ticking the Qualys consent and submitting counts as approving the job_073 resume (which uses these pending lines) and replied \"Submit both\" on 2026-12-09. Application-only approval; global approval_status unchanged."
         }
       ]
     },
@@ -1398,6 +1470,24 @@
           "date": "2026-12-06",
           "artifact": "resumes/job_071/resume_v1.pdf",
           "decision": "User reviewed the job_071 resume (told approval covers these pending lines for this application only) and replied \"apply\". Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_072",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_072/resume_v1.pdf",
+          "decision": "User reviewed the job_072 resume (told approval covers these pending lines for this application only) and replied \"submit amazon\" on 2026-12-09. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_074",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_074/resume_v1.pdf",
+          "decision": "User reviewed the job_074 resume (told approval covers these pending lines for this application only) and replied \"continue with nike\" on 2026-12-09. Application-only approval; global approval_status unchanged."
+        },
+        {
+          "job_id": "job_073",
+          "date": "2026-12-09",
+          "artifact": "resumes/job_073/resume_v1.pdf",
+          "decision": "User was told ticking the Qualys consent and submitting counts as approving the job_073 resume (which uses these pending lines) and replied \"Submit both\" on 2026-12-09. Application-only approval; global approval_status unchanged."
         }
       ]
     },

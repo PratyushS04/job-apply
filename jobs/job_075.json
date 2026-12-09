@@ -1,0 +1,109 @@
+{
+  "id": "job_075",
+  "url": "https://thegamevoice.com",
+  "source": "chat",
+  "created_at": "2026-12-09T10:13:16.770856+00:00",
+  "updated_at": "2026-12-09T10:29:29.506253+00:00",
+  "company": "TheGameVoice",
+  "title": "Article Writer (freelance, games)",
+  "location": "Remote",
+  "job_type": "freelance",
+  "description": "LinkedIn post by Rahul Kumar (CTO, TheGameVoice), about 1 week old as of 2026-12-09. TheGameVoice is looking for a freelance Article Writer to cover previews, reviews, opinions and news, from game demos to full releases. Rule: real players, real opinions. If you love games and write in a way that keeps people reading, we want to hear from you. Remote, work from anywhere. Freelance. Apply: DM me or email contact@thegamevoice.com. Site: thegamevoice.com.",
+  "requirements": {
+    "required_skills": [
+      "Writing that keeps readers reading",
+      "Plays games (real players, real opinions)",
+      "Previews, reviews, opinion pieces and news on games, from demos to full releases"
+    ],
+    "preferred_skills": [],
+    "experience_years": null
+  },
+  "match": {
+    "score": 60,
+    "reasoning": "Strong writing record: 3,500+ published articles across PFSN, ITRWrestling and SportsLumo (2023-2026), 900,000+ cumulative reads at PFSN as of July 2026. Gap: all published work is sports and wrestling, none on games; no confirmed gaming background, platforms or games played; reviews/previews/opinion formats not confirmed. User asked to apply directly, so auto-pick filters (pay, city, stack) do not apply.",
+    "relevant_experience": [
+      "PFSN",
+      "ITRWrestling",
+      "SportsLumo"
+    ],
+    "relevant_projects": [],
+    "skill_gaps": [
+      "Games coverage samples",
+      "Confirmed gaming background"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-09"
+  },
+  "resume": {
+    "status": "NOT_STARTED",
+    "path": null,
+    "version": 2,
+    "review_notes": "resumes/job_075/review/review_notes.md",
+    "tex": "resumes/job_075/resume_v2.tex",
+    "pdf": "resumes/job_075/resume_v2.pdf",
+    "upload_copy": "applications/job_075/Animesh_Murai_Resume.pdf",
+    "generated": "2026-12-09",
+    "approved": true
+  },
+  "application": {
+    "status": "submitted",
+    "questions": [],
+    "answers": {
+      "games_played": "see candidate/background.json gaming",
+      "article_types": "news, fan reactions, opinions, features",
+      "send_method": "From asmurai27@gmail.com after Animesh reviews everything (user, 2026-12-09)"
+    },
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "Email (contact@thegamevoice.com) or LinkedIn DM",
+    "apply_url": "mailto:contact@thegamevoice.com",
+    "filling_log": [
+      {
+        "date": "2026-12-09",
+        "note": "Resume v1 (writing-focused) and email draft prepared. Nothing sent."
+      },
+      {
+        "date": "2026-12-09",
+        "note": "User supplied games, article types and author links. Resume v2 and email draft v2 prepared. PFSN author page shows 1,050 articles. Not sent."
+      },
+      {
+        "date": "2026-12-09",
+        "note": "User: PFSN page shows 1,050 because some articles were taken down; keep 1,300+."
+      },
+      {
+        "date": "2026-12-09",
+        "note": "Sent the application email from Gmail with the resume v2 attached after the user said \"send it\"."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-09",
+      "time_local": "15:58 IST",
+      "method": "Email from asmurai27@gmail.com (Gmail web) to contact@thegamevoice.com",
+      "subject": "Freelance Article Writer application \u2013 Animesh Murai",
+      "attachment": "applications/job_075/Animesh_Murai_Resume.pdf (resume v2)",
+      "body": "applications/job_075/email_draft.md (v2, sent verbatim)",
+      "approval": "User replied \"send it\" on 2026-12-09 after reviewing both files.",
+      "confirmation": "Gmail showed Message sent; email listed in Sent Mail at 3:58 PM with attachment."
+    }
+  },
+  "user_comment": "User sent a LinkedIn post screenshot and said 'apply here' (2026-12-09). Screenshot: applications/job_075/posting_screenshot.jpg",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "LinkedIn post screenshot from user",
+    "poster": "Rahul Kumar, CTO, TheGameVoice",
+    "contact_email": "contact@thegamevoice.com",
+    "apply_methods": [
+      "LinkedIn DM to poster",
+      "email contact@thegamevoice.com"
+    ],
+    "pay": "not stated"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-12-09: Animesh reviewed resume v2 and email v2 and replied \"send it\".",
+    "proposal_ids": []
+  }
+}

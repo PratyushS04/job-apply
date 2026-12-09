@@ -1,0 +1,103 @@
+{
+  "id": "job_072",
+  "url": "https://in.indeed.com/viewjob?jk=9ff8c12673d87a8e",
+  "source": "daily_digest",
+  "created_at": "2026-12-08T02:51:25.411708+00:00",
+  "updated_at": "2026-12-09T18:02:14.892945+00:00",
+  "company": "Amazon",
+  "title": "Programmer/Analyst",
+  "location": "Hyderabad, Telangana, India",
+  "job_type": "fulltime",
+  "description": "**DESCRIPTION**\n---------------\n\nAmazon is looking for a software programmer analyst who will be responsible for working with business and collaborate with technology teams to integrate new methods into the network. As part of the integration, you have to design, develop and maintain software projects, updating/enhancing our current software, automation of manual configuration processes and documentation of our systems.  \nYour solutions will impact our customers directly! This job requires you to be able to learn and work on disparate and overlapping tasks  \n  \nKey job responsibilities  \nCandidate should be detail oriented, have verbal and written communication skills and able to work independently. You should be able to identify problems and implement solutions that detect and prevent outages. You should be able to accurately prioritize projects, make sound judgments, work to improve the customer experience, and get the right things done. Our primary purpose is to make our customers\u2019 lives easier. Your work will contribute to that purpose. Here, your voice and ideas can produce the breakthroughs  \n  \nA day in the life  \n0\n\n**BASIC QUALIFICATIONS**\n------------------------\n\n* Bachelor degree or higher in Computer Science, Engineering, or equivalent. Focusing on CS Fundamentals \u2013 Data S\n* Proficient in at least one programming Java (preferred), C++, or C# (or) scripting language such as SQL, Perl, Python, XML, or Ruby.\n* Ability to write clean code for basic data structures problems and algorithms in any one programming or scripting language.\n* Ability to recognize and adopt best practices in software engineering: design, testing, version control, documentation, build, deployment, and operations.\n* Ability to read and interpret complex code, debug and troubleshoot application-level issues (or) issues with internal tools with minimal guidance.\n* Ability to come up with simple solutions without over-engineering.\n\n**PREFERRED QUALIFICATIONS**\n----------------------------\n\n* Ability to troubleshoot and root cause medium to complex issues.\n* Exposure to AWS Technologies such as AWS S3, Dynamo DB, etc.\n* Ability to deeply understand the business objectives relevant to your team and your stakeholders\u2019 teams and understand how the applications or tools achieve business objectives.\n\n  \nOur inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you\u2019re applying in isn\u2019t listed, please contact your Recruiting Partner.  \n  \nnull",
+  "requirements": {
+    "required_skills": [
+      "Bachelor's in CS, Engineering or equivalent (CS fundamentals, data structures)",
+      "Proficient in one language: Java (preferred), C++, C#, or scripting (SQL, Perl, Python, XML, Ruby)",
+      "Clean code for basic data structures and algorithms problems",
+      "Software engineering best practices: design, testing, version control, documentation, build, deployment, operations",
+      "Read complex code; debug and troubleshoot application or internal-tool issues with minimal guidance",
+      "Simple solutions without over-engineering"
+    ],
+    "preferred_skills": [
+      "Troubleshoot and root-cause medium to complex issues",
+      "AWS (S3, DynamoDB)",
+      "Understand business objectives of stakeholder teams"
+    ],
+    "experience_years": "not stated"
+  },
+  "match": {
+    "score": 66,
+    "reasoning": "Entry-level programmer/analyst role in Hyderabad (the candidate's city) focused on maintaining software, automating manual configuration work and troubleshooting. Fits: B.Tech CSE (AI & ML); Java, C++, Python and SQL; strong DSA (300 LeetCode, C++); automated the team's weekly report in JavaScript (Apps Script); investigation across about 1,000 security tickets at Accenture (Client: Google); built and debugged a REST backend and native apps (SpendWise); Git. Gaps: no AWS (S3/DynamoDB); experience is about 11 months. Previous Amazon applications: SDE I university (job_038, 2026-11-26); this is a different requisition.",
+    "relevant_experience": [
+      "Accenture (Client: Google) security reviews and JavaScript automation"
+    ],
+    "relevant_projects": [
+      "SpendWise",
+      "MediHelp"
+    ],
+    "skill_gaps": [
+      "AWS S3/DynamoDB"
+    ],
+    "status": "SCORED",
+    "deal_breaker": null,
+    "analyzed": "2026-12-08"
+  },
+  "resume": {
+    "version": 1,
+    "tex": "resumes/job_072/resume_v1.tex",
+    "pdf": "resumes/job_072/resume_v1.pdf",
+    "upload_copy": "applications/job_072/Animesh_Murai_Resume.pdf",
+    "review_notes": "resumes/job_072/review/review_notes.md",
+    "generated": "2026-12-08",
+    "approved": true
+  },
+  "application": {
+    "status": "submitted",
+    "questions": [],
+    "answers": {
+      "previously_applied": "Yes - Amazon, 2026-11",
+      "government": "Never",
+      "other_answers": "carried over from job_038 profile (relocate Yes, Bangalore preferred, Job Posting/Indeed, 0-2 yrs, Accenture, skills, RCOEM, non-compete No, sponsorship No, sanctioned No, India, PR No, acknowledgement Yes, Male, military No)"
+    },
+    "required_fields": {},
+    "screenshots": [],
+    "portal": "amazon.jobs",
+    "apply_url": "https://www.amazon.jobs/en/jobs/10445885/programmer-analyst",
+    "filling_log": [
+      "2026-12-08: amazon.jobs job 10445885. Apply now led to passport.amazon.jobs Log in page; waiting for the user to sign in (same account as job_038).",
+      "2026-12-08: User signed in. Apply now went straight to the saved application (profile answers from job_038 carried over). Filled the blank government-employee question (Never) and updated previous application date 2025-07 -> 2026-11. Replaced the 26 Nov resume with applications/job_072/Animesh_Murai_Resume.pdf. At Review & submit; not submitted.",
+      {
+        "date": "2026-12-09",
+        "note": "Opened Amazon to submit after user said \"submit amazon\"; A to Z said already applied (Applied on December 8, 2026, Under consideration). Nothing more to submit."
+      }
+    ],
+    "submitted": {
+      "date": "2026-12-08",
+      "method": "amazon.jobs / Amazon A to Z",
+      "confirmation": "On 2026-12-09 Amazon A to Z My applications listed \"Programmer/Analyst, Ship Tech\" as Applied on December 8, 2026, Under consideration (recruiting team reviewing).",
+      "note": "Claude's 2026-12-08 log ended at Review & submit with no submit click recorded in the session; how the submission happened on 12-08 is unverified (possibly by the user). User said \"submit amazon\" on 2026-12-09; attached resume version not visible in the overview."
+    }
+  },
+  "user_comment": "Auto-picked by Claude from the 2026-12-08 digest (user's auto-pick flow, 2026-11-28).",
+  "pipeline_status": "SUBMITTED",
+  "error": null,
+  "posting_metadata": {
+    "candidate_profile": "candidate",
+    "discovered_via": "daily digest 2026-12-08 (indeed)",
+    "direct_url": "https://www.amazon.jobs/jobs/10445885/programmeranalyst?cmpid=DA_INAD200785B",
+    "board": "indeed",
+    "req_id": "10445885",
+    "amazon_jobs_url": "https://www.amazon.jobs/en/jobs/10445885/programmer-analyst"
+  },
+  "content_review": {
+    "hold": false,
+    "note": "Resolved 2026-12-09: user replied \"submit amazon\"; application-only approval recorded on the five BASE proposals.",
+    "proposal_ids": [
+      "am-exp-google-role-001",
+      "am-exp-tickets-002",
+      "am-exp-eow-automation-003",
+      "am-proj-spendwise-006",
+      "am-proj-medihelp-007"
+    ]
+  }
+}
