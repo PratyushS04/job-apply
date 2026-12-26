@@ -1,0 +1,81 @@
+{
+  "id": "job_022",
+  "url": "https://www.linkedin.com/jobs/view/4490364317/",
+  "source": "chat",
+  "created_at": "2026-12-26T11:12:19.330968+00:00",
+  "updated_at": "2026-12-26T11:13:37.809554+00:00",
+  "company": "PUMA Group",
+  "title": "Software Engineer I (Backend)",
+  "location": "Pune, Maharashtra, India",
+  "job_type": "full-time",
+  "description": "Backend engineer for PUMA's digital platforms (eCommerce, consumer engagement, merchandising, supply chain, retail operations, data, enterprise): design, build, test, and maintain backend services, APIs, and microservices; integrations via APIs and messaging; databases, caching, event-driven systems; cloud-native distributed systems; production troubleshooting and root-cause fixes; monitoring, logging, observability, performance; code and design reviews; CI/CD and AI-assisted development; Agile cross-functional work. LinkedIn seniority Entry level; over 200 applicants; fetched 2026-12-26.",
+  "requirements": {
+    "required_skills": [
+      "2+ years building backend applications, web services, or microservices",
+      "Java, Spring Boot, RESTful APIs",
+      "OOP, design principles, data structures, clean code",
+      "PostgreSQL, MySQL, MongoDB, or similar",
+      "Redis caching; Kafka messaging",
+      "Azure, AWS, or GCP; cloud-native practices",
+      "Distributed systems, scalability, reliability, performance",
+      "CI/CD, version control, automated testing, DevOps",
+      "Docker and Kubernetes",
+      "Monitoring, logging, observability tools"
+    ],
+    "preferred_skills": [
+      "Elasticsearch, OpenSearch, or Azure AI Search",
+      "AI-assisted engineering, GenAI, LLMs"
+    ],
+    "experience_years": 2,
+    "education": "Not stated"
+  },
+  "match": {
+    "score": 70,
+    "reasoning": "Supported: Java 17/Spring 6/Spring Boot 3 modernization across four initiatives; REST APIs (ContX AI with a 10-customer pilot; Black Duck API integrations); production troubleshooting (about five investigations a month; customer-reported defect fix); Docker, Kubernetes/AKS, Jenkins CI/CD; Splunk, Kibana (ELK), Grafana for observability; Azure; security fixes; AI-assisted engineering (Copilot Agent SDK proof of concept, MCP); DSA (1,000+ LeetCode). Gaps: 2+ years of backend experience is borderline (about 1 year 5 months full-time; about 2 years with the internship); no supported hands-on Redis, Kafka (listed skill only), MongoDB, or distributed microservice design; automated testing frameworks not documented.",
+    "score_breakdown": {
+      "required_skills": "22/35",
+      "experience": "14/25",
+      "preferred_skills": "9/15",
+      "education": "10/10",
+      "preferences": "15/15"
+    },
+    "relevant_experience": [
+      "Amadeus SDE: Java/Spring modernization, defect fix, production investigations, AKS deployments, security fixes, ContX AI REST APIs, AI-assisted engineering."
+    ],
+    "relevant_projects": [
+      "Container Image Security Scanner (REST API integration; 48 users)"
+    ],
+    "skill_gaps": [
+      "Redis",
+      "Kafka (hands-on)",
+      "MongoDB",
+      "Microservice design at scale",
+      "Automated testing frameworks",
+      "2+ years backend (borderline)"
+    ],
+    "preference_fit": "Pune is the candidate's city and a preferred location; full-time.",
+    "status": "SCORED",
+    "score_note": "Editorial estimate from supported facts only."
+  },
+  "resume": {
+    "status": "GENERATED",
+    "path": "resumes/job_022/resume_v1.tex",
+    "pdf_path": "resumes/job_022/resume_v1.pdf",
+    "version": 1,
+    "review_notes": "v1 from supported content only; no invented content. Java/Spring backend focus, production troubleshooting, observability tools, CI/CD, security fixes, ContX AI REST APIs (10-customer pilot), scanner (48 users), MCP server (no date given). Redis and MongoDB are not claimed; Kafka listed only as an existing profile skill. Tectonic compiled with no warnings; one A4 page; content ends about 0.75 inch from the bottom; text clean; fonts embedded; links match profile.json; education unchanged."
+  },
+  "application": {
+    "status": "NOT_STARTED",
+    "questions": [],
+    "answers": [],
+    "required_fields": {},
+    "screenshots": []
+  },
+  "user_comment": null,
+  "pipeline_status": "RESUME_READY",
+  "error": null,
+  "metadata": {
+    "linkedin_job_id": "4490364317",
+    "fetched_at": "2026-12-26"
+  }
+}
