@@ -1,0 +1,86 @@
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=0.6in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\pagestyle{empty}
+\setlength{\tabcolsep}{0pt}
+\setlist[itemize]{leftmargin=0.18in,itemsep=3pt,topsep=4pt,parsep=0pt}
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\newcommand{\entry}[4]{\item\begin{tabularx}{\textwidth}{@{}Xr@{}}\textbf{#1}& #2\\\textit{\small #3}&\textit{\small #4}\end{tabularx}\vspace{-5pt}}
+\newcommand{\bulletpoint}[1]{\item\small{#1}}
+\newcommand{\company}[2]{\item\begin{tabularx}{\textwidth}{@{}Xr@{}}\textbf{#1}& \textbf{#2}\end{tabularx}\vspace{-4pt}}
+\newcommand{\role}[2]{\item\begin{tabularx}{\textwidth}{@{}Xr@{}}\textit{\small #1}&\textit{\small #2}\end{tabularx}\vspace{-5pt}}
+
+\begin{document}
+\begin{center}
+  {\Large\bfseries Pratyush Shendre}\\[2pt]
+  \small Pune, Maharashtra, India $|$ +91-9975080249 $|$
+  \href{mailto:pshendre6604@gmail.com}{pshendre6604@gmail.com} $|$
+  \href{https://www.linkedin.com/in/pratyush-shendre-2256a7223/}{\underline{LinkedIn}} $|$
+  \href{https://github.com/PratyushS04}{\underline{GitHub}}
+\end{center}
+
+\section{Professional Summary}
+\small Software Development Engineer working on Java and Spring Boot backend services and REST APIs: modernizing services to Java 17 and Spring Boot 3, troubleshooting production issues, and validating deployments on Kubernetes with Jenkins, Splunk, Kibana, and Grafana.
+
+\section{Experience}
+\begin{itemize}[leftmargin=0in,label={}]
+  \company{Amadeus Software Labs}{Jan. 2025 -- Present}
+  \role{Software Development Engineer}{Aug. 2025 -- Present}
+  \begin{itemize}
+    \bulletpoint{Applied AI-assisted development across four Java modernization initiatives covering Java 17, Spring 6, Spring Boot 3, and dependency upgrades.}
+    \bulletpoint{Built a proof of concept for AI-assisted Java Spring migration that combines OpenRewrite recipes with the GitHub Copilot Agent SDK to automate legacy-code modernization.}
+    \bulletpoint{Resolved a customer-reported stability defect in the service that synchronizes currency exchange rates.}
+    \bulletpoint{Investigate about f{}ive production and regression issues per month and validate Kubernetes redeployments.}
+    \bulletpoint{Investigated and f{}ixed application-security issues found by Black Duck, Checkmarx, and penetration testing.}
+    \bulletpoint{Built ContX AI, an application with Python services, REST APIs, and a React front end that generates personalized marketing content; working with 10 customers in an active pilot.}
+  \end{itemize}
+  \role{Software Development Intern}{Jan. 2025 -- Jul. 2025}
+  \begin{itemize}
+    \bulletpoint{Built Python workf{}lows to extract and prepare data from Splunk and SQL sources for Power BI reporting.}
+  \end{itemize}
+  \company{Gear To Care}{Sep. 2022 -- Dec. 2022}
+  \role{Android Developer}{Nagpur, India}
+  \begin{itemize}
+    \bulletpoint{Integrated the Razorpay payment gateway and Firebase Authentication into an Android application.}
+  \end{itemize}
+\end{itemize}
+
+\section{Selected Internal Tool -- Amadeus Software Labs}
+\begin{itemize}[leftmargin=0in,label={}]
+  \entry{Container Image Security Scanner}{2025}{Python, REST APIs, Podman, Microsoft Teams webhooks}{}
+  \begin{itemize}
+    \bulletpoint{Integrated Azure Container Registry, Podman, and Black Duck REST APIs to automate vulnerability scans, with Teams webhook \mbox{notif{}ications}; used by 48 people, saving an estimated two hours of manual work per scan.}
+  \end{itemize}
+\end{itemize}
+
+\section{Personal Project}
+\begin{itemize}[leftmargin=0in,label={}]
+  \entry{Order Events Service}{}{Java 17, Spring Boot, Kafka, Redis, PostgreSQL, Docker, JUnit 5}{}
+  \begin{itemize}
+    \bulletpoint{Built Spring Boot microservices for orders and inventory that communicate through Kafka events, with idempotent consumers and a dead-letter topic for failed messages.}
+    \bulletpoint{Cached product and stock lookups in Redis with time-based expiry and cache invalidation on inventory events, backed by PostgreSQL through Spring Data JPA.}
+    \bulletpoint{Wrote JUnit 5 and Testcontainers integration tests, ran the stack with Docker Compose, and exposed health and metrics endpoints with Spring Boot Actuator.}
+  \end{itemize}
+\end{itemize}
+
+\section{Technical Skills}
+\small\textbf{Languages:} Java, Python, SQL \\
+\textbf{Backend:} Spring, Spring Boot, REST APIs, microservices, PostgreSQL, Couchbase, Kafka \\
+\textbf{DevOps and observability:} Docker, Kubernetes, Jenkins, Git, Splunk, Kibana (ELK), Grafana, Azure \\
+\textbf{Concepts:} Object-oriented design, SOLID principles, design patterns, data structures and algorithms, system design \\
+\textbf{Certif{}ications and achievements:} 1,000+ LeetCode problems; \mbox{GATE Qualif{}ied} (2023); Claude \mbox{Certif{}ied} Architect, Foundations (Anthropic)
+
+\section{Education}
+\begin{tabularx}{\textwidth}{@{}Xr@{}}
+  \textbf{Bachelor of Technology} & Aug. 2021 -- Jul. 2025 \\
+  \textit{\small RCOEM Nagpur} & \textit{\small GPA: 8.23/10} \\
+\end{tabularx}
+\small\textbf{Field:} Computer Science and Engineering (Artif{}icial Intelligence and Machine Learning)\\
+\small\textbf{Coursework:} Data Structures and Algorithms (Java), Design and Analysis of Algorithms (Java), Object-Oriented Programming (Java), Computer Networks, Operating Systems, Database Management Systems, Machine Learning, Deep Learning (Python), Neural Networks, Natural Language Processing, Digital Image Processing.
+\end{document}
